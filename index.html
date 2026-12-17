@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Nhiệt kế cảm xúc tin tức Việt Nam</title>
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+  <style>
+    body {
+      font-family: system-ui, -apple-system, sans-serif;
+      background: #ffffff;
+      color: #1f2937;
+      margin: 0;
+      padding: 16px;
+    }
+    .card {
+      max-width: 780px;
+      margin: auto;
+      border: 1px solid #e5e7eb;
+      border-radius: 12px;
+      padding: 20px;
+    }
+    .header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 16px;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+    .title { font-size: 18px; font-weight: 700; margin: 0; }
+    .badge {
+      padding: 6px 12px;
+      border-radius: 999px;
+      font-size: 14px;
+      font-weight: 600;
+      background: #f3f4f6;
+    }
+    .meta { font-size: 12px; color: #6b7280; margin-top: 12px; }
+    .error { color: #dc2626; font-size: 14px; }
+  </style>
+</head>
+<body>
+  <div class="card">
+    <div class="header">
+      <h2 class="title">Nhiệt kế cảm xúc tin tức Việt Nam (30 ngày)</h2>
+      <span id="status-badge" class="badge">Đang tải...</span>
+    </div>
+    <canvas id="moodChart" height="110"></canvas>
+    <div id="meta-info" class="meta">Nguồn: GDELT Project • Tự động cập nhật mỗi ngày</div>
+  </div>
+
+  <script>
+    async function loadChart() {
+      const badge = document.getElementById("status-badge");
+      const meta = document.getElementById("meta-info");
+
+      try {
+        // Đọc file JSON nằm cùng thư mục, thêm ?t= để tránh cache cũ
+        const res = await fetch("./vietnam_mood.json?t=" + Date.now());
+        if (!res.ok) throw new Error("Không tìm thấy file vietnam_mood.json");
+        const json = await res.json();
+
+        const labels = json.data.map(d => d.date.slice(5));
+        const values = json.data.map(d => d.tone);
+        const latest = json.latest_tone;
+
+        if (latest > 1) {
+          badge.textContent = `Tích cực (${latest})`;
+          badge.style.background = "#dcfce7";
+          badge.style.color = "#166534";
+        } else if (latest < -1) {
+          badge.textContent = `Căng thẳng (${latest})`;
+          badge.style.background = "#fee2e2";
+          badge.style.color = "#991b1b";
+        } else {
+          badge.textContent = `Trung tính (${latest})`;
+          badge.style.background = "#fef9c3";
+          badge.style.color = "#854d0e";
+        }
+
+        meta.textContent = `Nguồn: GDELT Project • Cập nhật lần cuối: ${json.updated_at}`;
+
+        new Chart(document.getElementById("moodChart"), {
+          type: "line",
+          data: {
+            labels,
+            datasets: [{
+              label: "Điểm cảm xúc (Tone)",
+              data: values,
+              borderColor: "#2563eb",
+              backgroundColor: "rgba(37, 99, 235, 0.1)",
+              borderWidth: 2,
+              fill: true,
+              tension: 0.35,
+              pointRadius: 2
+            }]
+          },
+          options: {
+            responsive: true,
+            plugins: { legend: { display: false } },
+            scales: {
+              y: { title: { display: true, text: "Tone (Âm: Tiêu cực | Dương: Tích cực)" } }
+            }
+          }
+        });
+      } catch (err) {
+        badge.textContent = "Lỗi tải dữ liệu";
+        badge.style.background = "#fee2e2";
+        badge.style.color = "#991b1b";
+        meta.innerHTML = `<span class="error">Chi tiết lỗi: ${err.message}</span>`;
+      }
+    }
+
+    loadChart();
+  </script>
+</body>
+</html>
