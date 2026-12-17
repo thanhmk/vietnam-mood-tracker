@@ -1,6 +1,9 @@
 {
-  "updated_at": "2026-12-17 08:13 UTC",
+  "updated_at": "2026-12-17 08:30 UTC",
   "latest_tone": 1.28,
+  "avg_tone": 1.45,
+  "top_limit": 15,
+  "timespan_articles": "7d",
   "data": [
     {
       "date": "2026-11-18",
@@ -113,6 +116,246 @@
     {
       "date": "2026-12-16",
       "tone": 1.28
+    }
+  ],
+  "topic_summary": [
+    {
+      "topic": "Khác",
+      "total": 16,
+      "positive": 6,
+      "negative": 10
+    },
+    {
+      "topic": "Kinh tế & Tài chính",
+      "total": 11,
+      "positive": 9,
+      "negative": 2
+    },
+    {
+      "topic": "Chính trị & Đối ngoại",
+      "total": 2,
+      "positive": 0,
+      "negative": 2
+    },
+    {
+      "topic": "Du lịch & Văn hóa",
+      "total": 1,
+      "positive": 0,
+      "negative": 1
+    }
+  ],
+  "positive_articles": [
+    {
+      "title": "Indian textile exporters may see higher orders , capacity utilisation after US trade deal : Report",
+      "url": "http://www.shanghaisun.com/news/279506604/indian-textile-exporters-may-see-higher-orders-capacity-utilisation-after-us-trade-deal-report",
+      "domain": "shanghaisun.com",
+      "date": "16/12",
+      "topic": "Kinh tế & Tài chính"
+    },
+    {
+      "title": "Bring down business costs , outperform Vietnam : Amitabh Kant message to states after India Canada trade deal",
+      "url": "https://www.businesstoday.in/latest/economy/story/bring-down-business-costs-outperform-mexico-and-vietnam-amitabh-kants-message-to-states-after-india-canada-trade-deal-572979-2026-12-13",
+      "domain": "businesstoday.in",
+      "date": "13/12",
+      "topic": "Kinh tế & Tài chính"
+    },
+    {
+      "title": "Philips launches regional alliance to advance cardiovascular ultrasound imaging across Asia Pacific",
+      "url": "http://www.sydneysun.com/news/279506332/philips-launches-regional-alliance-to-advance-cardiovascular-ultrasound-imaging-across-asia-pacific",
+      "domain": "sydneysun.com",
+      "date": "16/12",
+      "topic": "Khác"
+    },
+    {
+      "title": "India - US trade deal could create 10 lakh jobs , benefit USD 30 billion exports : CTI",
+      "url": "http://www.cambodiantimes.com/news/279504470/india-us-trade-deal-could-create-10-lakh-jobs-benefit-usd-30-billion-exports-cti",
+      "domain": "cambodiantimes.com",
+      "date": "15/12",
+      "topic": "Kinh tế & Tài chính"
+    },
+    {
+      "title": "Gruffalo author Julia Donaldson among those to receive honours at Windsor",
+      "url": "https://www.leaderlive.co.uk/news/national/26817967.gruffalo-author-julia-donaldson-among-receive-honours-windsor/",
+      "domain": "leaderlive.co.uk",
+      "date": "15/12",
+      "topic": "Khác"
+    },
+    {
+      "title": "17 % US tariff to give Indian exports competitive edge over Asian rivals under interim trade deal",
+      "url": "http://www.bangladeshsun.com/news/279504005/17-us-tariff-to-give-indian-exports-competitive-edge-over-asian-rivals-under-interim-trade-deal",
+      "domain": "bangladeshsun.com",
+      "date": "15/12",
+      "topic": "Kinh tế & Tài chính"
+    },
+    {
+      "title": "Envision Energy and Tài Tâm Group Deepen Strategic Partnership with 84 MW Wind Projects in Vietnam , Strengthening Southeast Asia Future Energy Systems",
+      "url": "https://www.prnewswire.com/news-releases/envision-energy-and-tai-tam-group-deepen-strategic-partnership-with-84-mw-wind-projects-in-vietnam-strengthening-southeast-asias-future-energy-systems-302967251.html",
+      "domain": "prnewswire.com",
+      "date": "15/12",
+      "topic": "Khác"
+    },
+    {
+      "title": "Father of trade deal : CTI thanks PM Modi for India - US trade agreement , projects 10 lakh new jobs",
+      "url": "http://www.indiagazette.com/news/279506606/father-of-trade-deal-cti-thanks-pm-modi-for-india-us-trade-agreement-projects-10-lakh-new-jobs",
+      "domain": "indiagazette.com",
+      "date": "16/12",
+      "topic": "Kinh tế & Tài chính"
+    },
+    {
+      "title": "A step forward | The Shillong Times",
+      "url": "https://theshillongtimes.com/2026/12/16/a-step-forward-2/",
+      "domain": "theshillongtimes.com",
+      "date": "16/12",
+      "topic": "Khác"
+    },
+    {
+      "title": "Giriraj Singh credits Modi govt for expanding India export opportunities , targets USD 100 billion in textile exports",
+      "url": "http://www.newzealandstar.com/news/279508201/giriraj-singh-credits-modi-govt-for-expanding-india-export-opportunities-targets-usd-100-billion-in-textile-exports",
+      "domain": "newzealandstar.com",
+      "date": "16/12",
+      "topic": "Kinh tế & Tài chính"
+    },
+    {
+      "title": "India - US trade deal to boost textile exports , improve competitiveness against Vietnam , Bangladesh",
+      "url": "https://www.thehindubusinessline.com/economy/india-us-trade-deal-to-boost-textile-exports-improve-competitiveness-against-vietnam-bangladesh/article71816444.ece",
+      "domain": "thehindubusinessline.com",
+      "date": "15/12",
+      "topic": "Kinh tế & Tài chính"
+    },
+    {
+      "title": "India - US trade deal : How a $500 billion ambition could reshape the fortunes of nearly 50 stocks",
+      "url": "https://economictimes.indiatimes.com/markets/stocks/news/first-canada-now-india-us-trade-deal-puts-nearly-50-stocks-under-spotlight-as-nations-eye-500-billion-by-2030/articleshow/136745241.cms",
+      "domain": "economictimes.indiatimes.com",
+      "date": "15/12",
+      "topic": "Kinh tế & Tài chính"
+    },
+    {
+      "title": "Globe Santa delivers for kids who are used to going without",
+      "url": "https://www.bostonglobe.com/2026/12/16/metro/globe-santa-delivers-kids-who-are-used-going-without/",
+      "domain": "bostonglobe.com",
+      "date": "16/12",
+      "topic": "Khác"
+    },
+    {
+      "title": "US signs trade deals with Vietnam and India at G20 in Miami",
+      "url": "https://asia.nikkei.com/spotlight/g-20-summit-2/us-signs-trade-deals-with-vietnam-and-india-at-g20-in-miami",
+      "domain": "asia.nikkei.com",
+      "date": "15/12",
+      "topic": "Kinh tế & Tài chính"
+    },
+    {
+      "title": "Trump and To Lam sign",
+      "url": "http://www.indiagazette.com/news/279504157/trump-and-to-lam-sign-gold-standard-us-vietnam-trade-deal-vowing-tariff-cuts-and-major-purchases",
+      "domain": "indiagazette.com",
+      "date": "15/12",
+      "topic": "Khác"
+    }
+  ],
+  "negative_articles": [
+    {
+      "title": "Brits warned over jail risk for getting  drunk  in Vietnam",
+      "url": "https://www.ealingtimes.co.uk/news/national/uk-today/26815484.brits-warned-jail-risk-getting-drunk-vietnam/",
+      "domain": "ealingtimes.co.uk",
+      "date": "14/12",
+      "topic": "Khác"
+    },
+    {
+      "title": "Wed , Dec 16 - The New Hampshire Gazette",
+      "url": "https://www.nhgazette.com/2026/12/16/wed-dec-16-2/",
+      "domain": "nhgazette.com",
+      "date": "16/12",
+      "topic": "Khác"
+    },
+    {
+      "title": "Asean News Headlines at 10pm on Wednesday ( Dec 16 , 2026 )",
+      "url": "https://www.thestar.com.my/aseanplus/aseanplus-news/2026/12/17/asean-news-headlines-at-10pm-on-wednesday-dec-16-2026",
+      "domain": "thestar.com.my",
+      "date": "16/12",
+      "topic": "Chính trị & Đối ngoại"
+    },
+    {
+      "title": "A find in Ethiopia shows early human relatives butchered an elephant for food 2 . 6 million years ago",
+      "url": "https://www.whec.com/ap-top-news/a-find-in-ethiopia-shows-early-human-relatives-butchered-an-elephant-for-food-2-6-million-years-ago/",
+      "domain": "whec.com",
+      "date": "13/12",
+      "topic": "Du lịch & Văn hóa"
+    },
+    {
+      "title": "Burnham to  unreservedly  condemn invasion of Ukraine in meeting with Putin | Wilts and Gloucestershire Standard",
+      "url": "https://www.wiltsglosstandard.co.uk/news/national/26816563.burnham-unreservedly-condemn-invasion-ukraine-meeting-putin/",
+      "domain": "wiltsglosstandard.co.uk",
+      "date": "14/12",
+      "topic": "Khác"
+    },
+    {
+      "title": "Burnham to  unreservedly  condemn invasion of Ukraine in meeting with Putin",
+      "url": "https://www.countytimes.co.uk/news/national/26816563.burnham-unreservedly-condemn-invasion-ukraine-meeting-putin/",
+      "domain": "countytimes.co.uk",
+      "date": "14/12",
+      "topic": "Khác"
+    },
+    {
+      "title": "Trump , Vietnam To Lam sign trade deal , Boeing purchases included",
+      "url": "https://article.wn.com/view/2026/12/15/Trump_Vietnams_To_Lam_sign_trade_deal_Boeing_purchases_inclu/",
+      "domain": "article.wn.com",
+      "date": "15/12",
+      "topic": "Kinh tế & Tài chính"
+    },
+    {
+      "title": "US Congressional Dems Already Disappointing on Multiple Fronts",
+      "url": "https://www.nakedcapitalism.com/2026/12/us-congressional-dems-already-disappointing-on-multiple-fronts-jeffries-schatz-war.html",
+      "domain": "nakedcapitalism.com",
+      "date": "16/12",
+      "topic": "Khác"
+    },
+    {
+      "title": "Draft - Dodger Donald Trump Roasted for His Comments on Joining Military",
+      "url": "https://www.thedailybeast.com/draft-dodger-donald-trump-roasted-for-his-comments-on-joining-military",
+      "domain": "thedailybeast.com",
+      "date": "10/12",
+      "topic": "Chính trị & Đối ngoại"
+    },
+    {
+      "title": "International River 2026 Year in Review - International Rivers",
+      "url": "https://www.internationalrivers.org/news/international-rivers-2026-year-in-review/",
+      "domain": "internationalrivers.org",
+      "date": "16/12",
+      "topic": "Khác"
+    },
+    {
+      "title": "Last Week At The Sh * t Show – 13Dec26",
+      "url": "https://lobotero.com/2026/12/13/last-week-at-the-sht-show-13dec26/",
+      "domain": "lobotero.com",
+      "date": "13/12",
+      "topic": "Khác"
+    },
+    {
+      "title": "13 December 2026 – In Saner Thought",
+      "url": "https://lobotero.com/2026/12/13/",
+      "domain": "lobotero.com",
+      "date": "13/12",
+      "topic": "Khác"
+    },
+    {
+      "title": "Boeing stock down on 777X engine setback , as first deliveries may be at risk",
+      "url": "https://www.aol.com/articles/boeing-stock-down-777x-engine-171214000.html",
+      "domain": "aol.com",
+      "date": "14/12",
+      "topic": "Kinh tế & Tài chính"
+    },
+    {
+      "title": "Anwar should defend PDA with same dedication shown to MA63 , says Zaid",
+      "url": "https://www.freemalaysiatoday.com/category/nation/2026/12/15/anwar-should-defend-pda-with-same-dedication-shown-to-ma63-says-zaid",
+      "domain": "freemalaysiatoday.com",
+      "date": "15/12",
+      "topic": "Khác"
+    },
+    {
+      "title": "The divider in chief revisits the good old days",
+      "url": "https://www.americanthinker.com/blog/2026/12/the-divider-in-chief-revisits-the-good-old-days/",
+      "domain": "americanthinker.com",
+      "date": "16/12",
+      "topic": "Khác"
     }
   ]
 }
