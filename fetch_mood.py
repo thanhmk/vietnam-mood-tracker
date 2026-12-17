@@ -731,3 +731,332 @@ def extract_evidence_snippet(lead, body, priority_hits):
     for sent in sentences:
         s_clean = sent.strip()
         if len(s_clean) >= 45:
+            return s_clean[:220] + ("…" if len(s_clean) > 220 else "")
+    return source_text[:200] + ("…" if len(source_text) > 200 else "")
+
+
+def score_article_content(art):
+    title = art["title"]
+    summary = art.get("rss_summary", "")
+    body = art.get("body_text", "")
+    level = art.get("_level", "title")
+
+    lead = summary[:450] if summary else body[:380]
+    if body:
+        body_tail = body[380:] if (not summary and len(body) > 380) else body
+        if summary and body[:120].lower().startswith(summary[:60].lower()):
+            body_tail = body[len(summary):].strip()
+    else:
+        body_tail = summary[450:] if len(summary) > 450 else ""
+
+    c_pos_hits, c_neg_hits, s_pos_hits, s_neg_hits = [], [], [], []
+
+    tp, tn, tc = _scan_zone(title, 2.5, False, c_pos_hits, c_neg_hits, s_pos_hits, s_neg_hits)
+    lp, ln, lc = _scan_zone(lead, 1.5, False, c_pos_hits, c_neg_hits, s_pos_hits, s_neg_hits)
+    bp, bn, bc = _scan_zone(body_tail, 1.0, True, c_pos_hits, c_neg_hits, s_pos_hits, s_neg_hits)
+
+    has_core = tc or lc or bc
+    total_pos = round(tp + lp + bp, 2)
+    total_neg = round(tn + ln + bn, 2)
+    net = round(total_pos - total_neg, 2)
+    denom = total_pos + total_neg
+    dominance = (abs(net) / denom) if denom > 0 else 0.0
+    norm_score = round((net / (denom + 3.0)) * 100, 1) if denom > 0 else 0.0
+
+    min_net = 2.0 if level == "full_text" else 1.5
+    if has_core and net >= min_net and dominance >= 0.22:
+        label = "positive"
+    elif has_core and net <= -min_net and dominance >= 0.22:
+        label = "negative"
+    else:
+        label = "neutral"
+
+    pos_hits = unique_keep_order(c_pos_hits + (s_pos_hits if has_core else []), 4)
+    neg_hits = unique_keep_order(c_neg_hits + (s_neg_hits if has_core else []), 4)
+    snippet_hits = (c_pos_hits + c_neg_hits) if label != "neutral" else (c_pos_hits + c_neg_hits + s_pos_hits + s_neg_hits)
+    snippet = extract_evidence_snippet(lead, body, snippet_hits)
+
+    return {
+        "sentiment": label,
+        "has_core_signal": has_core,
+        "net": net,
+        "article_score": norm_score,
+        "pos_hits": pos_hits,
+        "neg_hits": neg_hits,
+        "snippet": snippet,
+    }
+
+
+def smoothed_score(pos_count, neg_count, smoothing=3):
+    return round(((pos_count - neg_count) / (pos_count + neg_count + smoothing)) * 100, 1)
+
+
+def potential_tier(score):
+    if score >= 70:
+        return {"code": "very_high", "label": "Rất tiềm năng"}
+    if score >= 55:
+        return {"code": "high", "label": "Khả quan"}
+    if score >= 40:
+        return {"code": "mixed", "label": "Phân hóa"}
+    return {"code": "low", "label": "Cần thận trọng"}
+
+
+def quadrant_label(global_score, vn_score):
+    if global_score >= 10 and vn_score >= 10:
+        return {
+            "code": "aligned_growth",
+            "label": "Tăng trưởng đồng pha",
+            "advice": "Cả Thế giới & Việt Nam đều mở rộng tuyển dụng — giàu cơ hội hiện tại lẫn trung hạn.",
+        }
+    if global_score >= 10 and vn_score < 10:
+        return {
+            "code": "wave_coming",
+            "label": "Sóng sắp về VN",
+            "advice": "Quốc tế tăng tốc trước trong nước — học sớm kỹ năng để đón đầu làn sóng tuyển dụng.",
+        }
+    if global_score < 10 and vn_score >= 10:
+        return {
+            "code": "local_strength",
+            "label": "Lợi thế bản địa VN",
+            "advice": "Quốc tế chững nhưng thị trường Việt Nam vẫn hút nhân lực nhờ đầu tư & nhu cầu nội địa.",
+        }
+    return {
+        "code": "caution",
+        "label": "Cẩn trọng / Sàng lọc cao",
+        "advice": "Nhiều tín hiệu thắt chặt — cần chuyên môn sâu, kinh nghiệm thật hoặc kỹ năng AI.",
+    }
+
+
+def main():
+    t0 = time.time()
+    print(f"1. Đang quét song song {len(FEED_CONFIGS)} nguồn RSS (khung {WINDOW_DAYS} ngày)...")
+
+    raw_items = []
+    ok_feeds = 0
+    failed_feeds = []
+
+    with ThreadPoolExecutor(max_workers=RSS_WORKERS) as ex:
+        fut_map = {ex.submit(fetch_rss_feed, cfg): cfg["name"] for cfg in FEED_CONFIGS}
+        for fut in as_completed(fut_map):
+            name = fut_map[fut]
+            try:
+                raw_items.extend(fut.result())
+                ok_feeds += 1
+            except Exception as e:
+                failed_feeds.append(name)
+                print(f"   [LỖI RSS] {name}: {e}")
+
+    seen_urls = set()
+    seen_titles = set()
+    articles = []
+    for it in raw_items:
+        nt = normalize_for_cmp(it["title"])
+        if not nt or it["url"] in seen_urls or nt in seen_titles:
+            continue
+        seen_urls.add(it["url"])
+        seen_titles.add(nt)
+        articles.append(it)
+
+    articles.sort(key=lambda x: x.get("sort_ts", ""), reverse=True)
+    print(f"   OK: {ok_feeds}/{len(FEED_CONFIGS)} nguồn | {len(articles)} bài duy nhất trong {WINDOW_DAYS} ngày.")
+
+    # Đọc nội dung bài trực tiếp để chấm điểm chuẩn hơn (không hiển thị ra giao diện)
+    candidates = []
+    for a in articles:
+        sid = classify_sector_with_content(a["title"], a["rss_summary"], a["region"], a["sector_hint"])
+        a["sector_id"] = sid
+        if (
+            not is_google_news_url(a["url"])
+            and not is_paywalled(a["url"])
+            and (sid is not None or a["sector_hint"] is not None)
+        ):
+            candidates.append(a)
+
+    targets = candidates[:MAX_FULLTEXT_FETCH]
+    if targets:
+        print(f"2. Đang đọc nội dung {len(targets)} bài báo trực tiếp để nâng độ chuẩn...")
+        with ThreadPoolExecutor(max_workers=ARTICLE_WORKERS) as ex:
+            fut_map = {ex.submit(fetch_article_body, a["url"]): a for a in targets}
+            for fut in as_completed(fut_map):
+                art = fut_map[fut]
+                try:
+                    body, meta_desc = fut.result()
+                    if len(body) >= 180:
+                        art["body_text"] = body
+                        art["_level"] = "full_text"
+                    elif meta_desc and len(meta_desc) > len(art.get("rss_summary", "")):
+                        art["rss_summary"] = meta_desc
+                        art["_level"] = "summary"
+                except Exception:
+                    pass
+
+    # Phân loại & chấm điểm
+    bucket = {s["id"]: {"vn": Counter(), "global": Counter()} for s in SECTORS}
+    evidence_pool = {s["id"]: {"vn": [], "global": []} for s in SECTORS}
+    vn_sec_vol = Counter()
+    gl_sec_vol = Counter()
+
+    for a in articles:
+        content_all = f"{a.get('rss_summary', '')} {a.get('body_text', '')}".strip()
+        sid = classify_sector_with_content(a["title"], content_all, a["region"], a["sector_hint"])
+        a["sector_id"] = sid
+        a["sector_name"] = SECTOR_MAP[sid]["name"] if sid else "Thị trường chung"
+        a.update(score_article_content(a))
+
+        if not sid or sid not in bucket:
+            continue
+
+        reg = a["region"]
+        bucket[sid][reg][a["sentiment"]] += 1
+        if a["has_core_signal"]:
+            bucket[sid][reg]["job_relevant"] += 1
+        if reg == "vn":
+            vn_sec_vol[sid] += 1
+        else:
+            gl_sec_vol[sid] += 1
+        evidence_pool[sid][reg].append(a)
+
+    max_vn_vol = max(vn_sec_vol.values(), default=1) or 1
+    max_gl_vol = max(gl_sec_vol.values(), default=1) or 1
+
+    sectors_summary = []
+    evidence_articles = []
+    depth_rank = {"full_text": 0, "summary": 1, "title": 2}
+
+    for s in SECTORS:
+        sid = s["id"]
+        vc = bucket[sid]["vn"]
+        gc = bucket[sid]["global"]
+
+        vn_pos, vn_neg, vn_neu = vc["positive"], vc["negative"], vc["neutral"]
+        gl_pos, gl_neg, gl_neu = gc["positive"], gc["negative"], gc["neutral"]
+        vn_tot = vn_pos + vn_neg + vn_neu
+        gl_tot = gl_pos + gl_neg + gl_neu
+
+        vn_score = smoothed_score(vn_pos, vn_neg)
+        gl_score = smoothed_score(gl_pos, gl_neg)
+
+        gl_norm = (gl_score + 100) / 2
+        vn_norm = (vn_score + 100) / 2
+        gl_vol_norm = (gl_tot / max_gl_vol) * 100
+        vn_vol_norm = (vn_tot / max_vn_vol) * 100
+
+        gl_sent_pts = round(0.35 * gl_norm, 1)
+        vn_sent_pts = round(0.30 * vn_norm, 1)
+        gl_vol_pts = round(0.20 * gl_vol_norm, 1)
+        vn_vol_pts = round(0.15 * vn_vol_norm, 1)
+        potential_index = round(0.35 * gl_norm + 0.30 * vn_norm + 0.20 * gl_vol_norm + 0.15 * vn_vol_norm, 1)
+
+        tier = potential_tier(potential_index)
+        quad = quadrant_label(gl_score, vn_score)
+
+        sectors_summary.append({
+            "id": sid,
+            "name": s["name"],
+            "global_total": gl_tot,
+            "global_pos": gl_pos,
+            "global_neg": gl_neg,
+            "global_neu": gl_neu,
+            "global_job_relevant": gc["job_relevant"],
+            "global_score": gl_score,
+            "vn_total": vn_tot,
+            "vn_pos": vn_pos,
+            "vn_neg": vn_neg,
+            "vn_neu": vn_neu,
+            "vn_job_relevant": vc["job_relevant"],
+            "vn_score": vn_score,
+            "gap_global_minus_vn": round(gl_score - vn_score, 1),
+            "potential_index": potential_index,
+            "potential_tier_code": tier["code"],
+            "potential_tier_label": tier["label"],
+            "potential_breakdown": {
+                "gl_sentiment_pts": gl_sent_pts,
+                "vn_sentiment_pts": vn_sent_pts,
+                "gl_volume_pts": gl_vol_pts,
+                "vn_volume_pts": vn_vol_pts,
+            },
+            "quadrant_code": quad["code"],
+            "quadrant_label": quad["label"],
+            "advice": quad["advice"],
+        })
+
+        for reg in ("vn", "global"):
+            pool = evidence_pool[sid][reg]
+            pool.sort(
+                key=lambda x: (
+                    0 if x["sentiment"] != "neutral" else 1,
+                    depth_rank.get(x["_level"], 3),
+                    -abs(x["article_score"]),
+                )
+            )
+            for art in pool[:MAX_EVIDENCE_PER_SECTOR_REGION]:
+                evidence_articles.append({
+                    "title": art["title"],
+                    "url": art["url"],
+                    "source": art["source"],
+                    "date": art["date"],
+                    "region": art["region"],
+                    "sector_id": art["sector_id"],
+                    "sector_name": art["sector_name"],
+                    "sentiment": art["sentiment"],
+                    "score": art["article_score"],
+                    "snippet": art["snippet"],
+                    "pos_hits": art["pos_hits"],
+                    "neg_hits": art["neg_hits"],
+                })
+
+    sectors_summary.sort(key=lambda x: -x["potential_index"])
+
+    vn_all = [a for a in articles if a["region"] == "vn"]
+    gl_all = [a for a in articles if a["region"] == "global"]
+    vn_pos_all = sum(1 for a in vn_all if a["sentiment"] == "positive")
+    vn_neg_all = sum(1 for a in vn_all if a["sentiment"] == "negative")
+    vn_neu_all = sum(1 for a in vn_all if a["sentiment"] == "neutral")
+    vn_job_rel = sum(1 for a in vn_all if a["has_core_signal"])
+    gl_pos_all = sum(1 for a in gl_all if a["sentiment"] == "positive")
+    gl_neg_all = sum(1 for a in gl_all if a["sentiment"] == "negative")
+    gl_neu_all = sum(1 for a in gl_all if a["sentiment"] == "neutral")
+    gl_job_rel = sum(1 for a in gl_all if a["has_core_signal"])
+
+    output = {
+        "updated_at": datetime.now(timezone.utc).strftime("%Y-%m-%d %H:%M UTC"),
+        "window_days": WINDOW_DAYS,
+        "feeds_total": len(FEED_CONFIGS),
+        "feeds_ok": ok_feeds,
+        "feeds_failed": failed_feeds,
+        "runtime_sec": round(time.time() - t0, 1),
+
+        "total_scanned": len(articles),
+        "vn_scanned": len(vn_all),
+        "global_scanned": len(gl_all),
+
+        "vn_overall_pos": vn_pos_all,
+        "vn_overall_neg": vn_neg_all,
+        "vn_overall_neu": vn_neu_all,
+        "vn_job_relevant": vn_job_rel,
+        "vn_overall_score": smoothed_score(vn_pos_all, vn_neg_all),
+
+        "global_overall_pos": gl_pos_all,
+        "global_overall_neg": gl_neg_all,
+        "global_overall_neu": gl_neu_all,
+        "global_job_relevant": gl_job_rel,
+        "global_overall_score": smoothed_score(gl_pos_all, gl_neg_all),
+
+        "top_potential_sector": sectors_summary[0] if sectors_summary else None,
+        "wave_coming_sectors": [s["name"] for s in sectors_summary if s["quadrant_code"] == "wave_coming"],
+        "sectors": sectors_summary,
+        "evidence_articles": evidence_articles,
+    }
+
+    with open(OUT_FILE, "w", encoding="utf-8") as f:
+        json.dump(output, f, ensure_ascii=False, indent=2)
+
+    print(
+        f"HOÀN TẤT sau {output['runtime_sec']}s! Quét {len(articles)} bài trong {WINDOW_DAYS} ngày "
+        f"(VN: {len(vn_all)} | Thế giới: {len(gl_all)}) | "
+        f"Top ngành: {sectors_summary[0]['name'] if sectors_summary else '--'}"
+    )
+
+
+if __name__ == "__main__":
+    main()
