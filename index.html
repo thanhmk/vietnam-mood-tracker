@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Chỉ số Cơ hội Việc làm 30 ngày: Thế giới vs Việt Nam — phantichdulieu.vn</title>
+  <title>Chỉ số Cơ hội Việc làm 30 ngày (12 ngành): Thế giới vs Việt Nam — phantichdulieu.vn</title>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
@@ -48,7 +48,7 @@
     }
 
     .dashboard {
-      max-width: 1120px;
+      max-width: 1140px;
       margin: 0 auto;
       display: flex;
       flex-direction: column;
@@ -223,7 +223,7 @@
       grid-template-columns: 1.18fr 1fr;
       gap: 16px;
     }
-    @media (max-width: 900px) { .charts-row { grid-template-columns: 1fr; } }
+    @media (max-width: 920px) { .charts-row { grid-template-columns: 1fr; } }
 
     .section-head {
       display: flex;
@@ -240,7 +240,7 @@
       letter-spacing: -0.01em;
     }
     .section-note { font-size: 12px; color: var(--muted); }
-    .chart-wrap { position: relative; height: 370px; width: 100%; }
+    .chart-wrap { position: relative; height: 450px; width: 100%; }
 
     /* Always-visible Potential Guide */
     .guide-grid {
@@ -367,7 +367,7 @@
       background: #fafcff;
     }
     td {
-      padding: 13px 10px;
+      padding: 12px 10px;
       border-bottom: 1px solid #eef2f7;
       vertical-align: middle;
     }
@@ -677,7 +677,7 @@
       </div>
       <div class="kpi-card" style="--kpi-accent:#059669;">
         <div class="kpi-label">Lĩnh vực tiềm năng #1</div>
-        <div id="kpi-top" class="kpi-value" style="font-size:20px;">--</div>
+        <div id="kpi-top" class="kpi-value" style="font-size:19px;">--</div>
         <div id="kpi-top-sub" class="kpi-sub">Đang xếp hạng...</div>
       </div>
     </section>
@@ -779,7 +779,7 @@
     <!-- Sector Leaderboard -->
     <section class="card">
       <div class="section-head">
-        <h2>Bảng xếp hạng 8 lĩnh vực nghề nghiệp (30 ngày)</h2>
+        <h2 id="table-title">Bảng xếp hạng các lĩnh vực nghề nghiệp (30 ngày)</h2>
         <span class="section-note">Rê chuột vào cột Tiềm năng để xem chi tiết 4 thành phần • Bấm dòng để lọc bài</span>
       </div>
       <div class="table-wrap">
@@ -848,6 +848,21 @@
     let selectedSector = "all";
     let selectedSent = "all";
     let searchQuery = "";
+
+    const SHORT_NAMES = {
+      ai_data: "AI & Dữ liệu",
+      software_it: "Phần mềm & IT",
+      semiconductor_mfg: "Bán dẫn & CNC",
+      finance_banking: "Tài chính – NH",
+      marketing_ecom: "MKT & TMĐT",
+      logistics: "Logistics",
+      green_energy: "Năng lượng xanh",
+      healthcare: "Y tế & Dược",
+      tourism_hospitality: "Du lịch & F&B",
+      real_estate_construction: "BĐS & Xây dựng",
+      education_training: "Giáo dục",
+      textile_agri: "Dệt may & Nông"
+    };
 
     const QUAD_COLORS = {
       aligned_growth: "rgba(5, 150, 105, 0.80)",
@@ -919,26 +934,30 @@
         ctx.restore();
       },
       afterDatasetsDraw(chart) {
-        const { ctx } = chart;
+        const { ctx, chartArea: { top, bottom } } = chart;
         const meta = chart.getDatasetMeta(0);
         const dataset = chart.data.datasets[0].data;
         const placed = [];
 
         ctx.save();
-        ctx.font = '600 10.5px "Be Vietnam Pro", system-ui, sans-serif';
+        ctx.font = '600 10px "Be Vietnam Pro", system-ui, sans-serif';
         ctx.textAlign = "center";
 
         meta.data.forEach((pt, i) => {
           const item = dataset[i];
           if (!item) return;
-          let ly = pt.y - (item.r + 6);
-          if (placed.some(p => Math.abs(p.x - pt.x) < 58 && Math.abs(p.y - ly) < 13)) {
-            ly = pt.y + item.r + 13;
+          let ly = pt.y - (item.r + 5);
+          if (ly < top + 14) ly = pt.y + item.r + 12;
+
+          // Dịch vị trí dọc nếu gần nhãn khác để tránh đè chữ khi có 12 ngành
+          for (let step = 0; step < 3; step++) {
+            if (!placed.some(p => Math.abs(p.x - pt.x) < 62 && Math.abs(p.y - ly) < 12)) break;
+            ly = step % 2 === 0 ? Math.min(bottom - 6, pt.y + item.r + 12 + step * 5) : Math.max(top + 14, pt.y - item.r - 15 - step * 4);
           }
           placed.push({ x: pt.x, y: ly });
 
           ctx.lineWidth = 3;
-          ctx.strokeStyle = "rgba(255,255,255,0.92)";
+          ctx.strokeStyle = "rgba(255,255,255,0.94)";
           ctx.strokeText(item.shortName, pt.x, ly);
           ctx.fillStyle = "#0f172a";
           ctx.fillText(item.shortName, pt.x, ly);
@@ -953,9 +972,9 @@
         return {
           x: s.global_score,
           y: s.vn_score,
-          r: Math.max(8, Math.min(22, Math.sqrt(total) * 1.2)),
+          r: Math.max(7.5, Math.min(20, Math.sqrt(total) * 1.15)),
           name: s.name,
-          shortName: s.name.split(" & ")[0].split(" – ")[0].split(",")[0],
+          shortName: SHORT_NAMES[s.id] || s.name.split(" & ")[0].split(" – ")[0].split(",")[0],
           quad: s.quadrant_label,
           quadCode: s.quadrant_code,
           total,
@@ -1035,21 +1054,21 @@
       new Chart(document.getElementById("compareBarChart"), {
         type: "bar",
         data: {
-          labels: sectors.map(s => s.name),
+          labels: sectors.map(s => SHORT_NAMES[s.id] || s.name),
           datasets: [
             {
               label: "Thế giới",
               data: sectors.map(s => s.global_score),
               backgroundColor: "rgba(37, 99, 235, 0.88)",
-              borderRadius: 5,
-              barPercentage: 0.78
+              borderRadius: 4,
+              barPercentage: 0.80
             },
             {
               label: "Việt Nam",
               data: sectors.map(s => s.vn_score),
               backgroundColor: "rgba(220, 38, 38, 0.82)",
-              borderRadius: 5,
-              barPercentage: 0.78
+              borderRadius: 4,
+              barPercentage: 0.80
             }
           ]
         },
@@ -1074,6 +1093,7 @@
               padding: 10,
               cornerRadius: 8,
               callbacks: {
+                title: items => sectors[items[0].dataIndex].name,
                 label: ctx => ` ${ctx.dataset.label}: ${fmtSigned(ctx.parsed.x)} điểm`
               }
             }
@@ -1090,7 +1110,7 @@
             },
             y: {
               grid: { display: false },
-              ticks: { color: "#1e293b", font: { size: 11.5, weight: "500" } }
+              ticks: { color: "#1e293b", font: { size: 11.2, weight: "500" } }
             }
           }
         }
@@ -1239,9 +1259,12 @@
 
         const total = Number(json.total_scanned || 0);
         const days = json.window_days || 30;
+        const nSectors = json.sectors_count || sectorsData.length;
 
         document.getElementById("header-sub").textContent =
-          `Cập nhật: ${json.updated_at} • Khung ${days} ngày • Đối chiếu tín hiệu tuyển dụng, nhân lực và mở rộng ngành giữa Thế giới và Việt Nam`;
+          `Cập nhật: ${json.updated_at} • Khung ${days} ngày • Đối chiếu ${nSectors} lĩnh vực nghề nghiệp giữa Thế giới và Việt Nam`;
+        document.getElementById("table-title").textContent =
+          `Bảng xếp hạng ${nSectors} lĩnh vực nghề nghiệp (${days} ngày)`;
         document.getElementById("feed-pill").innerHTML =
           `<span class="live-dot"></span><span>${json.feeds_ok || 0}/${json.feeds_total || 0} nguồn hoạt động</span>`;
 
