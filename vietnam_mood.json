@@ -1,361 +1,1559 @@
 {
-  "updated_at": "2026-12-17 08:30 UTC",
+  "updated_at": "2026-12-17 09:00 UTC",
+  "tone_status": "updated",
+  "world_status": "kept_old",
+  "rss_status": "updated",
+  "rss_ok_feeds": [
+    "VnExpress",
+    "Tuổi Trẻ",
+    "Thanh Niên",
+    "Dân trí"
+  ],
+  "rss_failed_feeds": [],
+  "days_count": 28,
   "latest_tone": 1.28,
   "avg_tone": 1.45,
-  "top_limit": 15,
-  "timespan_articles": "7d",
+  "std_tone": 0.67,
+  "latest_z_score": -0.25,
+  "highest_tone_day": {
+    "date": "2026-11-21",
+    "tone": 2.65
+  },
+  "lowest_tone_day": {
+    "date": "2026-12-14",
+    "tone": -0.4
+  },
+  "world_count": 0,
+  "world_intl_only_count": 0,
+  "world_vn_overlap_count": 0,
+  "vn_rss_count": 100,
+  "vn_total_count": 100,
+  "world_countries_count": 0,
+  "world_country_summary": [],
+  "vn_source_summary": [
+    {
+      "label": "Thanh Niên",
+      "count": 25
+    },
+    {
+      "label": "Dân trí",
+      "count": 25
+    },
+    {
+      "label": "VnExpress",
+      "count": 25
+    },
+    {
+      "label": "Tuổi Trẻ",
+      "count": 25
+    }
+  ],
+  "topic_summary_world": [],
+  "topic_summary_vn": [
+    {
+      "label": "Khác",
+      "count": 63
+    },
+    {
+      "label": "Kinh tế & Tài chính",
+      "count": 10
+    },
+    {
+      "label": "Xã hội & Pháp luật",
+      "count": 10
+    },
+    {
+      "label": "Công nghệ & AI",
+      "count": 8
+    },
+    {
+      "label": "Du lịch & Văn hóa",
+      "count": 3
+    },
+    {
+      "label": "Chính trị & Đối ngoại",
+      "count": 3
+    },
+    {
+      "label": "Môi trường & Thiên tai",
+      "count": 2
+    },
+    {
+      "label": "Thể thao",
+      "count": 1
+    }
+  ],
   "data": [
     {
       "date": "2026-11-18",
-      "tone": 2.43
+      "tone": 2.43,
+      "ma7": 2.43,
+      "z_score": 1.46
     },
     {
       "date": "2026-11-19",
-      "tone": 0.07
+      "tone": 0.07,
+      "ma7": 1.25,
+      "z_score": -2.06
     },
     {
       "date": "2026-11-20",
-      "tone": 1.12
+      "tone": 1.12,
+      "ma7": 1.21,
+      "z_score": -0.49
     },
     {
       "date": "2026-11-21",
-      "tone": 2.65
+      "tone": 2.65,
+      "ma7": 1.57,
+      "z_score": 1.79
     },
     {
       "date": "2026-11-22",
-      "tone": 1.6
+      "tone": 1.6,
+      "ma7": 1.57,
+      "z_score": 0.22
     },
     {
       "date": "2026-11-23",
-      "tone": 1.49
+      "tone": 1.49,
+      "ma7": 1.56,
+      "z_score": 0.06
     },
     {
       "date": "2026-11-24",
-      "tone": 1.55
+      "tone": 1.55,
+      "ma7": 1.56,
+      "z_score": 0.15
     },
     {
       "date": "2026-11-25",
-      "tone": 0.9
+      "tone": 0.9,
+      "ma7": 1.34,
+      "z_score": -0.82
     },
     {
       "date": "2026-11-26",
-      "tone": 0.91
+      "tone": 0.91,
+      "ma7": 1.46,
+      "z_score": -0.81
     },
     {
       "date": "2026-11-27",
-      "tone": 1.2
+      "tone": 1.2,
+      "ma7": 1.47,
+      "z_score": -0.37
     },
     {
       "date": "2026-11-28",
-      "tone": 2.02
+      "tone": 2.02,
+      "ma7": 1.38,
+      "z_score": 0.85
     },
     {
       "date": "2026-11-29",
-      "tone": 1.86
+      "tone": 1.86,
+      "ma7": 1.42,
+      "z_score": 0.61
     },
     {
       "date": "2026-11-30",
-      "tone": 1.63
+      "tone": 1.63,
+      "ma7": 1.44,
+      "z_score": 0.27
     },
     {
       "date": "2026-12-01",
-      "tone": 1.34
+      "tone": 1.34,
+      "ma7": 1.41,
+      "z_score": -0.16
     },
     {
       "date": "2026-12-02",
-      "tone": 1.32
+      "tone": 1.32,
+      "ma7": 1.47,
+      "z_score": -0.19
     },
     {
       "date": "2026-12-03",
-      "tone": 1.36
+      "tone": 1.36,
+      "ma7": 1.53,
+      "z_score": -0.13
     },
     {
       "date": "2026-12-04",
-      "tone": 1.08
+      "tone": 1.08,
+      "ma7": 1.52,
+      "z_score": -0.55
     },
     {
       "date": "2026-12-05",
-      "tone": 1.56
+      "tone": 1.56,
+      "ma7": 1.45,
+      "z_score": 0.16
     },
     {
       "date": "2026-12-06",
-      "tone": 2.21
+      "tone": 2.21,
+      "ma7": 1.5,
+      "z_score": 1.13
     },
     {
       "date": "2026-12-07",
-      "tone": 1.79
+      "tone": 1.79,
+      "ma7": 1.52,
+      "z_score": 0.51
     },
     {
       "date": "2026-12-08",
-      "tone": 0.61
+      "tone": 0.61,
+      "ma7": 1.42,
+      "z_score": -1.25
     },
     {
       "date": "2026-12-09",
-      "tone": 1.53
+      "tone": 1.53,
+      "ma7": 1.45,
+      "z_score": 0.12
     },
     {
       "date": "2026-12-10",
-      "tone": 1.93
+      "tone": 1.93,
+      "ma7": 1.53,
+      "z_score": 0.72
     },
     {
       "date": "2026-12-12",
-      "tone": 2.55
+      "tone": 2.55,
+      "ma7": 1.74,
+      "z_score": 1.64
     },
     {
       "date": "2026-12-13",
-      "tone": 1.38
+      "tone": 1.38,
+      "ma7": 1.71,
+      "z_score": -0.1
     },
     {
       "date": "2026-12-14",
-      "tone": -0.4
+      "tone": -0.4,
+      "ma7": 1.34,
+      "z_score": -2.76
     },
     {
       "date": "2026-12-15",
-      "tone": 1.75
+      "tone": 1.75,
+      "ma7": 1.34,
+      "z_score": 0.45
     },
     {
       "date": "2026-12-16",
-      "tone": 1.28
+      "tone": 1.28,
+      "ma7": 1.43,
+      "z_score": -0.25
     }
   ],
-  "topic_summary": [
+  "world_articles": [],
+  "vn_articles": [
     {
+      "title": "8 lần đấu giá bất thành, khu đất sân vận động Chi Lăng giảm gần 2.000 tỉ đồng",
+      "url": "https://thanhnien.vn/8-lan-dau-gia-bat-thanh-khu-dat-san-van-dong-chi-lang-giam-gan-2000-ti-dong-185261217145734431.htm",
+      "domain": "thanhnien.vn",
+      "source_name": "Thanh Niên",
+      "country": "Vietnam",
+      "language": "Vietnamese",
+      "date": "17/12",
+      "sort_ts": "2026-12-17T08:57:00Z",
       "topic": "Khác",
-      "total": 16,
-      "positive": 6,
-      "negative": 10
+      "origin": "vn_rss",
+      "is_vn": true
     },
     {
-      "topic": "Kinh tế & Tài chính",
-      "total": 11,
-      "positive": 9,
-      "negative": 2
+      "title": "Thiết lập trên Windows 11 có thể khiến tai nghe Bluetooth nghe dở hơn",
+      "url": "https://thanhnien.vn/thiet-lap-tren-windows-11-co-the-khien-tai-nghe-bluetooth-nghe-do-hon-185261217111956416.htm",
+      "domain": "thanhnien.vn",
+      "source_name": "Thanh Niên",
+      "country": "Vietnam",
+      "language": "Vietnamese",
+      "date": "17/12",
+      "sort_ts": "2026-12-17T08:50:00Z",
+      "topic": "Khác",
+      "origin": "vn_rss",
+      "is_vn": true
     },
     {
-      "topic": "Chính trị & Đối ngoại",
-      "total": 2,
-      "positive": 0,
-      "negative": 2
+      "title": "Xem bắn pháo hoa chào năm mới 2027 ở Khánh Hòa tại đâu?",
+      "url": "https://thanhnien.vn/xem-ban-phao-hoa-chao-nam-moi-2027-o-khanh-hoa-tai-dau-185261217150842228.htm",
+      "domain": "thanhnien.vn",
+      "source_name": "Thanh Niên",
+      "country": "Vietnam",
+      "language": "Vietnamese",
+      "date": "17/12",
+      "sort_ts": "2026-12-17T08:47:00Z",
+      "topic": "Khác",
+      "origin": "vn_rss",
+      "is_vn": true
     },
     {
+      "title": "Cảnh sát California thu hồi số chip Nvidia bị trộm trị giá 200 triệu USD",
+      "url": "https://thanhnien.vn/canh-sat-california-thu-hoi-so-chip-nvidia-bi-trom-tri-gia-200-trieu-usd-185261217140840141.htm",
+      "domain": "thanhnien.vn",
+      "source_name": "Thanh Niên",
+      "country": "Vietnam",
+      "language": "Vietnamese",
+      "date": "17/12",
+      "sort_ts": "2026-12-17T08:37:00Z",
+      "topic": "Công nghệ & AI",
+      "origin": "vn_rss",
+      "is_vn": true
+    },
+    {
+      "title": "TP.HCM chú trọng phát huy trí tuệ, kinh nghiệm của hơn 1,6 triệu người cao tuổi",
+      "url": "https://thanhnien.vn/tphcm-chu-trong-phat-huy-tri-tue-kinh-nghiem-cua-hon-16-trieu-nguoi-cao-tuoi-185261217145942788.htm",
+      "domain": "thanhnien.vn",
+      "source_name": "Thanh Niên",
+      "country": "Vietnam",
+      "language": "Vietnamese",
+      "date": "17/12",
+      "sort_ts": "2026-12-17T08:28:00Z",
+      "topic": "Khác",
+      "origin": "vn_rss",
+      "is_vn": true
+    },
+    {
+      "title": "Pháp lần đầu để Đức quan sát tập trận mô phỏng tấn công hạt nhân",
+      "url": "https://dantri.com.vn/the-gioi/phap-lan-dau-de-duc-quan-sat-tap-tran-mo-phong-tan-cong-hat-nhan-20261217151335504.htm",
+      "domain": "dantri.com.vn",
+      "source_name": "Dân trí",
+      "country": "Vietnam",
+      "language": "Vietnamese",
+      "date": "17/12",
+      "sort_ts": "2026-12-17T08:25:15Z",
+      "topic": "Khác",
+      "origin": "vn_rss",
+      "is_vn": true
+    },
+    {
+      "title": "Robot đã đảm nhận nhiều việc, người trẻ học gì để không bị thay thế?",
+      "url": "https://thanhnien.vn/robot-da-dam-nhan-nhieu-viec-nguoi-tre-hoc-gi-de-khong-bi-thay-the-185261217145542367.htm",
+      "domain": "thanhnien.vn",
+      "source_name": "Thanh Niên",
+      "country": "Vietnam",
+      "language": "Vietnamese",
+      "date": "17/12",
+      "sort_ts": "2026-12-17T08:25:00Z",
+      "topic": "Công nghệ & AI",
+      "origin": "vn_rss",
+      "is_vn": true
+    },
+    {
+      "title": "Boeing 777X: Dòng tàu bay sẽ mở ra trải nghiệm khoang hạng Nhất cho hàng không Việt",
+      "url": "https://dantri.com.vn/kinh-doanh/boeing-777x-dong-tau-bay-se-mo-ra-trai-nghiem-khoang-hang-nhat-cho-hang-khong-viet-20261217150614535.htm",
+      "domain": "dantri.com.vn",
+      "source_name": "Dân trí",
+      "country": "Vietnam",
+      "language": "Vietnamese",
+      "date": "17/12",
+      "sort_ts": "2026-12-17T08:24:39Z",
       "topic": "Du lịch & Văn hóa",
-      "total": 1,
-      "positive": 0,
-      "negative": 1
-    }
-  ],
-  "positive_articles": [
-    {
-      "title": "Indian textile exporters may see higher orders , capacity utilisation after US trade deal : Report",
-      "url": "http://www.shanghaisun.com/news/279506604/indian-textile-exporters-may-see-higher-orders-capacity-utilisation-after-us-trade-deal-report",
-      "domain": "shanghaisun.com",
-      "date": "16/12",
-      "topic": "Kinh tế & Tài chính"
+      "origin": "vn_rss",
+      "is_vn": true
     },
     {
-      "title": "Bring down business costs , outperform Vietnam : Amitabh Kant message to states after India Canada trade deal",
-      "url": "https://www.businesstoday.in/latest/economy/story/bring-down-business-costs-outperform-mexico-and-vietnam-amitabh-kants-message-to-states-after-india-canada-trade-deal-572979-2026-12-13",
-      "domain": "businesstoday.in",
-      "date": "13/12",
-      "topic": "Kinh tế & Tài chính"
+      "title": "Vì sao Hàn Quốc dùng robot thay binh sĩ canh gác biên giới?",
+      "url": "https://dantri.com.vn/the-gioi/vi-sao-han-quoc-dung-robot-thay-binh-si-canh-gac-bien-gioi-20261217145114445.htm",
+      "domain": "dantri.com.vn",
+      "source_name": "Dân trí",
+      "country": "Vietnam",
+      "language": "Vietnamese",
+      "date": "17/12",
+      "sort_ts": "2026-12-17T08:23:00Z",
+      "topic": "Công nghệ & AI",
+      "origin": "vn_rss",
+      "is_vn": true
     },
     {
-      "title": "Philips launches regional alliance to advance cardiovascular ultrasound imaging across Asia Pacific",
-      "url": "http://www.sydneysun.com/news/279506332/philips-launches-regional-alliance-to-advance-cardiovascular-ultrasound-imaging-across-asia-pacific",
-      "domain": "sydneysun.com",
-      "date": "16/12",
-      "topic": "Khác"
+      "title": "Số thu thuế từ thu nhập cá nhân, xổ số, nhà đất... tăng",
+      "url": "https://thanhnien.vn/so-thu-thue-tu-thu-nhap-ca-nhan-xo-so-nha-dat-tang-18526121715122902.htm",
+      "domain": "thanhnien.vn",
+      "source_name": "Thanh Niên",
+      "country": "Vietnam",
+      "language": "Vietnamese",
+      "date": "17/12",
+      "sort_ts": "2026-12-17T08:20:00Z",
+      "topic": "Kinh tế & Tài chính",
+      "origin": "vn_rss",
+      "is_vn": true
     },
     {
-      "title": "India - US trade deal could create 10 lakh jobs , benefit USD 30 billion exports : CTI",
-      "url": "http://www.cambodiantimes.com/news/279504470/india-us-trade-deal-could-create-10-lakh-jobs-benefit-usd-30-billion-exports-cti",
-      "domain": "cambodiantimes.com",
-      "date": "15/12",
-      "topic": "Kinh tế & Tài chính"
+      "title": "Vụ thầy giáo tát học sinh trong giờ học ở Hà Nội: Tạm đình chỉ công tác",
+      "url": "https://dantri.com.vn/giao-duc/vu-thay-giao-tat-hoc-sinh-trong-gio-hoc-o-ha-noi-tam-dinh-chi-cong-tac-20261217151243780.htm",
+      "domain": "dantri.com.vn",
+      "source_name": "Dân trí",
+      "country": "Vietnam",
+      "language": "Vietnamese",
+      "date": "17/12",
+      "sort_ts": "2026-12-17T08:16:41Z",
+      "topic": "Xã hội & Pháp luật",
+      "origin": "vn_rss",
+      "is_vn": true
     },
     {
-      "title": "Gruffalo author Julia Donaldson among those to receive honours at Windsor",
-      "url": "https://www.leaderlive.co.uk/news/national/26817967.gruffalo-author-julia-donaldson-among-receive-honours-windsor/",
-      "domain": "leaderlive.co.uk",
-      "date": "15/12",
-      "topic": "Khác"
+      "title": "Tòa quay trở lại xét hỏi Shark Thủy về việc sử dụng hơn 15.000 tỷ đồng",
+      "url": "https://dantri.com.vn/phap-luat/toa-quay-tro-lai-xet-hoi-shark-thuy-ve-viec-su-dung-hon-15000-ty-dong-20261217135117546.htm",
+      "domain": "dantri.com.vn",
+      "source_name": "Dân trí",
+      "country": "Vietnam",
+      "language": "Vietnamese",
+      "date": "17/12",
+      "sort_ts": "2026-12-17T08:15:00Z",
+      "topic": "Khác",
+      "origin": "vn_rss",
+      "is_vn": true
     },
     {
-      "title": "17 % US tariff to give Indian exports competitive edge over Asian rivals under interim trade deal",
-      "url": "http://www.bangladeshsun.com/news/279504005/17-us-tariff-to-give-indian-exports-competitive-edge-over-asian-rivals-under-interim-trade-deal",
-      "domain": "bangladeshsun.com",
-      "date": "15/12",
-      "topic": "Kinh tế & Tài chính"
+      "title": "Quyết định Thành lập Hội đồng điều phối vùng Thủ đô",
+      "url": "https://dantri.com.vn/bat-dong-san/quyet-dinh-thanh-lap-hoi-dong-dieu-phoi-vung-thu-do-20261217143934373.htm",
+      "domain": "dantri.com.vn",
+      "source_name": "Dân trí",
+      "country": "Vietnam",
+      "language": "Vietnamese",
+      "date": "17/12",
+      "sort_ts": "2026-12-17T08:14:18Z",
+      "topic": "Khác",
+      "origin": "vn_rss",
+      "is_vn": true
     },
     {
-      "title": "Envision Energy and Tài Tâm Group Deepen Strategic Partnership with 84 MW Wind Projects in Vietnam , Strengthening Southeast Asia Future Energy Systems",
-      "url": "https://www.prnewswire.com/news-releases/envision-energy-and-tai-tam-group-deepen-strategic-partnership-with-84-mw-wind-projects-in-vietnam-strengthening-southeast-asias-future-energy-systems-302967251.html",
-      "domain": "prnewswire.com",
-      "date": "15/12",
-      "topic": "Khác"
+      "title": "Giá xăng dầu mới nhất hôm nay, áp dụng ngay từ 15 giờ  ngày 17.12",
+      "url": "https://thanhnien.vn/gia-xang-dau-moi-nhat-hom-nay-ap-dung-ngay-tu-15-gio-ngay-1712-185261217150155181.htm",
+      "domain": "thanhnien.vn",
+      "source_name": "Thanh Niên",
+      "country": "Vietnam",
+      "language": "Vietnamese",
+      "date": "17/12",
+      "sort_ts": "2026-12-17T08:14:00Z",
+      "topic": "Khác",
+      "origin": "vn_rss",
+      "is_vn": true
     },
     {
-      "title": "Father of trade deal : CTI thanks PM Modi for India - US trade agreement , projects 10 lakh new jobs",
-      "url": "http://www.indiagazette.com/news/279506606/father-of-trade-deal-cti-thanks-pm-modi-for-india-us-trade-agreement-projects-10-lakh-new-jobs",
-      "domain": "indiagazette.com",
-      "date": "16/12",
-      "topic": "Kinh tế & Tài chính"
+      "title": "Đưa nghiên cứu ra thị trường: 3 câu hỏi cần nhà khoa học trả lời",
+      "url": "https://dantri.com.vn/giao-duc/dua-nghien-cuu-ra-thi-truong-3-cau-hoi-can-nha-khoa-hoc-tra-loi-20261217150653023.htm",
+      "domain": "dantri.com.vn",
+      "source_name": "Dân trí",
+      "country": "Vietnam",
+      "language": "Vietnamese",
+      "date": "17/12",
+      "sort_ts": "2026-12-17T08:13:38Z",
+      "topic": "Kinh tế & Tài chính",
+      "origin": "vn_rss",
+      "is_vn": true
     },
     {
-      "title": "A step forward | The Shillong Times",
-      "url": "https://theshillongtimes.com/2026/12/16/a-step-forward-2/",
-      "domain": "theshillongtimes.com",
-      "date": "16/12",
-      "topic": "Khác"
+      "title": "Tăng Duy Tân lên sân khấu tặng hoa Bích Phương sau màn cầu hôn gây chú ý",
+      "url": "https://dantri.com.vn/giai-tri/tang-duy-tan-len-san-khau-tang-hoa-bich-phuong-sau-man-cau-hon-gay-chu-y-20261217115600245.htm",
+      "domain": "dantri.com.vn",
+      "source_name": "Dân trí",
+      "country": "Vietnam",
+      "language": "Vietnamese",
+      "date": "17/12",
+      "sort_ts": "2026-12-17T08:11:59Z",
+      "topic": "Khác",
+      "origin": "vn_rss",
+      "is_vn": true
     },
     {
-      "title": "Giriraj Singh credits Modi govt for expanding India export opportunities , targets USD 100 billion in textile exports",
-      "url": "http://www.newzealandstar.com/news/279508201/giriraj-singh-credits-modi-govt-for-expanding-india-export-opportunities-targets-usd-100-billion-in-textile-exports",
-      "domain": "newzealandstar.com",
-      "date": "16/12",
-      "topic": "Kinh tế & Tài chính"
+      "title": "Vé máy bay Tết từ TPHCM về miền Trung: Nhiều chặng hết chỗ, có nơi 6,6 triệu đồng/chiều",
+      "url": "https://dantri.com.vn/kinh-doanh/ve-may-bay-tet-tu-tphcm-ve-mien-trung-nhieu-chang-het-cho-co-noi-66-trieu-dongchieu-20261217144652935.htm",
+      "domain": "dantri.com.vn",
+      "source_name": "Dân trí",
+      "country": "Vietnam",
+      "language": "Vietnamese",
+      "date": "17/12",
+      "sort_ts": "2026-12-17T08:10:22Z",
+      "topic": "Khác",
+      "origin": "vn_rss",
+      "is_vn": true
     },
     {
-      "title": "India - US trade deal to boost textile exports , improve competitiveness against Vietnam , Bangladesh",
-      "url": "https://www.thehindubusinessline.com/economy/india-us-trade-deal-to-boost-textile-exports-improve-competitiveness-against-vietnam-bangladesh/article71816444.ece",
-      "domain": "thehindubusinessline.com",
-      "date": "15/12",
-      "topic": "Kinh tế & Tài chính"
+      "title": "Giảm nghèo ở Đà Nẵng: Không chỉ trao cần câu, phải tạo sinh kế bền vững",
+      "url": "https://dantri.com.vn/lao-dong-viec-lam/giam-ngheo-o-da-nang-khong-chi-trao-can-cau-phai-tao-sinh-ke-ben-vung-20261216151525727.htm",
+      "domain": "dantri.com.vn",
+      "source_name": "Dân trí",
+      "country": "Vietnam",
+      "language": "Vietnamese",
+      "date": "17/12",
+      "sort_ts": "2026-12-17T08:09:00Z",
+      "topic": "Khác",
+      "origin": "vn_rss",
+      "is_vn": true
     },
     {
-      "title": "India - US trade deal : How a $500 billion ambition could reshape the fortunes of nearly 50 stocks",
-      "url": "https://economictimes.indiatimes.com/markets/stocks/news/first-canada-now-india-us-trade-deal-puts-nearly-50-stocks-under-spotlight-as-nations-eye-500-billion-by-2030/articleshow/136745241.cms",
-      "domain": "economictimes.indiatimes.com",
-      "date": "15/12",
-      "topic": "Kinh tế & Tài chính"
+      "title": "Nhìn tượng gỗ giật mình ngỡ voi thật: Những tác phẩm hoàn thiện vào đêm muộn",
+      "url": "https://thanhnien.vn/nhin-tuong-go-giat-minh-ngo-voi-that-nhung-tac-pham-hoan-thien-vao-dem-muon-185261217135017759.htm",
+      "domain": "thanhnien.vn",
+      "source_name": "Thanh Niên",
+      "country": "Vietnam",
+      "language": "Vietnamese",
+      "date": "17/12",
+      "sort_ts": "2026-12-17T08:05:00Z",
+      "topic": "Khác",
+      "origin": "vn_rss",
+      "is_vn": true
     },
     {
-      "title": "Globe Santa delivers for kids who are used to going without",
-      "url": "https://www.bostonglobe.com/2026/12/16/metro/globe-santa-delivers-kids-who-are-used-going-without/",
-      "domain": "bostonglobe.com",
-      "date": "16/12",
-      "topic": "Khác"
+      "title": "Tỷ giá trung tâm tăng 2,4% từ đầu năm",
+      "url": "https://dantri.com.vn/kinh-doanh/ty-gia-trung-tam-tang-24-tu-dau-nam-20261217142827437.htm",
+      "domain": "dantri.com.vn",
+      "source_name": "Dân trí",
+      "country": "Vietnam",
+      "language": "Vietnamese",
+      "date": "17/12",
+      "sort_ts": "2026-12-17T08:04:40Z",
+      "topic": "Kinh tế & Tài chính",
+      "origin": "vn_rss",
+      "is_vn": true
     },
     {
-      "title": "US signs trade deals with Vietnam and India at G20 in Miami",
-      "url": "https://asia.nikkei.com/spotlight/g-20-summit-2/us-signs-trade-deals-with-vietnam-and-india-at-g20-in-miami",
-      "domain": "asia.nikkei.com",
-      "date": "15/12",
-      "topic": "Kinh tế & Tài chính"
+      "title": "Doanh nghiệp Việt đưa ESG vào từng khâu sản xuất kinh doanh thế nào?",
+      "url": "https://dantri.com.vn/kinh-doanh/doanh-nghiep-viet-dua-esg-vao-tung-khau-san-xuat-kinh-doanh-the-nao-20261217104528010.htm",
+      "domain": "dantri.com.vn",
+      "source_name": "Dân trí",
+      "country": "Vietnam",
+      "language": "Vietnamese",
+      "date": "17/12",
+      "sort_ts": "2026-12-17T08:04:27Z",
+      "topic": "Kinh tế & Tài chính",
+      "origin": "vn_rss",
+      "is_vn": true
     },
     {
-      "title": "Trump and To Lam sign",
-      "url": "http://www.indiagazette.com/news/279504157/trump-and-to-lam-sign-gold-standard-us-vietnam-trade-deal-vowing-tariff-cuts-and-major-purchases",
-      "domain": "indiagazette.com",
-      "date": "15/12",
-      "topic": "Khác"
-    }
-  ],
-  "negative_articles": [
-    {
-      "title": "Brits warned over jail risk for getting  drunk  in Vietnam",
-      "url": "https://www.ealingtimes.co.uk/news/national/uk-today/26815484.brits-warned-jail-risk-getting-drunk-vietnam/",
-      "domain": "ealingtimes.co.uk",
-      "date": "14/12",
-      "topic": "Khác"
+      "title": "Thủ tướng: Tuyệt đối không để cài cắm lợi ích nhóm trong các văn bản, chính sách",
+      "url": "https://thanhnien.vn/thu-tuong-tuyet-doi-khong-de-cai-cam-loi-ich-nhom-trong-cac-van-ban-chinh-sach-185261217144254449.htm",
+      "domain": "thanhnien.vn",
+      "source_name": "Thanh Niên",
+      "country": "Vietnam",
+      "language": "Vietnamese",
+      "date": "17/12",
+      "sort_ts": "2026-12-17T08:04:00Z",
+      "topic": "Chính trị & Đối ngoại",
+      "origin": "vn_rss",
+      "is_vn": true
     },
     {
-      "title": "Wed , Dec 16 - The New Hampshire Gazette",
-      "url": "https://www.nhgazette.com/2026/12/16/wed-dec-16-2/",
-      "domain": "nhgazette.com",
-      "date": "16/12",
-      "topic": "Khác"
+      "title": "Con gái Angelina Jolie lần đầu nói về nỗi khổ vì sinh ra đã nổi tiếng",
+      "url": "https://dantri.com.vn/giai-tri/con-gai-angelina-jolie-lan-dau-noi-ve-noi-kho-vi-sinh-ra-da-noi-tieng-20261217115007094.htm",
+      "domain": "dantri.com.vn",
+      "source_name": "Dân trí",
+      "country": "Vietnam",
+      "language": "Vietnamese",
+      "date": "17/12",
+      "sort_ts": "2026-12-17T08:00:00Z",
+      "topic": "Khác",
+      "origin": "vn_rss",
+      "is_vn": true
     },
     {
-      "title": "Asean News Headlines at 10pm on Wednesday ( Dec 16 , 2026 )",
-      "url": "https://www.thestar.com.my/aseanplus/aseanplus-news/2026/12/17/asean-news-headlines-at-10pm-on-wednesday-dec-16-2026",
-      "domain": "thestar.com.my",
-      "date": "16/12",
-      "topic": "Chính trị & Đối ngoại"
+      "title": "Tranh luận bỏ bảo hiểm xe máy bắt buộc: Kinh nghiệm thế giới ra sao?",
+      "url": "https://dantri.com.vn/kinh-doanh/tranh-luan-bo-bao-hiem-xe-may-bat-buoc-kinh-nghiem-the-gioi-ra-sao-20261217130612545.htm",
+      "domain": "dantri.com.vn",
+      "source_name": "Dân trí",
+      "country": "Vietnam",
+      "language": "Vietnamese",
+      "date": "17/12",
+      "sort_ts": "2026-12-17T07:58:10Z",
+      "topic": "Khác",
+      "origin": "vn_rss",
+      "is_vn": true
     },
     {
-      "title": "A find in Ethiopia shows early human relatives butchered an elephant for food 2 . 6 million years ago",
-      "url": "https://www.whec.com/ap-top-news/a-find-in-ethiopia-shows-early-human-relatives-butchered-an-elephant-for-food-2-6-million-years-ago/",
-      "domain": "whec.com",
-      "date": "13/12",
-      "topic": "Du lịch & Văn hóa"
+      "title": "RAM DDR5 giảm giá gần 40%, cơn sốt bộ nhớ đang dần hạ nhiệt?",
+      "url": "https://thanhnien.vn/ram-ddr5-giam-gia-gan-40-con-sot-bo-nho-dang-dan-ha-nhiet-185261217143106921.htm",
+      "domain": "thanhnien.vn",
+      "source_name": "Thanh Niên",
+      "country": "Vietnam",
+      "language": "Vietnamese",
+      "date": "17/12",
+      "sort_ts": "2026-12-17T07:57:00Z",
+      "topic": "Khác",
+      "origin": "vn_rss",
+      "is_vn": true
     },
     {
-      "title": "Burnham to  unreservedly  condemn invasion of Ukraine in meeting with Putin | Wilts and Gloucestershire Standard",
-      "url": "https://www.wiltsglosstandard.co.uk/news/national/26816563.burnham-unreservedly-condemn-invasion-ukraine-meeting-putin/",
-      "domain": "wiltsglosstandard.co.uk",
-      "date": "14/12",
-      "topic": "Khác"
+      "title": "Ông bà ngoại yên lòng khi cháu được bảo trợ đến trưởng thành",
+      "url": "https://thanhnien.vn/ong-ba-ngoai-yen-long-khi-chau-duoc-bao-tro-den-truong-thanh-185261216154752716.htm",
+      "domain": "thanhnien.vn",
+      "source_name": "Thanh Niên",
+      "country": "Vietnam",
+      "language": "Vietnamese",
+      "date": "17/12",
+      "sort_ts": "2026-12-17T07:56:00Z",
+      "topic": "Khác",
+      "origin": "vn_rss",
+      "is_vn": true
     },
     {
-      "title": "Burnham to  unreservedly  condemn invasion of Ukraine in meeting with Putin",
-      "url": "https://www.countytimes.co.uk/news/national/26816563.burnham-unreservedly-condemn-invasion-ukraine-meeting-putin/",
-      "domain": "countytimes.co.uk",
-      "date": "14/12",
-      "topic": "Khác"
+      "title": "Làm mới diện mạo mùa lễ hội với trang sức vàng 24K DOJI",
+      "url": "https://dantri.com.vn/kinh-doanh/lam-moi-dien-mao-mua-le-hoi-voi-trang-suc-vang-24k-doji-20261217141018630.htm",
+      "domain": "dantri.com.vn",
+      "source_name": "Dân trí",
+      "country": "Vietnam",
+      "language": "Vietnamese",
+      "date": "17/12",
+      "sort_ts": "2026-12-17T07:53:00Z",
+      "topic": "Du lịch & Văn hóa",
+      "origin": "vn_rss",
+      "is_vn": true
     },
     {
-      "title": "Trump , Vietnam To Lam sign trade deal , Boeing purchases included",
-      "url": "https://article.wn.com/view/2026/12/15/Trump_Vietnams_To_Lam_sign_trade_deal_Boeing_purchases_inclu/",
-      "domain": "article.wn.com",
-      "date": "15/12",
-      "topic": "Kinh tế & Tài chính"
+      "title": "Chủ tịch Quốc hội: Điều người theo việc, không để nơi quá tải, nơi nhàn rỗi",
+      "url": "https://dantri.com.vn/thoi-su/chu-tich-quoc-hoi-dieu-nguoi-theo-viec-khong-de-noi-qua-tai-noi-nhan-roi-20261217144627431.htm",
+      "domain": "dantri.com.vn",
+      "source_name": "Dân trí",
+      "country": "Vietnam",
+      "language": "Vietnamese",
+      "date": "17/12",
+      "sort_ts": "2026-12-17T07:52:38Z",
+      "topic": "Chính trị & Đối ngoại",
+      "origin": "vn_rss",
+      "is_vn": true
     },
     {
-      "title": "US Congressional Dems Already Disappointing on Multiple Fronts",
-      "url": "https://www.nakedcapitalism.com/2026/12/us-congressional-dems-already-disappointing-on-multiple-fronts-jeffries-schatz-war.html",
-      "domain": "nakedcapitalism.com",
-      "date": "16/12",
-      "topic": "Khác"
+      "title": "Công an TP.HCM xác minh clip người đàn ông đánh bạn gái tại quán bún đậu",
+      "url": "https://thanhnien.vn/cong-an-tphcm-xac-minh-clip-nguoi-dan-ong-danh-ban-gai-tai-quan-bun-dau-185261217141500197.htm",
+      "domain": "thanhnien.vn",
+      "source_name": "Thanh Niên",
+      "country": "Vietnam",
+      "language": "Vietnamese",
+      "date": "17/12",
+      "sort_ts": "2026-12-17T07:52:00Z",
+      "topic": "Xã hội & Pháp luật",
+      "origin": "vn_rss",
+      "is_vn": true
     },
     {
-      "title": "Draft - Dodger Donald Trump Roasted for His Comments on Joining Military",
-      "url": "https://www.thedailybeast.com/draft-dodger-donald-trump-roasted-for-his-comments-on-joining-military",
-      "domain": "thedailybeast.com",
-      "date": "10/12",
-      "topic": "Chính trị & Đối ngoại"
+      "title": "Khởi tố 16 người trong nhóm bắt giữ bé gái, môi giới mại dâm ở TPHCM",
+      "url": "https://dantri.com.vn/phap-luat/khoi-to-16-nguoi-trong-nhom-bat-giu-be-gai-moi-gioi-mai-dam-o-tphcm-20261217144324664.htm",
+      "domain": "dantri.com.vn",
+      "source_name": "Dân trí",
+      "country": "Vietnam",
+      "language": "Vietnamese",
+      "date": "17/12",
+      "sort_ts": "2026-12-17T07:51:29Z",
+      "topic": "Xã hội & Pháp luật",
+      "origin": "vn_rss",
+      "is_vn": true
     },
     {
-      "title": "International River 2026 Year in Review - International Rivers",
-      "url": "https://www.internationalrivers.org/news/international-rivers-2026-year-in-review/",
-      "domain": "internationalrivers.org",
-      "date": "16/12",
-      "topic": "Khác"
+      "title": "Tổng thống Ukraine chia sẻ khoảnh khắc nhớ nhất năm",
+      "url": "https://dantri.com.vn/the-gioi/tong-thong-ukraine-chia-se-khoanh-khac-nho-nhat-nam-20261217144005412.htm",
+      "domain": "dantri.com.vn",
+      "source_name": "Dân trí",
+      "country": "Vietnam",
+      "language": "Vietnamese",
+      "date": "17/12",
+      "sort_ts": "2026-12-17T07:51:29Z",
+      "topic": "Khác",
+      "origin": "vn_rss",
+      "is_vn": true
     },
     {
-      "title": "Last Week At The Sh * t Show – 13Dec26",
-      "url": "https://lobotero.com/2026/12/13/last-week-at-the-sht-show-13dec26/",
-      "domain": "lobotero.com",
-      "date": "13/12",
-      "topic": "Khác"
+      "title": "Tổ chức lại lưu thông tại nút giao quan trọng bậc nhất ở\nHải Phòng",
+      "url": "https://thanhnien.vn/to-chuc-lai-luu-thong-tai-nut-giao-quan-trong-bac-nhat-ohai-phong-185261217123934682.htm",
+      "domain": "thanhnien.vn",
+      "source_name": "Thanh Niên",
+      "country": "Vietnam",
+      "language": "Vietnamese",
+      "date": "17/12",
+      "sort_ts": "2026-12-17T07:51:00Z",
+      "topic": "Khác",
+      "origin": "vn_rss",
+      "is_vn": true
     },
     {
-      "title": "13 December 2026 – In Saner Thought",
-      "url": "https://lobotero.com/2026/12/13/",
-      "domain": "lobotero.com",
-      "date": "13/12",
-      "topic": "Khác"
+      "title": "Khởi tố chủ cơ sở trộn đậu nành làm giả cà phê, thu giữ gần 2,8 tấn hàng hóa",
+      "url": "https://thanhnien.vn/khoi-to-chu-co-so-tron-dau-nanh-lam-gia-ca-phe-thu-giu-gan-28-tan-hang-hoa-185261217140921724.htm",
+      "domain": "thanhnien.vn",
+      "source_name": "Thanh Niên",
+      "country": "Vietnam",
+      "language": "Vietnamese",
+      "date": "17/12",
+      "sort_ts": "2026-12-17T07:50:00Z",
+      "topic": "Xã hội & Pháp luật",
+      "origin": "vn_rss",
+      "is_vn": true
     },
     {
-      "title": "Boeing stock down on 777X engine setback , as first deliveries may be at risk",
-      "url": "https://www.aol.com/articles/boeing-stock-down-777x-engine-171214000.html",
-      "domain": "aol.com",
-      "date": "14/12",
-      "topic": "Kinh tế & Tài chính"
+      "title": "Giám đốc một công ty thẩm định giá bị thu hồi thẻ trong gần 3 tháng",
+      "url": "https://dantri.com.vn/thoi-su/giam-doc-mot-cong-ty-tham-dinh-gia-bi-thu-hoi-the-trong-gan-3-thang-20261217144007846.htm",
+      "domain": "dantri.com.vn",
+      "source_name": "Dân trí",
+      "country": "Vietnam",
+      "language": "Vietnamese",
+      "date": "17/12",
+      "sort_ts": "2026-12-17T07:49:06Z",
+      "topic": "Khác",
+      "origin": "vn_rss",
+      "is_vn": true
     },
     {
-      "title": "Anwar should defend PDA with same dedication shown to MA63 , says Zaid",
-      "url": "https://www.freemalaysiatoday.com/category/nation/2026/12/15/anwar-should-defend-pda-with-same-dedication-shown-to-ma63-says-zaid",
-      "domain": "freemalaysiatoday.com",
-      "date": "15/12",
-      "topic": "Khác"
+      "title": "Việt Nam có mức sinh thấp nhất từ trước tới nay",
+      "url": "https://dantri.com.vn/suc-khoe/viet-nam-co-muc-sinh-thap-nhat-tu-truoc-toi-nay-20261217143709552.htm",
+      "domain": "dantri.com.vn",
+      "source_name": "Dân trí",
+      "country": "Vietnam",
+      "language": "Vietnamese",
+      "date": "17/12",
+      "sort_ts": "2026-12-17T07:45:28Z",
+      "topic": "Khác",
+      "origin": "vn_rss",
+      "is_vn": true
     },
     {
-      "title": "The divider in chief revisits the good old days",
-      "url": "https://www.americanthinker.com/blog/2026/12/the-divider-in-chief-revisits-the-good-old-days/",
-      "domain": "americanthinker.com",
-      "date": "16/12",
-      "topic": "Khác"
+      "title": "Công ty Thủy điện Buôn Kuốp chủ động điều tiết nước chuẩn bị cho mùa khô 2027",
+      "url": "https://dantri.com.vn/kinh-doanh/cong-ty-thuy-dien-buon-kuop-chu-dong-dieu-tiet-nuoc-chuan-bi-cho-mua-kho-2027-20261217140307543.htm",
+      "domain": "dantri.com.vn",
+      "source_name": "Dân trí",
+      "country": "Vietnam",
+      "language": "Vietnamese",
+      "date": "17/12",
+      "sort_ts": "2026-12-17T07:44:00Z",
+      "topic": "Khác",
+      "origin": "vn_rss",
+      "is_vn": true
+    },
+    {
+      "title": "Mưu sinh dưới cái nắng như đổ lửa những ngày cận Noel",
+      "url": "https://thanhnien.vn/muu-sinh-duoi-cai-nang-nhu-do-lua-nhung-ngay-can-noel-185261217140157027.htm",
+      "domain": "thanhnien.vn",
+      "source_name": "Thanh Niên",
+      "country": "Vietnam",
+      "language": "Vietnamese",
+      "date": "17/12",
+      "sort_ts": "2026-12-17T07:41:00Z",
+      "topic": "Khác",
+      "origin": "vn_rss",
+      "is_vn": true
+    },
+    {
+      "title": "Giá xăng dầu giảm mạnh, có loại giảm hơn 1.600 đồng/lít",
+      "url": "https://dantri.com.vn/kinh-doanh/gia-xang-dau-giam-manh-co-loai-giam-hon-1600-donglit-20261217134623125.htm",
+      "domain": "dantri.com.vn",
+      "source_name": "Dân trí",
+      "country": "Vietnam",
+      "language": "Vietnamese",
+      "date": "17/12",
+      "sort_ts": "2026-12-17T07:39:44Z",
+      "topic": "Khác",
+      "origin": "vn_rss",
+      "is_vn": true
+    },
+    {
+      "title": "Đại học Trà Vinh tổ chức 7 đợt thi V-SAT trong năm 2027",
+      "url": "https://dantri.com.vn/giao-duc/dai-hoc-tra-vinh-to-chuc-7-dot-thi-v-sat-trong-nam-2027-20261217142241631.htm",
+      "domain": "dantri.com.vn",
+      "source_name": "Dân trí",
+      "country": "Vietnam",
+      "language": "Vietnamese",
+      "date": "17/12",
+      "sort_ts": "2026-12-17T07:38:16Z",
+      "topic": "Xã hội & Pháp luật",
+      "origin": "vn_rss",
+      "is_vn": true
+    },
+    {
+      "title": "Cách Binggrae biến những trạm dừng lưu động thành ‘liều vitamin’ tinh thần cho người trẻ!",
+      "url": "https://thanhnien.vn/cach-binggrae-bien-nhung-tram-dung-luu-dong-thanh-lieu-vitamin-tinh-than-cho-nguoi-tre-185261217145448458.htm",
+      "domain": "thanhnien.vn",
+      "source_name": "Thanh Niên",
+      "country": "Vietnam",
+      "language": "Vietnamese",
+      "date": "17/12",
+      "sort_ts": "2026-12-17T07:38:00Z",
+      "topic": "Khác",
+      "origin": "vn_rss",
+      "is_vn": true
+    },
+    {
+      "title": "Ngày hai con được bảo trợ đến tuổi 18, người mẹ mới dám nghĩ đến giấc ngủ ngon",
+      "url": "https://thanhnien.vn/ngay-hai-con-duoc-bao-tro-den-tuoi-18-nguoi-me-moi-dam-nghi-den-giac-ngu-ngon-185261216225650392.htm",
+      "domain": "thanhnien.vn",
+      "source_name": "Thanh Niên",
+      "country": "Vietnam",
+      "language": "Vietnamese",
+      "date": "17/12",
+      "sort_ts": "2026-12-17T07:37:00Z",
+      "topic": "Khác",
+      "origin": "vn_rss",
+      "is_vn": true
+    },
+    {
+      "title": "Những tấm lòng vàng 14.12.2026",
+      "url": "https://thanhnien.vn/nhung-tam-long-vang-14122026-18526121316054283.htm",
+      "domain": "thanhnien.vn",
+      "source_name": "Thanh Niên",
+      "country": "Vietnam",
+      "language": "Vietnamese",
+      "date": "17/12",
+      "sort_ts": "2026-12-17T07:37:00Z",
+      "topic": "Khác",
+      "origin": "vn_rss",
+      "is_vn": true
+    },
+    {
+      "title": "Từng giàu nứt đố đổ vách, vì sao Mayweather phá sản, bị dồn vào đường cùng?",
+      "url": "https://dantri.com.vn/the-thao/tung-giau-nut-do-do-vach-vi-sao-mayweather-pha-san-bi-don-vao-duong-cung-20261217143117538.htm",
+      "domain": "dantri.com.vn",
+      "source_name": "Dân trí",
+      "country": "Vietnam",
+      "language": "Vietnamese",
+      "date": "17/12",
+      "sort_ts": "2026-12-17T07:35:37Z",
+      "topic": "Khác",
+      "origin": "vn_rss",
+      "is_vn": true
+    },
+    {
+      "title": "Đặc phái viên Mỹ nêu giải pháp đưa xung đột tại Ukraine đến hồi kết",
+      "url": "https://dantri.com.vn/the-gioi/dac-phai-vien-my-neu-giai-phap-dua-xung-dot-tai-ukraine-den-hoi-ket-20261217141926787.htm",
+      "domain": "dantri.com.vn",
+      "source_name": "Dân trí",
+      "country": "Vietnam",
+      "language": "Vietnamese",
+      "date": "17/12",
+      "sort_ts": "2026-12-17T07:34:06Z",
+      "topic": "Khác",
+      "origin": "vn_rss",
+      "is_vn": true
+    },
+    {
+      "title": "Gala trao giải cuộc thi Sống đẹp lần VI - Hành trình không giới hạn",
+      "url": "https://thanhnien.vn/gala-trao-giai-cuoc-thi-song-dep-lan-vi-hanh-trinh-khong-gioi-han-185261217082500549.htm",
+      "domain": "thanhnien.vn",
+      "source_name": "Thanh Niên",
+      "country": "Vietnam",
+      "language": "Vietnamese",
+      "date": "17/12",
+      "sort_ts": "2026-12-17T07:30:00Z",
+      "topic": "Khác",
+      "origin": "vn_rss",
+      "is_vn": true
+    },
+    {
+      "title": "Công an Hà Nội ra quân cao điểm trấn áp tội phạm dịp tết 2027",
+      "url": "https://thanhnien.vn/cong-an-ha-noi-ra-quan-cao-diem-tran-ap-toi-pham-dip-tet-2027-185261217140959216.htm",
+      "domain": "thanhnien.vn",
+      "source_name": "Thanh Niên",
+      "country": "Vietnam",
+      "language": "Vietnamese",
+      "date": "17/12",
+      "sort_ts": "2026-12-17T07:24:00Z",
+      "topic": "Xã hội & Pháp luật",
+      "origin": "vn_rss",
+      "is_vn": true
+    },
+    {
+      "title": "Kim Long Motor khánh thành nhà máy pin 130 triệu USD, sạc đầy trong 18 phút",
+      "url": "https://thanhnien.vn/kim-long-motor-khanh-thanh-nha-may-pin-130-trieu-usd-sac-day-trong-18-phut-185261217140458833.htm",
+      "domain": "thanhnien.vn",
+      "source_name": "Thanh Niên",
+      "country": "Vietnam",
+      "language": "Vietnamese",
+      "date": "17/12",
+      "sort_ts": "2026-12-17T07:23:00Z",
+      "topic": "Kinh tế & Tài chính",
+      "origin": "vn_rss",
+      "is_vn": true
+    },
+    {
+      "title": "Đảng ủy UBND TP.HCM số hóa gần 44.400 hồ sơ đảng viên",
+      "url": "https://thanhnien.vn/dang-uy-ubnd-tphcm-so-hoa-gan-44400-ho-so-dang-vien-185261217134812267.htm",
+      "domain": "thanhnien.vn",
+      "source_name": "Thanh Niên",
+      "country": "Vietnam",
+      "language": "Vietnamese",
+      "date": "17/12",
+      "sort_ts": "2026-12-17T07:18:00Z",
+      "topic": "Công nghệ & AI",
+      "origin": "vn_rss",
+      "is_vn": true
+    },
+    {
+      "title": "Mức sinh tiếp tục giảm dưới mức sinh thay thế",
+      "url": "https://thanhnien.vn/muc-sinh-tiep-tuc-giam-duoi-muc-sinh-thay-the-185261217140011371.htm",
+      "domain": "thanhnien.vn",
+      "source_name": "Thanh Niên",
+      "country": "Vietnam",
+      "language": "Vietnamese",
+      "date": "17/12",
+      "sort_ts": "2026-12-17T07:17:00Z",
+      "topic": "Khác",
+      "origin": "vn_rss",
+      "is_vn": true
+    },
+    {
+      "title": "TP.HCM ưu tiên quyền lợi người dân khi bồi thường dự án trọng điểm",
+      "url": "https://thanhnien.vn/tphcm-uu-tien-quyen-loi-nguoi-dan-khi-boi-thuong-du-an-trong-diem-185261217123006768.htm",
+      "domain": "thanhnien.vn",
+      "source_name": "Thanh Niên",
+      "country": "Vietnam",
+      "language": "Vietnamese",
+      "date": "17/12",
+      "sort_ts": "2026-12-17T07:07:00Z",
+      "topic": "Khác",
+      "origin": "vn_rss",
+      "is_vn": true
+    },
+    {
+      "title": "Khoảnh khắc tuyệt vời khi tôi đi qua 'ốc đảo lạnh' giữa TP HCM",
+      "url": "https://vnexpress.net/khoanh-khac-tuyet-voi-khi-toi-di-qua-oc-dao-lanh-giua-tp-hcm-5157029.html",
+      "domain": "vnexpress.net",
+      "source_name": "VnExpress",
+      "country": "Vietnam",
+      "language": "Vietnamese",
+      "date": "17/12",
+      "sort_ts": "2026-12-17T04:53:16Z",
+      "topic": "Khác",
+      "origin": "vn_rss",
+      "is_vn": true
+    },
+    {
+      "title": "Ronaldo bị tố miệt thị ngoại hình nhân viên giải Saudi Pro League",
+      "url": "https://vnexpress.net/ronaldo-bi-to-miet-thi-ngoai-hinh-nhan-vien-giai-saudi-pro-league-5157044.html",
+      "domain": "vnexpress.net",
+      "source_name": "VnExpress",
+      "country": "Vietnam",
+      "language": "Vietnamese",
+      "date": "17/12",
+      "sort_ts": "2026-12-17T04:51:25Z",
+      "topic": "Khác",
+      "origin": "vn_rss",
+      "is_vn": true
+    },
+    {
+      "title": "Arsenal dính chấn thương nhiều nhất trong mùa vô địch Ngoại hạng Anh",
+      "url": "https://vnexpress.net/arsenal-dinh-chan-thuong-nhieu-nhat-trong-mua-vo-dich-ngoai-hang-anh-5157010.html",
+      "domain": "vnexpress.net",
+      "source_name": "VnExpress",
+      "country": "Vietnam",
+      "language": "Vietnamese",
+      "date": "17/12",
+      "sort_ts": "2026-12-17T04:48:57Z",
+      "topic": "Khác",
+      "origin": "vn_rss",
+      "is_vn": true
+    },
+    {
+      "title": "Samsung ra mắt máy giặt, máy sấy công nghiệp tại Đông Nam Á",
+      "url": "https://vnexpress.net/samsung-ra-mat-may-giat-may-say-cong-nghiep-tai-dong-nam-a-5157158.html",
+      "domain": "vnexpress.net",
+      "source_name": "VnExpress",
+      "country": "Vietnam",
+      "language": "Vietnamese",
+      "date": "17/12",
+      "sort_ts": "2026-12-17T04:45:00Z",
+      "topic": "Khác",
+      "origin": "vn_rss",
+      "is_vn": true
+    },
+    {
+      "title": "Việt Nam ghi nhận mức sinh thấp nhất lịch sử",
+      "url": "https://vnexpress.net/viet-nam-ghi-nhan-muc-sinh-thap-nhat-lich-su-5157144.html",
+      "domain": "vnexpress.net",
+      "source_name": "VnExpress",
+      "country": "Vietnam",
+      "language": "Vietnamese",
+      "date": "17/12",
+      "sort_ts": "2026-12-17T04:43:35Z",
+      "topic": "Khác",
+      "origin": "vn_rss",
+      "is_vn": true
+    },
+    {
+      "title": "Trung úy Ukraine kể khoảnh khắc lao xe qua 'tử địa' cứu đồng đội",
+      "url": "https://vnexpress.net/trung-uy-ukraine-ke-khoanh-khac-lao-xe-qua-tu-dia-cuu-dong-doi-5157009.html",
+      "domain": "vnexpress.net",
+      "source_name": "VnExpress",
+      "country": "Vietnam",
+      "language": "Vietnamese",
+      "date": "17/12",
+      "sort_ts": "2026-12-17T04:41:37Z",
+      "topic": "Khác",
+      "origin": "vn_rss",
+      "is_vn": true
+    },
+    {
+      "title": "Chương trình lớp 1-12 dự kiến giảm tải 10%",
+      "url": "https://vnexpress.net/chuong-trinh-lop-1-12-du-kien-giam-tai-10-5157088.html",
+      "domain": "vnexpress.net",
+      "source_name": "VnExpress",
+      "country": "Vietnam",
+      "language": "Vietnamese",
+      "date": "17/12",
+      "sort_ts": "2026-12-17T04:40:25Z",
+      "topic": "Khác",
+      "origin": "vn_rss",
+      "is_vn": true
+    },
+    {
+      "title": "Ôtô tải tông 4 xe máy trước cổng trường giờ đến lớp",
+      "url": "https://vnexpress.net/oto-tai-tong-4-xe-may-truoc-cong-truong-gio-den-lop-5157153.html",
+      "domain": "vnexpress.net",
+      "source_name": "VnExpress",
+      "country": "Vietnam",
+      "language": "Vietnamese",
+      "date": "17/12",
+      "sort_ts": "2026-12-17T04:32:38Z",
+      "topic": "Xã hội & Pháp luật",
+      "origin": "vn_rss",
+      "is_vn": true
+    },
+    {
+      "title": "Phương tiện ngầm cảm tử mang tên Yết Kiêu",
+      "url": "https://vnexpress.net/phuong-tien-ngam-cam-tu-mang-ten-yet-kieu-5156329.html",
+      "domain": "vnexpress.net",
+      "source_name": "VnExpress",
+      "country": "Vietnam",
+      "language": "Vietnamese",
+      "date": "17/12",
+      "sort_ts": "2026-12-17T04:30:00Z",
+      "topic": "Khác",
+      "origin": "vn_rss",
+      "is_vn": true
+    },
+    {
+      "title": "Loạt lãnh đạo NCB đăng ký mua thêm cổ phiếu",
+      "url": "https://vnexpress.net/loat-lanh-dao-ncb-dang-ky-mua-them-co-phieu-5157151.html",
+      "domain": "vnexpress.net",
+      "source_name": "VnExpress",
+      "country": "Vietnam",
+      "language": "Vietnamese",
+      "date": "17/12",
+      "sort_ts": "2026-12-17T04:30:00Z",
+      "topic": "Kinh tế & Tài chính",
+      "origin": "vn_rss",
+      "is_vn": true
+    },
+    {
+      "title": "Nhóm người nhập cư trộm 200 triệu USD chip Nvidia",
+      "url": "https://vnexpress.net/nhom-nguoi-nhap-cu-trom-200-trieu-usd-chip-nvidia-5157122.html",
+      "domain": "vnexpress.net",
+      "source_name": "VnExpress",
+      "country": "Vietnam",
+      "language": "Vietnamese",
+      "date": "17/12",
+      "sort_ts": "2026-12-17T04:26:27Z",
+      "topic": "Công nghệ & AI",
+      "origin": "vn_rss",
+      "is_vn": true
+    },
+    {
+      "title": "Ẩm thực Việt tụt hạng",
+      "url": "https://vnexpress.net/am-thuc-viet-tut-hang-5157042.html",
+      "domain": "vnexpress.net",
+      "source_name": "VnExpress",
+      "country": "Vietnam",
+      "language": "Vietnamese",
+      "date": "17/12",
+      "sort_ts": "2026-12-17T04:25:40Z",
+      "topic": "Du lịch & Văn hóa",
+      "origin": "vn_rss",
+      "is_vn": true
+    },
+    {
+      "title": "Dybala: 'Thời kỳ thong thả chơi bóng đã qua'",
+      "url": "https://vnexpress.net/dybala-thoi-ky-thong-tha-choi-bong-da-qua-5156910.html",
+      "domain": "vnexpress.net",
+      "source_name": "VnExpress",
+      "country": "Vietnam",
+      "language": "Vietnamese",
+      "date": "17/12",
+      "sort_ts": "2026-12-17T04:23:36Z",
+      "topic": "Khác",
+      "origin": "vn_rss",
+      "is_vn": true
+    },
+    {
+      "title": "Hòa Minzy và bạn bè dự lễ ăn hỏi của cầu thủ Văn Toàn",
+      "url": "https://vnexpress.net/hoa-minzy-va-ban-be-du-le-an-hoi-cua-cau-thu-van-toan-5157116.html",
+      "domain": "vnexpress.net",
+      "source_name": "VnExpress",
+      "country": "Vietnam",
+      "language": "Vietnamese",
+      "date": "17/12",
+      "sort_ts": "2026-12-17T04:23:08Z",
+      "topic": "Thể thao",
+      "origin": "vn_rss",
+      "is_vn": true
+    },
+    {
+      "title": "Vì sao Vùng Xanh Nicoya lung lay lợi thế sống thọ?",
+      "url": "https://vnexpress.net/vi-sao-vung-xanh-nicoya-lung-lay-loi-the-song-tho-5157057.html",
+      "domain": "vnexpress.net",
+      "source_name": "VnExpress",
+      "country": "Vietnam",
+      "language": "Vietnamese",
+      "date": "17/12",
+      "sort_ts": "2026-12-17T04:16:34Z",
+      "topic": "Khác",
+      "origin": "vn_rss",
+      "is_vn": true
+    },
+    {
+      "title": "Mắt 10/10 mới thấy tất cả con khỉ trong ảnh",
+      "url": "https://vnexpress.net/mat-10-10-moi-thay-tat-ca-con-khi-trong-anh-5153354.html",
+      "domain": "vnexpress.net",
+      "source_name": "VnExpress",
+      "country": "Vietnam",
+      "language": "Vietnamese",
+      "date": "17/12",
+      "sort_ts": "2026-12-17T04:14:40Z",
+      "topic": "Khác",
+      "origin": "vn_rss",
+      "is_vn": true
+    },
+    {
+      "title": "Bitcoin giảm mạnh hơn tiền số khác",
+      "url": "https://vnexpress.net/bitcoin-giam-manh-hon-tien-so-khac-5157078.html",
+      "domain": "vnexpress.net",
+      "source_name": "VnExpress",
+      "country": "Vietnam",
+      "language": "Vietnamese",
+      "date": "17/12",
+      "sort_ts": "2026-12-17T04:07:33Z",
+      "topic": "Khác",
+      "origin": "vn_rss",
+      "is_vn": true
+    },
+    {
+      "title": "Học sinh, giáo viên TP HCM nghỉ Tết Đinh Mùi 10 ngày",
+      "url": "https://vnexpress.net/hoc-sinh-giao-vien-tp-hcm-nghi-tet-dinh-mui-10-ngay-5157140.html",
+      "domain": "vnexpress.net",
+      "source_name": "VnExpress",
+      "country": "Vietnam",
+      "language": "Vietnamese",
+      "date": "17/12",
+      "sort_ts": "2026-12-17T04:06:03Z",
+      "topic": "Xã hội & Pháp luật",
+      "origin": "vn_rss",
+      "is_vn": true
+    },
+    {
+      "title": "Hãng Mỹ từ bỏ cuộc chơi sau khi 'đốt' 4 tỷ USD vào xe điện",
+      "url": "https://vnexpress.net/hang-my-tu-bo-cuoc-choi-sau-khi-dot-4-ty-usd-vao-xe-dien-5157002.html",
+      "domain": "vnexpress.net",
+      "source_name": "VnExpress",
+      "country": "Vietnam",
+      "language": "Vietnamese",
+      "date": "17/12",
+      "sort_ts": "2026-12-17T04:05:33Z",
+      "topic": "Kinh tế & Tài chính",
+      "origin": "vn_rss",
+      "is_vn": true
+    },
+    {
+      "title": "Đau nhức khớp nên chườm ấm hay lạnh?",
+      "url": "https://vnexpress.net/dau-nhuc-khop-nen-chuom-am-hay-lanh-5157041.html",
+      "domain": "vnexpress.net",
+      "source_name": "VnExpress",
+      "country": "Vietnam",
+      "language": "Vietnamese",
+      "date": "17/12",
+      "sort_ts": "2026-12-17T04:00:00Z",
+      "topic": "Khác",
+      "origin": "vn_rss",
+      "is_vn": true
+    },
+    {
+      "title": "Boeing 777X - tàu bay tự gập cánh khiến Sun PhuQuoc Aiways chi đậm",
+      "url": "https://vnexpress.net/boeing-777x-tau-bay-tu-gap-canh-khien-sun-phuquoc-aiways-chi-dam-5157061.html",
+      "domain": "vnexpress.net",
+      "source_name": "VnExpress",
+      "country": "Vietnam",
+      "language": "Vietnamese",
+      "date": "17/12",
+      "sort_ts": "2026-12-17T04:00:00Z",
+      "topic": "Khác",
+      "origin": "vn_rss",
+      "is_vn": true
+    },
+    {
+      "title": "30 phút hai lần can thiệp cứu người đột quỵ",
+      "url": "https://vnexpress.net/30-phut-hai-lan-can-thiep-cuu-nguoi-dot-quy-5156998.html",
+      "domain": "vnexpress.net",
+      "source_name": "VnExpress",
+      "country": "Vietnam",
+      "language": "Vietnamese",
+      "date": "17/12",
+      "sort_ts": "2026-12-17T04:00:00Z",
+      "topic": "Khác",
+      "origin": "vn_rss",
+      "is_vn": true
+    },
+    {
+      "title": "'Avengers: Doomsday' nhận điểm kém nhất lịch sử Marvel",
+      "url": "https://vnexpress.net/avengers-doomsday-nhan-diem-kem-nhat-lich-su-marvel-5157079.html",
+      "domain": "vnexpress.net",
+      "source_name": "VnExpress",
+      "country": "Vietnam",
+      "language": "Vietnamese",
+      "date": "17/12",
+      "sort_ts": "2026-12-17T03:56:56Z",
+      "topic": "Khác",
+      "origin": "vn_rss",
+      "is_vn": true
+    },
+    {
+      "title": "Vì sao vũ khí lăng Tần Thủy Hoàng sáng bóng sau 2.200 năm?",
+      "url": "https://vnexpress.net/vi-sao-vu-khi-lang-tan-thuy-hoang-sang-bong-sau-2-200-nam-5157139.html",
+      "domain": "vnexpress.net",
+      "source_name": "VnExpress",
+      "country": "Vietnam",
+      "language": "Vietnamese",
+      "date": "17/12",
+      "sort_ts": "2026-12-17T03:55:33Z",
+      "topic": "Khác",
+      "origin": "vn_rss",
+      "is_vn": true
+    },
+    {
+      "title": "Nỗi sợ AI không còn dừng ở chuyện mất việc làm",
+      "url": "https://vnexpress.net/noi-so-ai-khong-con-dung-o-chuyen-mat-viec-lam-5156970.html",
+      "domain": "vnexpress.net",
+      "source_name": "VnExpress",
+      "country": "Vietnam",
+      "language": "Vietnamese",
+      "date": "17/12",
+      "sort_ts": "2026-12-17T03:37:24Z",
+      "topic": "Công nghệ & AI",
+      "origin": "vn_rss",
+      "is_vn": true
+    },
+    {
+      "title": "Việt Nam cần chuẩn bị gì trước khi ký hiệp định thương mại đối ứng với Mỹ?",
+      "url": "https://tuoitre.vn/viet-nam-can-chuan-bi-gi-truoc-khi-ky-hiep-dinh-thuong-mai-doi-ung-voi-my-100261216194913583.htm",
+      "domain": "tuoitre.vn",
+      "source_name": "Tuổi Trẻ",
+      "country": "Vietnam",
+      "language": "Vietnamese",
+      "date": "",
+      "sort_ts": "",
+      "topic": "Kinh tế & Tài chính",
+      "origin": "vn_rss",
+      "is_vn": true
+    },
+    {
+      "title": "HD Securities lập kỷ lục IPO 5 năm, hút hơn 16.000 tỉ đồng đăng ký mua",
+      "url": "https://tuoitre.vn/hd-securities-lap-ky-luc-ipo-5-nam-hut-hon-16000-ti-dong-dang-ky-mua-100261217122345758.htm",
+      "domain": "tuoitre.vn",
+      "source_name": "Tuổi Trẻ",
+      "country": "Vietnam",
+      "language": "Vietnamese",
+      "date": "",
+      "sort_ts": "",
+      "topic": "Khác",
+      "origin": "vn_rss",
+      "is_vn": true
+    },
+    {
+      "title": "Những thói quen của khách tưởng lịch sự lại khiến người dọn phòng vất vả hơn",
+      "url": "https://tuoitre.vn/nhung-thoi-quen-cua-khach-tuong-lich-su-lai-khien-nguoi-don-phong-vat-va-hon-100261217115224185.htm",
+      "domain": "tuoitre.vn",
+      "source_name": "Tuổi Trẻ",
+      "country": "Vietnam",
+      "language": "Vietnamese",
+      "date": "",
+      "sort_ts": "",
+      "topic": "Khác",
+      "origin": "vn_rss",
+      "is_vn": true
+    },
+    {
+      "title": "Hiến kế phát triển TP.HCM: Chống ngập với không gian hạ tầng xanh - xanh dương",
+      "url": "https://tuoitre.vn/hien-ke-phat-trien-tphcm-chong-ngap-voi-khong-gian-ha-tang-xanh-xanh-duong-100261217113700877.htm",
+      "domain": "tuoitre.vn",
+      "source_name": "Tuổi Trẻ",
+      "country": "Vietnam",
+      "language": "Vietnamese",
+      "date": "",
+      "sort_ts": "",
+      "topic": "Môi trường & Thiên tai",
+      "origin": "vn_rss",
+      "is_vn": true
+    },
+    {
+      "title": "Lật ghe khiến vợ chồng mất tích, để lại 4 con thơ, xã hoãn đêm văn nghệ",
+      "url": "https://tuoitre.vn/lat-ghe-khien-vo-chong-mat-tich-de-lai-4-con-tho-xa-hoan-dem-van-nghe-100261217133336901.htm",
+      "domain": "tuoitre.vn",
+      "source_name": "Tuổi Trẻ",
+      "country": "Vietnam",
+      "language": "Vietnamese",
+      "date": "",
+      "sort_ts": "",
+      "topic": "Khác",
+      "origin": "vn_rss",
+      "is_vn": true
+    },
+    {
+      "title": "Già hóa dân số nhanh, TP.HCM phát triển hệ sinh thái 'kinh tế bạc', tạo việc làm cho người cao tuổi",
+      "url": "https://tuoitre.vn/gia-hoa-dan-so-nhanh-tphcm-phat-trien-he-sinh-thai-kinh-te-bac-tao-viec-lam-cho-nguoi-cao-tuoi-100261217122621419.htm",
+      "domain": "tuoitre.vn",
+      "source_name": "Tuổi Trẻ",
+      "country": "Vietnam",
+      "language": "Vietnamese",
+      "date": "",
+      "sort_ts": "",
+      "topic": "Kinh tế & Tài chính",
+      "origin": "vn_rss",
+      "is_vn": true
+    },
+    {
+      "title": "Kỳ lạ cây đa hơn 1.000 năm tuổi 'biết đi' bên ngôi đền cổ ở Ninh Bình",
+      "url": "https://tuoitre.vn/ky-la-cay-da-hon-1000-nam-tuoi-biet-di-ben-ngoi-den-co-o-ninh-binh-100261217100634547.htm",
+      "domain": "tuoitre.vn",
+      "source_name": "Tuổi Trẻ",
+      "country": "Vietnam",
+      "language": "Vietnamese",
+      "date": "",
+      "sort_ts": "",
+      "topic": "Khác",
+      "origin": "vn_rss",
+      "is_vn": true
+    },
+    {
+      "title": "Robert Pattinson sẽ là James Bond nổi loạn",
+      "url": "https://tuoitre.vn/robert-pattinson-se-la-james-bond-noi-loan-100261217110359618.htm",
+      "domain": "tuoitre.vn",
+      "source_name": "Tuổi Trẻ",
+      "country": "Vietnam",
+      "language": "Vietnamese",
+      "date": "",
+      "sort_ts": "",
+      "topic": "Khác",
+      "origin": "vn_rss",
+      "is_vn": true
+    },
+    {
+      "title": "Chặt 'vòi' Internet 40 trung tâm lừa đảo ở Myanmar, người Việt nằm trong nhóm mục tiêu",
+      "url": "https://tuoitre.vn/chat-voi-internet-40-trung-tam-lua-dao-o-myanmar-nguoi-viet-nam-trong-nhom-muc-tieu-100261217124401778.htm",
+      "domain": "tuoitre.vn",
+      "source_name": "Tuổi Trẻ",
+      "country": "Vietnam",
+      "language": "Vietnamese",
+      "date": "",
+      "sort_ts": "",
+      "topic": "Xã hội & Pháp luật",
+      "origin": "vn_rss",
+      "is_vn": true
+    },
+    {
+      "title": "Sùng A Cải và hai 'hạt mầm' xanh: Một cho đại ngàn, một cho trẻ em vùng cao",
+      "url": "https://tuoitre.vn/sung-a-cai-va-hai-hat-mam-xanh-mot-cho-dai-ngan-mot-cho-tre-em-vung-cao-100261217082323858.htm",
+      "domain": "tuoitre.vn",
+      "source_name": "Tuổi Trẻ",
+      "country": "Vietnam",
+      "language": "Vietnamese",
+      "date": "",
+      "sort_ts": "",
+      "topic": "Khác",
+      "origin": "vn_rss",
+      "is_vn": true
+    },
+    {
+      "title": "Giảm khâu trung gian phân phối xăng dầu: Cải tổ mạnh tay, không để đứt gãy nguồn cung",
+      "url": "https://tuoitre.vn/giam-khau-trung-gian-phan-phoi-xang-dau-cai-to-manh-tay-khong-de-dut-gay-nguon-cung-100261217112408321.htm",
+      "domain": "tuoitre.vn",
+      "source_name": "Tuổi Trẻ",
+      "country": "Vietnam",
+      "language": "Vietnamese",
+      "date": "",
+      "sort_ts": "",
+      "topic": "Khác",
+      "origin": "vn_rss",
+      "is_vn": true
+    },
+    {
+      "title": "9 chuyên gia Việt với tổng cộng 300 bằng sáng chế về Đà Nẵng làm bán dẫn",
+      "url": "https://tuoitre.vn/9-chuyen-gia-viet-voi-tong-cong-300-bang-sang-che-ve-da-nang-lam-ban-dan-10026121709343405.htm",
+      "domain": "tuoitre.vn",
+      "source_name": "Tuổi Trẻ",
+      "country": "Vietnam",
+      "language": "Vietnamese",
+      "date": "",
+      "sort_ts": "",
+      "topic": "Công nghệ & AI",
+      "origin": "vn_rss",
+      "is_vn": true
+    },
+    {
+      "title": "Phó Bí thư Thành ủy Đặng Minh Thông chúc mừng Giáng sinh tại Ủy ban Đoàn kết Công giáo Việt Nam TP.HCM",
+      "url": "https://tuoitre.vn/pho-bi-thu-thanh-uy-dang-minh-thong-chuc-mung-giang-sinh-tai-uy-ban-doan-ket-cong-giao-viet-nam-tphcm-100261217112637907.htm",
+      "domain": "tuoitre.vn",
+      "source_name": "Tuổi Trẻ",
+      "country": "Vietnam",
+      "language": "Vietnamese",
+      "date": "",
+      "sort_ts": "",
+      "topic": "Khác",
+      "origin": "vn_rss",
+      "is_vn": true
+    },
+    {
+      "title": "TP.HCM dự kiến khởi công thêm 100.000 căn nhà ở xã hội năm 2027",
+      "url": "https://tuoitre.vn/tphcm-du-kien-khoi-cong-them-100000-can-nha-o-xa-hoi-nam-2027-100261217113300313.htm",
+      "domain": "tuoitre.vn",
+      "source_name": "Tuổi Trẻ",
+      "country": "Vietnam",
+      "language": "Vietnamese",
+      "date": "",
+      "sort_ts": "",
+      "topic": "Khác",
+      "origin": "vn_rss",
+      "is_vn": true
+    },
+    {
+      "title": "Bắn thuốc mê bắt khỉ đuôi lợn tấn công 4 người ở Lâm Đồng",
+      "url": "https://tuoitre.vn/ban-thuoc-me-bat-khi-duoi-lon-tan-cong-4-nguoi-o-lam-dong-100261217121309344.htm",
+      "domain": "tuoitre.vn",
+      "source_name": "Tuổi Trẻ",
+      "country": "Vietnam",
+      "language": "Vietnamese",
+      "date": "",
+      "sort_ts": "",
+      "topic": "Khác",
+      "origin": "vn_rss",
+      "is_vn": true
+    },
+    {
+      "title": "Vụ bắt 1,1 tấn ngà voi tại cảng Quy Nhơn: Lộ thủ đoạn qua mặt máy soi hải quan",
+      "url": "https://tuoitre.vn/vu-bat-11-tan-nga-voi-tai-cang-quy-nhon-lo-thu-doan-qua-mat-may-soi-hai-quan-100261217122408357.htm",
+      "domain": "tuoitre.vn",
+      "source_name": "Tuổi Trẻ",
+      "country": "Vietnam",
+      "language": "Vietnamese",
+      "date": "",
+      "sort_ts": "",
+      "topic": "Khác",
+      "origin": "vn_rss",
+      "is_vn": true
+    },
+    {
+      "title": "Dân bức xúc việc thi công vỉa hè cuối năm ảnh hưởng buôn bán, phường phản hồi gì?",
+      "url": "https://tuoitre.vn/dan-buc-xuc-viec-thi-cong-via-he-cuoi-nam-anh-huong-buon-ban-phuong-phan-hoi-gi-100261217115149319.htm",
+      "domain": "tuoitre.vn",
+      "source_name": "Tuổi Trẻ",
+      "country": "Vietnam",
+      "language": "Vietnamese",
+      "date": "",
+      "sort_ts": "",
+      "topic": "Khác",
+      "origin": "vn_rss",
+      "is_vn": true
+    },
+    {
+      "title": "Vì sao nước thải vẫn tràn xuống sông Tô Lịch dù đã làm xong hệ thống cống bao?",
+      "url": "https://tuoitre.vn/vi-sao-nuoc-thai-van-tran-xuong-song-to-lich-du-da-lam-xong-he-thong-cong-bao-100261217115048667.htm",
+      "domain": "tuoitre.vn",
+      "source_name": "Tuổi Trẻ",
+      "country": "Vietnam",
+      "language": "Vietnamese",
+      "date": "",
+      "sort_ts": "",
+      "topic": "Khác",
+      "origin": "vn_rss",
+      "is_vn": true
+    },
+    {
+      "title": "Lập biên bản đơn vị thi công để vật liệu, đất đá cản trở giao thông tại giao lộ quốc lộ 1 - Nguyễn Xiển",
+      "url": "https://tuoitre.vn/lap-bien-ban-don-vi-thi-cong-de-vat-lieu-dat-da-can-tro-giao-thong-tai-giao-lo-quoc-lo-1-nguyen-xien-10026121712021694.htm",
+      "domain": "tuoitre.vn",
+      "source_name": "Tuổi Trẻ",
+      "country": "Vietnam",
+      "language": "Vietnamese",
+      "date": "",
+      "sort_ts": "",
+      "topic": "Xã hội & Pháp luật",
+      "origin": "vn_rss",
+      "is_vn": true
+    },
+    {
+      "title": "Bộ Nội vụ đề xuất chi tiết danh mục vị trí việc làm công chức, viên chức dự kiến áp dụng từ 1-1-2027",
+      "url": "https://tuoitre.vn/bo-noi-vu-de-xuat-chi-tiet-danh-muc-vi-tri-viec-lam-cong-chuc-vien-chuc-du-kien-ap-dung-tu-1-1-2027-100261217113044699.htm",
+      "domain": "tuoitre.vn",
+      "source_name": "Tuổi Trẻ",
+      "country": "Vietnam",
+      "language": "Vietnamese",
+      "date": "",
+      "sort_ts": "",
+      "topic": "Chính trị & Đối ngoại",
+      "origin": "vn_rss",
+      "is_vn": true
+    },
+    {
+      "title": "Khỏe để trở thành phiên bản tốt hơn của chính mình",
+      "url": "https://tuoitre.vn/khoe-de-tro-thanh-phien-ban-tot-hon-cua-chinh-minh-100261217115505888.htm",
+      "domain": "tuoitre.vn",
+      "source_name": "Tuổi Trẻ",
+      "country": "Vietnam",
+      "language": "Vietnamese",
+      "date": "",
+      "sort_ts": "",
+      "topic": "Khác",
+      "origin": "vn_rss",
+      "is_vn": true
+    },
+    {
+      "title": "Doanh nghiệp Thương hiệu Vàng sẵn sàng kéo doanh nghiệp vừa và nhỏ vào chuỗi cung ứng",
+      "url": "https://tuoitre.vn/doanh-nghiep-thuong-hieu-vang-san-sang-keo-doanh-nghiep-vua-va-nho-vao-chuoi-cung-ung-100261216203928832.htm",
+      "domain": "tuoitre.vn",
+      "source_name": "Tuổi Trẻ",
+      "country": "Vietnam",
+      "language": "Vietnamese",
+      "date": "",
+      "sort_ts": "",
+      "topic": "Kinh tế & Tài chính",
+      "origin": "vn_rss",
+      "is_vn": true
+    },
+    {
+      "title": "TP.HCM tìm lời giải chống ngập: Đề xuất 'cao tốc thoát nước' và xã hội hóa hầm chứa nước ngầm",
+      "url": "https://tuoitre.vn/tphcm-tim-loi-giai-chong-ngap-de-xuat-cao-toc-thoat-nuoc-va-xa-hoi-hoa-ham-chua-nuoc-ngam-100261217114018289.htm",
+      "domain": "tuoitre.vn",
+      "source_name": "Tuổi Trẻ",
+      "country": "Vietnam",
+      "language": "Vietnamese",
+      "date": "",
+      "sort_ts": "",
+      "topic": "Môi trường & Thiên tai",
+      "origin": "vn_rss",
+      "is_vn": true
+    },
+    {
+      "title": "Justin Trudeau gọi tình yêu với Katy Perry là 'tự do và được công nhận'",
+      "url": "https://tuoitre.vn/justin-trudeau-goi-tinh-yeu-voi-katy-perry-la-tu-do-va-duoc-cong-nhan-100261217122334281.htm",
+      "domain": "tuoitre.vn",
+      "source_name": "Tuổi Trẻ",
+      "country": "Vietnam",
+      "language": "Vietnamese",
+      "date": "",
+      "sort_ts": "",
+      "topic": "Khác",
+      "origin": "vn_rss",
+      "is_vn": true
+    },
+    {
+      "title": "Trung tâm dữ liệu Việt Nam tăng trưởng nhanh nhưng đối mặt rủi ro khí hậu cao",
+      "url": "https://tuoitre.vn/trung-tam-du-lieu-viet-nam-tang-truong-nhanh-nhung-doi-mat-rui-ro-khi-hau-cao-100261217120230281.htm",
+      "domain": "tuoitre.vn",
+      "source_name": "Tuổi Trẻ",
+      "country": "Vietnam",
+      "language": "Vietnamese",
+      "date": "",
+      "sort_ts": "",
+      "topic": "Công nghệ & AI",
+      "origin": "vn_rss",
+      "is_vn": true
     }
   ]
 }
