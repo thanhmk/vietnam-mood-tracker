@@ -13,8 +13,8 @@ from html.parser import HTMLParser
 import requests
 
 OUT_FILE = "vietnam_mood.json"
-WINDOW_DAYS = 14
-MAX_FEED_ITEMS = 100
+WINDOW_DAYS = 30
+MAX_FEED_ITEMS = 150
 MAX_FULLTEXT_FETCH = 240
 MAX_HTML_BYTES = 260_000
 MAX_BODY_CHARS = 3_600
@@ -31,7 +31,6 @@ HEADERS = {
     "Accept-Language": "vi-VN,vi;q=0.9,en-US;q=0.8,en;q=0.7",
 }
 
-# Các trang khóa trả phí / chặn bot mạnh -> bỏ qua bước tải toàn văn, dùng RSS summary
 PAYWALL_DOMAINS = (
     "nytimes.com",
     "wsj.com",
@@ -42,7 +41,6 @@ PAYWALL_DOMAINS = (
     "businessinsider.com",
 )
 
-# Các dòng rác/điều hướng thường lẫn trong thẻ <p>
 BOILERPLATE_MARKERS = (
     "cookie", "privacy policy", "terms of service", "all rights reserved",
     "sign up for", "newsletter", "subscribe", "read more:", "advertisement",
@@ -55,8 +53,8 @@ SECTORS = [
     {
         "id": "ai_data",
         "name": "AI & Dữ liệu",
-        "vi_query": '(AI OR "trí tuệ nhân tạo" OR "dữ liệu" OR "data analyst" OR "data engineer") (tuyển OR "nhân lực" OR "việc làm" OR "sa thải" OR "lương") when:14d',
-        "en_query": '("artificial intelligence" OR "AI" OR "data science" OR "data engineer" OR "machine learning") (hiring OR jobs OR layoffs OR "talent shortage" OR demand) when:14d',
+        "vi_query": '(AI OR "trí tuệ nhân tạo" OR "dữ liệu" OR "data analyst" OR "data engineer") (tuyển OR "nhân lực" OR "việc làm" OR "sa thải" OR "lương") when:30d',
+        "en_query": '("artificial intelligence" OR "AI" OR "data science" OR "data engineer" OR "machine learning") (hiring OR jobs OR layoffs OR "talent shortage" OR demand) when:30d',
         "vi_kw": [
             "trí tuệ nhân tạo", "dữ liệu", "khoa học dữ liệu", "phân tích dữ liệu",
             "học máy", "chatgpt", "openai", "gemini", "claude", "data analyst",
@@ -73,8 +71,8 @@ SECTORS = [
     {
         "id": "software_it",
         "name": "Phần mềm & CNTT",
-        "vi_query": '("công nghệ thông tin" OR "lập trình" OR "phần mềm" OR "an ninh mạng" OR "IT") (tuyển OR "việc làm" OR "sa thải" OR "cắt giảm" OR "lương") when:14d',
-        "en_query": '("software engineer" OR "tech jobs" OR cybersecurity OR cloud OR developer) (hiring OR layoffs OR jobs OR recruiting OR cuts) when:14d',
+        "vi_query": '("công nghệ thông tin" OR "lập trình" OR "phần mềm" OR "an ninh mạng" OR "IT") (tuyển OR "việc làm" OR "sa thải" OR "cắt giảm" OR "lương") when:30d',
+        "en_query": '("software engineer" OR "tech jobs" OR cybersecurity OR cloud OR developer) (hiring OR layoffs OR jobs OR recruiting OR cuts) when:30d',
         "vi_kw": [
             "công nghệ thông tin", "phần mềm", "lập trình", "lập trình viên",
             "an ninh mạng", "điện toán đám mây", "kỹ sư phần mềm", "chuyển đổi số",
@@ -92,8 +90,8 @@ SECTORS = [
     {
         "id": "semiconductor_mfg",
         "name": "Bán dẫn & Sản xuất CNC",
-        "vi_query": '("bán dẫn" OR "vi mạch" OR "chip" OR "điện tử" OR "xe điện" OR "robot" OR "nhà máy") (tuyển OR "nhân lực" OR "việc làm" OR "mở rộng" OR "cắt giảm") when:14d',
-        "en_query": '(semiconductor OR chipmaker OR "EV" OR robotics OR manufacturing OR factory) (hiring OR jobs OR layoffs OR plant OR workforce OR shortage) when:14d',
+        "vi_query": '("bán dẫn" OR "vi mạch" OR "chip" OR "điện tử" OR "xe điện" OR "robot" OR "nhà máy") (tuyển OR "nhân lực" OR "việc làm" OR "mở rộng" OR "cắt giảm") when:30d',
+        "en_query": '(semiconductor OR chipmaker OR "EV" OR robotics OR manufacturing OR factory) (hiring OR jobs OR layoffs OR plant OR workforce OR shortage) when:30d',
         "vi_kw": [
             "bán dẫn", "vi mạch", "chip", "sản xuất", "nhà máy",
             "công nghiệp công nghệ cao", "điện tử", "xe điện", "tự động hóa",
@@ -110,8 +108,8 @@ SECTORS = [
     {
         "id": "finance_banking",
         "name": "Tài chính – Ngân hàng",
-        "vi_query": '("ngân hàng" OR "tài chính" OR "fintech" OR "kế toán" OR "kiểm toán" OR "chứng khoán") (tuyển OR "nhân sự" OR "sa thải" OR "thưởng" OR "lương") when:14d',
-        "en_query": '(banking OR finance OR fintech OR accounting OR "Wall Street" OR "Goldman" OR JPMorgan) (hiring OR layoffs OR jobs OR bonus OR cuts) when:14d',
+        "vi_query": '("ngân hàng" OR "tài chính" OR "fintech" OR "kế toán" OR "kiểm toán" OR "chứng khoán") (tuyển OR "nhân sự" OR "sa thải" OR "thưởng" OR "lương") when:30d',
+        "en_query": '(banking OR finance OR fintech OR accounting OR "Wall Street" OR "Goldman" OR JPMorgan) (hiring OR layoffs OR jobs OR bonus OR cuts) when:30d',
         "vi_kw": [
             "ngân hàng", "tài chính", "fintech", "kế toán", "kiểm toán",
             "chứng khoán", "bảo hiểm", "quỹ đầu tư", "tín dụng", "ngân hàng số",
@@ -128,8 +126,8 @@ SECTORS = [
     {
         "id": "marketing_ecom",
         "name": "Marketing & TMĐT",
-        "vi_query": '(marketing OR "thương mại điện tử" OR "bán lẻ" OR "sales" OR "shopee" OR "tiktok shop") (tuyển OR "việc làm" OR "nhân sự" OR "sa thải" OR "tăng trưởng") when:14d',
-        "en_query": '(marketing OR "e-commerce" OR ecommerce OR retail OR advertising OR agency) (hiring OR layoffs OR jobs OR cuts OR workforce) when:14d',
+        "vi_query": '(marketing OR "thương mại điện tử" OR "bán lẻ" OR "sales" OR "shopee" OR "tiktok shop") (tuyển OR "việc làm" OR "nhân sự" OR "sa thải" OR "tăng trưởng") when:30d',
+        "en_query": '(marketing OR "e-commerce" OR ecommerce OR retail OR advertising OR agency) (hiring OR layoffs OR jobs OR cuts OR workforce) when:30d',
         "vi_kw": [
             "marketing", "thương mại điện tử", "tmđt", "bán lẻ", "truyền thông",
             "quảng cáo", "shopee", "tiktok", "lazada", "sales", "livestream",
@@ -145,8 +143,8 @@ SECTORS = [
     {
         "id": "logistics",
         "name": "Logistics & Chuỗi cung ứng",
-        "vi_query": '(logistics OR "chuỗi cung ứng" OR "xuất nhập khẩu" OR "cảng biển" OR "hàng không" OR "giao nhận") (tuyển OR "nhân lực" OR "việc làm" OR "mở rộng" OR "cắt giảm") when:14d',
-        "en_query": '(logistics OR "supply chain" OR shipping OR freight OR aviation OR airline OR warehouse) (hiring OR layoffs OR jobs OR workers OR expansion) when:14d',
+        "vi_query": '(logistics OR "chuỗi cung ứng" OR "xuất nhập khẩu" OR "cảng biển" OR "hàng không" OR "giao nhận") (tuyển OR "nhân lực" OR "việc làm" OR "mở rộng" OR "cắt giảm") when:30d',
+        "en_query": '(logistics OR "supply chain" OR shipping OR freight OR aviation OR airline OR warehouse) (hiring OR layoffs OR jobs OR workers OR expansion) when:30d',
         "vi_kw": [
             "logistics", "chuỗi cung ứng", "xuất nhập khẩu", "cảng biển", "vận tải",
             "kho bãi", "giao nhận", "hàng không", "chuyển phát", "shipper",
@@ -162,8 +160,8 @@ SECTORS = [
     {
         "id": "green_energy",
         "name": "Năng lượng xanh & ESG",
-        "vi_query": '("năng lượng xanh" OR "năng lượng tái tạo" OR "điện gió" OR "điện mặt trời" OR "ESG" OR "carbon") (tuyển OR "nhân lực" OR "việc làm" OR "đầu tư" OR "dự án") when:14d',
-        "en_query": '("clean energy" OR renewable OR solar OR "wind power" OR "green jobs" OR ESG OR sustainability) (hiring OR jobs OR layoffs OR investment OR boom) when:14d',
+        "vi_query": '("năng lượng xanh" OR "năng lượng tái tạo" OR "điện gió" OR "điện mặt trời" OR "ESG" OR "carbon") (tuyển OR "nhân lực" OR "việc làm" OR "đầu tư" OR "dự án") when:30d',
+        "en_query": '("clean energy" OR renewable OR solar OR "wind power" OR "green jobs" OR ESG OR sustainability) (hiring OR jobs OR layoffs OR investment OR boom) when:30d',
         "vi_kw": [
             "năng lượng xanh", "năng lượng tái tạo", "điện gió", "điện mặt trời",
             "điện hạt nhân", "tín chỉ carbon", "chuyển dịch xanh", "phát triển bền vững",
@@ -180,8 +178,8 @@ SECTORS = [
     {
         "id": "healthcare",
         "name": "Y tế, Dược & Sinh học",
-        "vi_query": '("y tế" OR "bệnh viện" OR "bác sĩ" OR "dược phẩm" OR "điều dưỡng" OR "công nghệ sinh học") (tuyển OR "nhân lực" OR "thiếu" OR "lương" OR "việc làm") when:14d',
-        "en_query": '(healthcare OR hospital OR nursing OR biotech OR pharma OR pharmaceutical) (hiring OR shortage OR jobs OR layoffs OR demand) when:14d',
+        "vi_query": '("y tế" OR "bệnh viện" OR "bác sĩ" OR "dược phẩm" OR "điều dưỡng" OR "công nghệ sinh học") (tuyển OR "nhân lực" OR "thiếu" OR "lương" OR "việc làm") when:30d',
+        "en_query": '(healthcare OR hospital OR nursing OR biotech OR pharma OR pharmaceutical) (hiring OR shortage OR jobs OR layoffs OR demand) when:30d',
         "vi_kw": [
             "y tế", "bệnh viện", "bác sĩ", "điều dưỡng", "dược phẩm", "dược sĩ",
             "công nghệ sinh học", "y khoa", "chăm sóc sức khỏe", "nha khoa",
@@ -206,7 +204,6 @@ def google_news_url(query, region):
     return f"https://news.google.com/rss/search?q={q}&hl=en-US&gl=US&ceid=US:en"
 
 
-# Không còn gán cứng sector_hint = "software_it" cho các trang công nghệ tổng hợp
 FEED_CONFIGS = [
     # --- Báo Việt Nam trực tiếp ---
     {"name": "VnExpress Kinh doanh", "url": "https://vnexpress.net/rss/kinh-doanh.rss", "region": "vn", "sector_hint": None},
@@ -220,7 +217,7 @@ FEED_CONFIGS = [
     {"name": "Thanh Niên Kinh tế", "url": "https://thanhnien.vn/rss/kinh-te.rss", "region": "vn", "sector_hint": None},
     {"name": "Thanh Niên Trang chủ", "url": "https://thanhnien.vn/rss/home.rss", "region": "vn", "sector_hint": None},
     {"name": "Dân trí Trang chủ", "url": "https://dantri.com.vn/rss/home.rss", "region": "vn", "sector_hint": None},
-    {"name": "Google News VN (Việc làm)", "url": google_news_url('("tuyển dụng" OR "sa thải" OR "thị trường lao động" OR "cơ hội việc làm" OR "thất nghiệp") when:14d', "vn"), "region": "vn", "sector_hint": None},
+    {"name": "Google News VN (Việc làm)", "url": google_news_url('("tuyển dụng" OR "sa thải" OR "thị trường lao động" OR "cơ hội việc làm" OR "thất nghiệp") when:30d', "vn"), "region": "vn", "sector_hint": None},
 
     # --- Báo Thế giới trực tiếp ---
     {"name": "BBC Business", "url": "https://feeds.bbci.co.uk/news/business/rss.xml", "region": "global", "sector_hint": None},
@@ -232,7 +229,7 @@ FEED_CONFIGS = [
     {"name": "NYT Business", "url": "https://rss.nytimes.com/services/xml/rss/nyt/Business.xml", "region": "global", "sector_hint": None},
     {"name": "NYT Technology", "url": "https://rss.nytimes.com/services/xml/rss/nyt/Technology.xml", "region": "global", "sector_hint": None},
     {"name": "CNBC Top News", "url": "https://www.cnbc.com/id/100003114/device/rss/rss.html", "region": "global", "sector_hint": None},
-    {"name": "Google News Global (Jobs)", "url": google_news_url('("job market" OR layoffs OR "hiring surge" OR "talent shortage" OR "unemployment") when:14d', "global"), "region": "global", "sector_hint": None},
+    {"name": "Google News Global (Jobs)", "url": google_news_url('("job market" OR layoffs OR "hiring surge" OR "talent shortage" OR "unemployment") when:30d', "global"), "region": "global", "sector_hint": None},
 ]
 
 for _sec in SECTORS:
@@ -254,7 +251,6 @@ for _sec in SECTORS:
 # TỪ ĐIỂN CHẤM ĐIỂM VIỆC LÀM (PHÂN TẦNG CỐT LÕI + ĐẢO NGHĨA + BỔ TRỢ)
 # =========================================================================
 
-# 1. Cụm đảo nghĩa: Tiêu cực bị phủ định -> thành Tích cực (Cốt lõi)
 RELIEF_TO_POS = {
     "giảm thất nghiệp": 2.5, "thất nghiệp giảm": 2.5, "thất nghiệp ở mức thấp": 2.5,
     "tỷ lệ thất nghiệp thấp": 2.5, "không sa thải": 2.5, "chưa sa thải": 2.0,
@@ -270,7 +266,6 @@ RELIEF_TO_POS = {
     "jobless claims drop": 2.0,
 }
 
-# 2. Cụm đảo nghĩa: Tích cực bị phủ định -> thành Tiêu cực (Cốt lõi)
 NEGATED_TO_NEG = {
     "đóng băng tuyển dụng": 3.0, "ngừng tuyển dụng": 3.0, "tạm dừng tuyển dụng": 2.5,
     "dừng tuyển dụng": 2.5, "không tuyển dụng": 2.5, "ngừng tuyển": 2.5,
@@ -284,7 +279,6 @@ NEGATED_TO_NEG = {
     "no new hires": 2.5, "cut hiring": 2.5, "cuts hiring": 2.5,
 }
 
-# 3. Tín hiệu việc làm cốt lõi — Tích cực
 CORE_POS = {
     "tuyển dụng ồ ạt": 3.0, "thiếu hụt nhân lực": 3.0, "khát nhân lực": 3.0,
     "cơn khát nhân lực": 3.0, "bùng nổ tuyển dụng": 3.0, "mở rộng tuyển dụng": 3.0,
@@ -313,7 +307,6 @@ CORE_POS = {
     "raises salaries": 2.5,
 }
 
-# 4. Tín hiệu việc làm cốt lõi — Tiêu cực
 CORE_NEG = {
     "sa thải hàng loạt": 3.0, "làn sóng sa thải": 3.0, "cắt giảm hàng loạt": 3.0,
     "cắt giảm nhân sự": 3.0, "cắt giảm lao động": 3.0, "cắt giảm việc làm": 3.0,
@@ -338,7 +331,6 @@ CORE_NEG = {
     "shutting down": 2.2, "axed jobs": 2.5, "firing": 2.0,
 }
 
-# 5. Từ bổ trợ ngữ cảnh (chỉ cộng điểm khi bài ĐÃ có ít nhất 1 tín hiệu cốt lõi)
 SUPPORT_POS = {
     "rót vốn": 1.0, "đầu tư tỷ đô": 1.0, "đầu tư mạnh": 1.0, "khởi sắc": 1.0,
     "tăng trưởng mạnh": 1.0, "đào tạo": 0.8, "mở rộng": 0.6, "tiềm năng": 0.6,
@@ -357,12 +349,13 @@ SUPPORT_NEG = {
     "cutbacks": 0.9, "bankrupt": 1.0, "losses": 0.7, "recession": 0.9,
 }
 
-# Pre-compile regex theo thứ tự cụm dài -> ngắn
+
 def _compile_lexicon(lex):
     return [
         (phrase, float(weight), re.compile(r"(?<!\w)" + re.escape(phrase) + r"(?!\w)"))
         for phrase, weight in sorted(lex.items(), key=lambda x: -len(x[0]))
     ]
+
 
 RX_RELIEF_POS = _compile_lexicon(RELIEF_TO_POS)
 RX_NEGATED_NEG = _compile_lexicon(NEGATED_TO_NEG)
@@ -371,16 +364,12 @@ RX_CORE_NEG = _compile_lexicon(CORE_NEG)
 RX_SUP_POS = _compile_lexicon(SUPPORT_POS)
 RX_SUP_NEG = _compile_lexicon(SUPPORT_NEG)
 
-# Pre-compile keyword regexes phân ngành
 for _sec in SECTORS:
     _sec["_vi_rx"] = [(kw, re.compile(r"(?<!\w)" + re.escape(kw) + r"(?!\w)")) for kw in _sec["vi_kw"]]
     _sec["_en_rx"] = [(kw, re.compile(r"(?<!\w)" + re.escape(kw) + r"(?!\w)")) for kw in _sec["en_kw"]]
     _sec["_ab_rx"] = [(ab, re.compile(r"(?<!\w)" + re.escape(ab) + r"(?!\w)")) for ab in _sec["abbr"]]
 
 
-# =========================================================================
-# PARSER HTML NỘI DUNG BÀI BÁO (DÙNG THƯ VIỆN CHUẨN PYTHON)
-# =========================================================================
 class ArticleHTMLParser(HTMLParser):
     SKIP_TAGS = {
         "script", "style", "noscript", "svg", "iframe",
@@ -462,9 +451,7 @@ def is_valid_paragraph(text):
     if len(text) < 42 or len(text.split()) < 8:
         return False
     low = text.lower()
-    if any(m in low for m in BOILERPLATE_MARKERS):
-        return False
-    return True
+    return not any(m in low for m in BOILERPLATE_MARKERS)
 
 
 def local_tag(tag):
@@ -490,7 +477,6 @@ def clean_rss_summary(raw_summary, title):
     norm_s = normalize_for_cmp(txt)
     if not norm_s:
         return ""
-    # Loại bỏ trường hợp Google News chỉ lặp lại tiêu đề + tên báo
     if norm_s == norm_t or (norm_s.startswith(norm_t) and len(norm_s) - len(norm_t) < 45):
         return ""
     return txt[:1200]
@@ -523,8 +509,8 @@ def parse_pubdate(raw_date):
     return dt_utc.strftime("%d/%m"), dt_utc
 
 
-# Thread-local Session giúp tăng tốc keep-alive an toàn đa luồng
 _tls = threading.local()
+
 
 def get_session():
     if not hasattr(_tls, "session"):
@@ -591,7 +577,7 @@ def fetch_rss_feed(cfg):
             "sector_hint": cfg["sector_hint"],
             "rss_summary": summary,
             "body_text": "",
-            "analysis_level": "summary" if summary else "title",
+            "_level": "summary" if summary else "title",
         })
         if len(items) >= MAX_FEED_ITEMS:
             break
@@ -600,7 +586,6 @@ def fetch_rss_feed(cfg):
 
 
 def fetch_article_body(url):
-    """Tải tối đa 260KB HTML sạch để trích xuất đoạn <p> nội dung chính."""
     s = get_session()
     with s.get(url, timeout=(4, 6), stream=True, allow_redirects=True) as r:
         if r.status_code != 200:
@@ -629,7 +614,6 @@ def fetch_article_body(url):
     parser = ArticleHTMLParser()
     parser.feed(html_str)
 
-    # Ưu tiên thẻ <p> bên trong <article>/<main> nếu đủ dài
     paras = parser.article_paras if len(parser.article_paras) >= 2 else parser.all_paras
     dedup = []
     seen_p = set()
@@ -639,13 +623,9 @@ def fetch_article_body(url):
             seen_p.add(key)
             dedup.append(p)
 
-    body = " ".join(dedup)[:MAX_BODY_CHARS]
-    return body, parser.meta_desc
+    return " ".join(dedup)[:MAX_BODY_CHARS], parser.meta_desc
 
 
-# =========================================================================
-# PHÂN LOẠI NGÀNH & CHẤM ĐIỂM NỘI DUNG CÓ TRỌNG SỐ
-# =========================================================================
 def classify_sector_with_content(title, content, region, sector_hint):
     scores = Counter()
     t_low = title.lower()
@@ -669,7 +649,6 @@ def classify_sector_with_content(title, content, region, sector_hint):
 
     if scores:
         best_id, best_score = scores.most_common(1)[0]
-        # Nếu bài từ feed chung, yêu cầu điểm khớp đủ rõ (>= 2) hoặc có gợi ý từ khóa
         if sector_hint is None and best_score < 2:
             return None
         return best_id
@@ -677,7 +656,6 @@ def classify_sector_with_content(title, content, region, sector_hint):
 
 
 def _scan_zone(text, zone_weight, is_body, core_pos_hits, core_neg_hits, sup_pos_hits, sup_neg_hits):
-    """Quét 1 vùng văn bản: xử lý đảo nghĩa trước -> tín hiệu cốt lõi -> từ bổ trợ."""
     if not text:
         return 0.0, 0.0, False
 
@@ -693,7 +671,6 @@ def _scan_zone(text, zone_weight, is_body, core_pos_hits, core_neg_hits, sup_pos
                 matches = rx.findall(buf)
                 if matches:
                     cnt = min(len(matches), 2)
-                    # Lần lặp thứ 2 chỉ tính nửa trọng số để không thổi phồng điểm
                     eff_mult = 1.0 if cnt == 1 else 1.5
                     pts = w * zone_weight * eff_mult
                     if target == "pos":
@@ -739,7 +716,6 @@ def unique_keep_order(seq, limit=4):
 
 
 def extract_evidence_snippet(lead, body, priority_hits):
-    """Trích xuất đúng 1 câu chứa từ khóa chấm điểm để người đọc kiểm chứng ngay."""
     source_text = clean_whitespace(f"{lead} {body}")
     if not source_text:
         return ""
@@ -752,357 +728,6 @@ def extract_evidence_snippet(lead, body, priority_hits):
                 sl = s_clean.lower()
                 if any(h in sl for h in hits_low):
                     return s_clean
-    # Fallback: lấy câu đầu tiên đủ nghĩa
     for sent in sentences:
         s_clean = sent.strip()
         if len(s_clean) >= 45:
-            return s_clean[:220] + ("…" if len(s_clean) > 220 else "")
-    return source_text[:200] + ("…" if len(source_text) > 200 else "")
-
-
-def score_article_content(art):
-    title = art["title"]
-    summary = art.get("rss_summary", "")
-    body = art.get("body_text", "")
-    level = art.get("analysis_level", "title")
-
-    # Tách lead (sapo hoặc 360 ký tự đầu thân bài) và phần thân còn lại
-    lead = summary[:450] if summary else body[:380]
-    if body:
-        body_tail = body[380:] if (not summary and len(body) > 380) else body
-        # Tránh chấm lặp lại đoạn sapo nếu sapo trùng ngay đầu thân bài
-        if summary and body[:120].lower().startswith(summary[:60].lower()):
-            body_tail = body[len(summary):].strip()
-    else:
-        body_tail = summary[450:] if len(summary) > 450 else ""
-
-    c_pos_hits, c_neg_hits, s_pos_hits, s_neg_hits = [], [], [], []
-
-    tp, tn, tc = _scan_zone(title, 2.5, False, c_pos_hits, c_neg_hits, s_pos_hits, s_neg_hits)
-    lp, ln, lc = _scan_zone(lead, 1.5, False, c_pos_hits, c_neg_hits, s_pos_hits, s_neg_hits)
-    bp, bn, bc = _scan_zone(body_tail, 1.0, True, c_pos_hits, c_neg_hits, s_pos_hits, s_neg_hits)
-
-    has_core = tc or lc or bc
-    total_pos = round(tp + lp + bp, 2)
-    total_neg = round(tn + ln + bn, 2)
-    net = round(total_pos - total_neg, 2)
-    denom = total_pos + total_neg
-    dominance = (abs(net) / denom) if denom > 0 else 0.0
-
-    # Chuẩn hóa điểm từng bài về [-100, +100]
-    norm_score = round((net / (denom + 3.0)) * 100, 1) if denom > 0 else 0.0
-
-    # Yêu cầu có tín hiệu cốt lõi + vượt ngưỡng + ưu thế rõ ràng để tránh nhiễu bài trung lập
-    min_net = 2.0 if level == "full_text" else 1.5
-    if has_core and net >= min_net and dominance >= 0.22:
-        label = "positive"
-    elif has_core and net <= -min_net and dominance >= 0.22:
-        label = "negative"
-    else:
-        label = "neutral"
-
-    pos_hits = unique_keep_order(c_pos_hits + (s_pos_hits if has_core else []), 4)
-    neg_hits = unique_keep_order(c_neg_hits + (s_neg_hits if has_core else []), 4)
-    snippet_hits = (c_pos_hits + c_neg_hits) if label != "neutral" else (c_pos_hits + c_neg_hits + s_pos_hits + s_neg_hits)
-    snippet = extract_evidence_snippet(lead, body, snippet_hits)
-
-    return {
-        "sentiment": label,
-        "has_core_signal": has_core,
-        "net": net,
-        "article_score": norm_score,
-        "pos_pts": total_pos,
-        "neg_pts": total_neg,
-        "pos_hits": pos_hits,
-        "neg_hits": neg_hits,
-        "snippet": snippet,
-        "content_chars": len(body) if body else len(summary),
-    }
-
-
-def smoothed_score(pos_count, neg_count, smoothing=3):
-    return round(((pos_count - neg_count) / (pos_count + neg_count + smoothing)) * 100, 1)
-
-
-def quadrant_label(global_score, vn_score):
-    if global_score >= 10 and vn_score >= 10:
-        return {
-            "code": "aligned_growth",
-            "label": "Tăng trưởng đồng pha",
-            "advice": "Cả Thế giới & Việt Nam đều phát tín hiệu tuyển dụng tích cực.",
-        }
-    if global_score >= 10 and vn_score < 10:
-        return {
-            "code": "wave_coming",
-            "label": "Sóng sắp về VN",
-            "advice": "Quốc tế tăng mạnh hơn VN — cơ hội đón đầu kỹ năng mới.",
-        }
-    if global_score < 10 and vn_score >= 10:
-        return {
-            "code": "local_strength",
-            "label": "Lợi thế bản địa VN",
-            "advice": "Quốc tế chững nhưng thị trường trong nước vẫn hút nhân lực.",
-        }
-    return {
-        "code": "caution",
-        "label": "Cẩn trọng / Sàng lọc cao",
-        "advice": "Nhiều tín hiệu thắt chặt — cần chuyên môn sâu hoặc kết hợp AI.",
-    }
-
-
-def main():
-    t0 = time.time()
-    print(f"1. Đang quét song song {len(FEED_CONFIGS)} nguồn RSS...")
-
-    raw_items = []
-    ok_feeds = 0
-    failed_feeds = []
-
-    with ThreadPoolExecutor(max_workers=RSS_WORKERS) as ex:
-        fut_map = {ex.submit(fetch_rss_feed, cfg): cfg["name"] for cfg in FEED_CONFIGS}
-        for fut in as_completed(fut_map):
-            name = fut_map[fut]
-            try:
-                items = fut.result()
-                raw_items.extend(items)
-                ok_feeds += 1
-            except Exception as e:
-                failed_feeds.append(name)
-                print(f"   [LỖI RSS] {name}: {e}")
-
-    # Khử trùng lặp theo URL và tiêu đề chuẩn hóa
-    seen_urls = set()
-    seen_titles = set()
-    articles = []
-    for it in raw_items:
-        nt = normalize_for_cmp(it["title"])
-        if not nt or it["url"] in seen_urls or nt in seen_titles:
-            continue
-        seen_urls.add(it["url"])
-        seen_titles.add(nt)
-        articles.append(it)
-
-    # Sắp xếp mới nhất trước
-    articles.sort(key=lambda x: x.get("sort_ts", ""), reverse=True)
-    print(f"   OK: {ok_feeds}/{len(FEED_CONFIGS)} nguồn | {len(articles)} bài duy nhất trong {WINDOW_DAYS} ngày.")
-
-    # Bước 2: Phân loại sơ bộ để chọn đúng các bài trực tiếp đáng tải toàn văn
-    candidates = []
-    for a in articles:
-        sid = classify_sector_with_content(a["title"], a["rss_summary"], a["region"], a["sector_hint"])
-        a["sector_id"] = sid
-        if (
-            not is_google_news_url(a["url"])
-            and not is_paywalled(a["url"])
-            and (sid is not None or a["sector_hint"] is not None)
-        ):
-            candidates.append(a)
-
-    targets = candidates[:MAX_FULLTEXT_FETCH]
-    print(f"2. Đang tải toàn văn nội dung song song cho {len(targets)} bài báo trực tiếp...")
-
-    fulltext_ok = 0
-    if targets:
-        with ThreadPoolExecutor(max_workers=ARTICLE_WORKERS) as ex:
-            fut_map = {ex.submit(fetch_article_body, a["url"]): a for a in targets}
-            for fut in as_completed(fut_map):
-                art = fut_map[fut]
-                try:
-                    body, meta_desc = fut.result()
-                    if len(body) >= 180:
-                        art["body_text"] = body
-                        art["analysis_level"] = "full_text"
-                        fulltext_ok += 1
-                    elif meta_desc and len(meta_desc) > len(art.get("rss_summary", "")):
-                        art["rss_summary"] = meta_desc
-                        art["analysis_level"] = "summary"
-                except Exception:
-                    pass
-
-    print(f"   Đã đọc được toàn văn: {fulltext_ok}/{len(targets)} bài.")
-
-    # Bước 3: Phân loại lại & chấm điểm dựa trên TOÀN BỘ NỘI DUNG
-    depth_counts = Counter()
-    bucket = {s["id"]: {"vn": Counter(), "global": Counter()} for s in SECTORS}
-    art_scores_bucket = {s["id"]: {"vn": [], "global": []} for s in SECTORS}
-    fulltext_bucket = {s["id"]: {"vn": 0, "global": 0} for s in SECTORS}
-    evidence_pool = {s["id"]: {"vn": [], "global": []} for s in SECTORS}
-    vn_sec_vol = Counter()
-    gl_sec_vol = Counter()
-
-    for a in articles:
-        content_all = f"{a.get('rss_summary', '')} {a.get('body_text', '')}".strip()
-        sid = classify_sector_with_content(a["title"], content_all, a["region"], a["sector_hint"])
-        a["sector_id"] = sid
-        a["sector_name"] = SECTOR_MAP[sid]["name"] if sid else "Thị trường chung"
-
-        scored = score_article_content(a)
-        a.update(scored)
-        depth_counts[a["analysis_level"]] += 1
-
-        if not sid or sid not in bucket:
-            continue
-
-        reg = a["region"]
-        bucket[sid][reg][a["sentiment"]] += 1
-        if a["has_core_signal"]:
-            bucket[sid][reg]["job_relevant"] += 1
-            art_scores_bucket[sid][reg].append(a["article_score"])
-        if a["analysis_level"] == "full_text":
-            fulltext_bucket[sid][reg] += 1
-        if reg == "vn":
-            vn_sec_vol[sid] += 1
-        else:
-            gl_sec_vol[sid] += 1
-
-        evidence_pool[sid][reg].append(a)
-
-    max_vn_vol = max(vn_sec_vol.values(), default=1) or 1
-    max_gl_vol = max(gl_sec_vol.values(), default=1) or 1
-
-    sectors_summary = []
-    evidence_articles = []
-
-    for s in SECTORS:
-        sid = s["id"]
-        vc = bucket[sid]["vn"]
-        gc = bucket[sid]["global"]
-
-        vn_pos, vn_neg, vn_neu = vc["positive"], vc["negative"], vc["neutral"]
-        gl_pos, gl_neg, gl_neu = gc["positive"], gc["negative"], gc["neutral"]
-        vn_tot = vn_pos + vn_neg + vn_neu
-        gl_tot = gl_pos + gl_neg + gl_neu
-
-        vn_score = smoothed_score(vn_pos, vn_neg)
-        gl_score = smoothed_score(gl_pos, gl_neg)
-
-        vn_avg_art = round(sum(art_scores_bucket[sid]["vn"]) / len(art_scores_bucket[sid]["vn"]), 1) if art_scores_bucket[sid]["vn"] else 0.0
-        gl_avg_art = round(sum(art_scores_bucket[sid]["global"]) / len(art_scores_bucket[sid]["global"]), 1) if art_scores_bucket[sid]["global"] else 0.0
-
-        gl_norm = (gl_score + 100) / 2
-        vn_norm = (vn_score + 100) / 2
-        gl_vol_norm = (gl_tot / max_gl_vol) * 100
-        vn_vol_norm = (vn_tot / max_vn_vol) * 100
-        potential_index = round(
-            0.35 * gl_norm + 0.30 * vn_norm + 0.20 * gl_vol_norm + 0.15 * vn_vol_norm,
-            1,
-        )
-        quad = quadrant_label(gl_score, vn_score)
-
-        sectors_summary.append({
-            "id": sid,
-            "name": s["name"],
-            "global_total": gl_tot,
-            "global_pos": gl_pos,
-            "global_neg": gl_neg,
-            "global_neu": gl_neu,
-            "global_job_relevant": gc["job_relevant"],
-            "global_full_text": fulltext_bucket[sid]["global"],
-            "global_score": gl_score,
-            "global_avg_article_score": gl_avg_art,
-            "vn_total": vn_tot,
-            "vn_pos": vn_pos,
-            "vn_neg": vn_neg,
-            "vn_neu": vn_neu,
-            "vn_job_relevant": vc["job_relevant"],
-            "vn_full_text": fulltext_bucket[sid]["vn"],
-            "vn_score": vn_score,
-            "vn_avg_article_score": vn_avg_art,
-            "gap_global_minus_vn": round(gl_score - vn_score, 1),
-            "potential_index": potential_index,
-            "quadrant_code": quad["code"],
-            "quadrant_label": quad["label"],
-            "advice": quad["advice"],
-        })
-
-        # Ưu tiên bài đọc được toàn văn & tín hiệu rõ nét làm bằng chứng
-        depth_rank = {"full_text": 0, "summary": 1, "title": 2}
-        for reg in ("vn", "global"):
-            pool = evidence_pool[sid][reg]
-            pool.sort(
-                key=lambda x: (
-                    0 if x["sentiment"] != "neutral" else 1,
-                    depth_rank.get(x["analysis_level"], 3),
-                    -abs(x["article_score"]),
-                )
-            )
-            for art in pool[:MAX_EVIDENCE_PER_SECTOR_REGION]:
-                evidence_articles.append({
-                    "title": art["title"],
-                    "url": art["url"],
-                    "source": art["source"],
-                    "date": art["date"],
-                    "region": art["region"],
-                    "sector_id": art["sector_id"],
-                    "sector_name": art["sector_name"],
-                    "sentiment": art["sentiment"],
-                    "score": art["article_score"],
-                    "net": art["net"],
-                    "analysis_level": art["analysis_level"],
-                    "content_chars": art["content_chars"],
-                    "snippet": art["snippet"],
-                    "pos_hits": art["pos_hits"],
-                    "neg_hits": art["neg_hits"],
-                })
-
-    sectors_summary.sort(key=lambda x: -x["potential_index"])
-
-    vn_all = [a for a in articles if a["region"] == "vn"]
-    gl_all = [a for a in articles if a["region"] == "global"]
-    vn_pos_all = sum(1 for a in vn_all if a["sentiment"] == "positive")
-    vn_neg_all = sum(1 for a in vn_all if a["sentiment"] == "negative")
-    vn_neu_all = sum(1 for a in vn_all if a["sentiment"] == "neutral")
-    vn_job_rel = sum(1 for a in vn_all if a["has_core_signal"])
-    gl_pos_all = sum(1 for a in gl_all if a["sentiment"] == "positive")
-    gl_neg_all = sum(1 for a in gl_all if a["sentiment"] == "negative")
-    gl_neu_all = sum(1 for a in gl_all if a["sentiment"] == "neutral")
-    gl_job_rel = sum(1 for a in gl_all if a["has_core_signal"])
-
-    output = {
-        "updated_at": datetime.now(timezone.utc).strftime("%Y-%m-%d %H:%M UTC"),
-        "window_days": WINDOW_DAYS,
-        "feeds_total": len(FEED_CONFIGS),
-        "feeds_ok": ok_feeds,
-        "feeds_failed": failed_feeds,
-        "runtime_sec": round(time.time() - t0, 1),
-
-        "total_scanned": len(articles),
-        "vn_scanned": len(vn_all),
-        "global_scanned": len(gl_all),
-
-        "depth_counts": {
-            "full_text": depth_counts["full_text"],
-            "summary": depth_counts["summary"],
-            "title": depth_counts["title"],
-        },
-
-        "vn_overall_pos": vn_pos_all,
-        "vn_overall_neg": vn_neg_all,
-        "vn_overall_neu": vn_neu_all,
-        "vn_job_relevant": vn_job_rel,
-        "vn_overall_score": smoothed_score(vn_pos_all, vn_neg_all),
-
-        "global_overall_pos": gl_pos_all,
-        "global_overall_neg": gl_neg_all,
-        "global_overall_neu": gl_neu_all,
-        "global_job_relevant": gl_job_rel,
-        "global_overall_score": smoothed_score(gl_pos_all, gl_neg_all),
-
-        "top_potential_sector": sectors_summary[0] if sectors_summary else None,
-        "wave_coming_sectors": [s["name"] for s in sectors_summary if s["quadrant_code"] == "wave_coming"],
-        "sectors": sectors_summary,
-        "evidence_articles": evidence_articles,
-    }
-
-    with open(OUT_FILE, "w", encoding="utf-8") as f:
-        json.dump(output, f, ensure_ascii=False, indent=2)
-
-    print(
-        f"HOÀN TẤT sau {output['runtime_sec']}s! Quét {len(articles)} bài "
-        f"(Toàn văn: {depth_counts['full_text']} | Tóm tắt: {depth_counts['summary']} | Tiêu đề: {depth_counts['title']}) | "
-        f"Top ngành: {sectors_summary[0]['name'] if sectors_summary else '--'}"
-    )
-
-
-if __name__ == "__main__":
-    main()
