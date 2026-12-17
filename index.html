@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Nhiệt kế tin tức Việt Nam — Thế giới &amp; Trong nước</title>
+  <title>Chỉ số Cơ hội Việc làm: Thế giới vs Việt Nam</title>
   <script src="https://cdn.jsdelivr.net/npm/chart.js@4"></script>
   <style>
     :root {
@@ -12,13 +12,16 @@
       --border: #e2e8f0;
       --text: #0f172a;
       --muted: #64748b;
-      --blue: #2563eb;
+      --global: #2563eb;
       --vn: #dc2626;
-      --vn-bg: #fef2f2;
-      --green: #059669;
-      --green-bg: #ecfdf5;
-      --amber: #d97706;
-      --amber-bg: #fffbeb;
+      --pos: #059669;
+      --pos-bg: #ecfdf5;
+      --neg: #dc2626;
+      --neg-bg: #fef2f2;
+      --wave: #7c3aed;
+      --wave-bg: #f5f3ff;
+      --local: #d97706;
+      --local-bg: #fffbeb;
     }
     * { box-sizing: border-box; }
     body {
@@ -30,7 +33,7 @@
       font-variant-numeric: tabular-nums;
     }
     .dashboard {
-      max-width: 1020px;
+      max-width: 1080px;
       margin: 0 auto;
       display: flex;
       flex-direction: column;
@@ -50,30 +53,17 @@
       gap: 12px;
       flex-wrap: wrap;
     }
-    .title-wrap h1 {
-      font-size: 20px;
-      font-weight: 700;
-      margin: 0 0 4px 0;
-    }
-    .subtitle {
-      font-size: 13px;
-      color: var(--muted);
-      margin: 0;
-      line-height: 1.5;
-    }
-    .badge {
-      display: inline-flex;
-      align-items: center;
-      gap: 6px;
+    h1 { font-size: 20px; font-weight: 700; margin: 0 0 4px 0; }
+    .subtitle { font-size: 13px; color: var(--muted); margin: 0; line-height: 1.5; }
+    .pill-live {
       padding: 6px 12px;
       border-radius: 999px;
-      font-size: 13px;
+      background: #eff6ff;
+      color: #1d4ed8;
+      font-size: 12.5px;
       font-weight: 600;
-      background: #f1f5f9;
-      color: #334155;
       white-space: nowrap;
     }
-    .dot { width: 8px; height: 8px; border-radius: 50%; background: currentColor; }
 
     /* KPIs */
     .kpi-grid {
@@ -81,7 +71,7 @@
       grid-template-columns: repeat(4, 1fr);
       gap: 12px;
     }
-    @media (max-width: 820px) { .kpi-grid { grid-template-columns: repeat(2, 1fr); } }
+    @media (max-width: 860px) { .kpi-grid { grid-template-columns: repeat(2, 1fr); } }
     @media (max-width: 480px) { .kpi-grid { grid-template-columns: 1fr; } }
     .kpi-card {
       background: var(--surface);
@@ -97,524 +87,652 @@
       letter-spacing: 0.04em;
       margin-bottom: 6px;
     }
-    .kpi-value {
-      font-size: 23px;
-      font-weight: 700;
-      line-height: 1.15;
+    .kpi-value { font-size: 23px; font-weight: 700; line-height: 1.2; }
+    .kpi-sub { font-size: 12px; color: var(--muted); margin-top: 6px; line-height: 1.45; }
+    .pos-text { color: var(--pos); font-weight: 600; }
+    .neg-text { color: var(--neg); font-weight: 600; }
+    .blue-text { color: var(--global); font-weight: 600; }
+
+    /* Insight banner */
+    .insight-box {
+      background: #eff6ff;
+      border: 1px solid #bfdbfe;
+      color: #1e3a8a;
+      border-radius: 10px;
+      padding: 11px 15px;
+      font-size: 13px;
+      line-height: 1.55;
     }
-    .kpi-sub {
-      font-size: 12px;
-      color: var(--muted);
-      margin-top: 6px;
-      line-height: 1.45;
-    }
-    .pos-text { color: var(--green); font-weight: 600; }
-    .neg-text { color: var(--vn); font-weight: 600; }
 
     /* Charts */
+    .charts-row {
+      display: grid;
+      grid-template-columns: 1.15fr 1fr;
+      gap: 16px;
+    }
+    @media (max-width: 880px) { .charts-row { grid-template-columns: 1fr; } }
     .section-head {
       display: flex;
       justify-content: space-between;
       align-items: baseline;
       flex-wrap: wrap;
-      gap: 8px;
+      gap: 6px;
       margin-bottom: 12px;
     }
     .section-head h2 { font-size: 15px; font-weight: 700; margin: 0; }
     .section-note { font-size: 12px; color: var(--muted); }
-    .main-chart-wrap { position: relative; height: 280px; width: 100%; }
-    .charts-row {
-      display: grid;
-      grid-template-columns: 1fr 1fr;
-      gap: 16px;
-    }
-    @media (max-width: 760px) { .charts-row { grid-template-columns: 1fr; } }
-    .sub-chart-wrap { position: relative; height: 240px; width: 100%; }
+    .chart-wrap { position: relative; height: 360px; width: 100%; }
 
-    /* View Tabs */
-    .view-tabs {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 8px;
-      margin-bottom: 12px;
-      border-bottom: 1px solid var(--border);
-      padding-bottom: 12px;
-    }
-    .tab-btn {
-      border: 1px solid var(--border);
-      background: #f8fafc;
-      color: #334155;
-      border-radius: 10px;
-      padding: 8px 14px;
+    /* Table */
+    .table-wrap { overflow-x: auto; }
+    table {
+      width: 100%;
+      border-collapse: collapse;
       font-size: 13px;
+    }
+    th {
+      text-align: left;
+      padding: 10px 8px;
+      border-bottom: 2px solid var(--border);
+      color: #475569;
+      font-size: 11.5px;
+      text-transform: uppercase;
+      letter-spacing: 0.03em;
+      white-space: nowrap;
+    }
+    td {
+      padding: 11px 8px;
+      border-bottom: 1px solid #f1f5f9;
+      vertical-align: middle;
+    }
+    tbody tr { cursor: pointer; transition: background 0.12s; }
+    tbody tr:hover { background: #f8fafc; }
+    tbody tr.selected { background: #eff6ff; }
+    .q-badge {
+      display: inline-block;
+      font-size: 11px;
       font-weight: 600;
-      cursor: pointer;
-      transition: all 0.15s ease;
+      padding: 3px 8px;
+      border-radius: 999px;
+      white-space: nowrap;
     }
-    .tab-btn:hover { background: #eff6ff; border-color: #93c5fd; }
-    .tab-btn.active {
-      background: #0f172a;
-      border-color: #0f172a;
-      color: #ffffff;
-    }
-    .tab-btn.vn-tab.active {
-      background: #b91c1c;
-      border-color: #b91c1c;
-      color: #ffffff;
-    }
+    .q-aligned_growth { background: var(--pos-bg); color: var(--pos); }
+    .q-wave_coming { background: var(--wave-bg); color: var(--wave); }
+    .q-local_strength { background: var(--local-bg); color: var(--local); }
+    .q-caution { background: var(--neg-bg); color: var(--neg); }
 
-    /* Topic chips */
-    .topic-bar {
+    .pot-wrap { display: flex; align-items: center; gap: 8px; min-width: 110px; }
+    .pot-bar {
+      flex: 1;
+      height: 7px;
+      background: #e2e8f0;
+      border-radius: 999px;
+      overflow: hidden;
+    }
+    .pot-fill { height: 100%; background: linear-gradient(90deg, #2563eb, #059669); border-radius: 999px; }
+
+    /* Filters & Evidence */
+    .chip-bar {
       display: flex;
       flex-wrap: wrap;
       gap: 7px;
-      margin-bottom: 14px;
+      margin-bottom: 12px;
     }
-    .topic-btn {
+    .chip {
       border: 1px solid var(--border);
       background: #f8fafc;
       color: #334155;
       border-radius: 999px;
-      padding: 4px 11px;
+      padding: 5px 11px;
       font-size: 12px;
       font-weight: 500;
       cursor: pointer;
     }
-    .topic-btn.active {
-      background: var(--blue);
-      border-color: var(--blue);
-      color: #ffffff;
+    .chip.active { background: #0f172a; border-color: #0f172a; color: #fff; }
+    .sent-tabs { display: flex; gap: 8px; margin-bottom: 14px; flex-wrap: wrap; }
+    .sent-btn {
+      border: 1px solid var(--border);
+      background: #fff;
+      color: #334155;
+      border-radius: 8px;
+      padding: 5px 12px;
+      font-size: 12px;
+      font-weight: 600;
+      cursor: pointer;
     }
+    .sent-btn.active.all { background: #0f172a; color: #fff; border-color: #0f172a; }
+    .sent-btn.active.pos { background: var(--pos); color: #fff; border-color: var(--pos); }
+    .sent-btn.active.neg { background: var(--neg); color: #fff; border-color: var(--neg); }
 
-    /* Article List */
+    .news-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 16px;
+    }
+    @media (max-width: 740px) { .news-grid { grid-template-columns: 1fr; } }
+    .news-col {
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 13px;
+      background: #fcfdff;
+    }
+    .news-col h3 {
+      font-size: 14px;
+      margin: 0 0 10px 0;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
     .news-list {
       list-style: none;
       padding: 0;
       margin: 0;
-      max-height: 520px;
+      max-height: 440px;
       overflow-y: auto;
-      border-top: 1px solid #f1f5f9;
     }
     .news-item {
-      padding: 11px 4px;
+      padding: 10px 0;
       border-bottom: 1px solid #f1f5f9;
-      display: flex;
-      flex-direction: column;
-      gap: 5px;
-    }
-    .news-item a {
-      color: var(--text);
-      text-decoration: none;
-      font-size: 14px;
-      font-weight: 500;
+      font-size: 13px;
       line-height: 1.45;
     }
-    .news-item a:hover { color: var(--blue); text-decoration: underline; }
-    .item-meta {
+    .news-item:last-child { border-bottom: none; }
+    .news-item a { color: var(--text); text-decoration: none; font-weight: 500; }
+    .news-item a:hover { color: var(--global); text-decoration: underline; }
+    .meta-row {
       display: flex;
       flex-wrap: wrap;
       align-items: center;
-      gap: 6px;
-      font-size: 11.5px;
-      color: var(--muted);
-    }
-    .tag {
+      gap: 5px;
+      margin-top: 5px;
       font-size: 11px;
-      font-weight: 600;
-      padding: 2px 7px;
-      border-radius: 6px;
-    }
-    .tag-vn { background: var(--vn-bg); color: #b91c1c; border: 1px solid #fecaca; }
-    .tag-world { background: #eff6ff; color: #1d4ed8; border: 1px solid #bfdbfe; }
-    .tag-topic { background: #f1f5f9; color: #334155; }
-    .empty { font-size: 13px; color: var(--muted); padding: 18px 4px; }
-
-    .footer-note {
-      font-size: 12px;
       color: var(--muted);
-      line-height: 1.6;
-      padding: 0 2px;
     }
+    .s-tag {
+      font-size: 10.5px;
+      font-weight: 700;
+      padding: 2px 6px;
+      border-radius: 5px;
+    }
+    .s-pos { background: var(--pos-bg); color: var(--pos); }
+    .s-neg { background: var(--neg-bg); color: var(--neg); }
+    .s-neu { background: #f1f5f9; color: #475569; }
+    .kw-tag {
+      background: #f1f5f9;
+      color: #334155;
+      border-radius: 4px;
+      padding: 1px 5px;
+      font-size: 10.5px;
+    }
+    .empty { color: var(--muted); font-size: 13px; padding: 12px 0; }
+    .footer-note { font-size: 12px; color: var(--muted); line-height: 1.6; padding: 0 2px; }
   </style>
 </head>
 <body>
   <div class="dashboard">
-    <!-- Header -->
     <div class="card">
       <div class="top-header">
-        <div class="title-wrap">
-          <h1>Nhiệt kế tin tức Việt Nam (Thế giới &amp; Trong nước)</h1>
-          <p id="header-sub" class="subtitle">Đang tải dữ liệu...</p>
+        <div>
+          <h1>Chỉ số Cơ hội Việc làm: Thế giới vs Việt Nam</h1>
+          <p id="header-sub" class="subtitle">Đang tải dữ liệu thị trường lao động...</p>
         </div>
-        <span id="status-badge" class="badge"><span class="dot"></span><span>Đang tải...</span></span>
+        <span id="feed-pill" class="pill-live">Đang tải nguồn...</span>
       </div>
     </div>
 
-    <!-- KPI Cards -->
     <div class="kpi-grid">
       <div class="kpi-card">
-        <div class="kpi-label">Điểm Tone thế giới</div>
-        <div id="kpi-tone" class="kpi-value">--</div>
-        <div id="kpi-tone-sub" class="kpi-sub">Đang tính Z-score...</div>
+        <div class="kpi-label">Tổng bài đã quét (14 ngày)</div>
+        <div id="kpi-total" class="kpi-value">--</div>
+        <div id="kpi-total-sub" class="kpi-sub">Việt Nam &amp; Thế giới</div>
       </div>
       <div class="kpi-card">
-        <div class="kpi-label">Báo thế giới (GDELT)</div>
-        <div id="kpi-world" class="kpi-value">--</div>
-        <div id="kpi-world-sub" class="kpi-sub">Danh sách đa ngôn ngữ (7 ngày)</div>
+        <div class="kpi-label">Điểm việc làm Thế giới</div>
+        <div id="kpi-global" class="kpi-value">--</div>
+        <div id="kpi-global-sub" class="kpi-sub">Tích cực vs Tiêu cực</div>
       </div>
       <div class="kpi-card">
-        <div class="kpi-label">Chỉ báo Việt Nam</div>
+        <div class="kpi-label">Điểm việc làm Việt Nam</div>
         <div id="kpi-vn" class="kpi-value">--</div>
-        <div id="kpi-vn-sub" class="kpi-sub">RSS trong nước + nguồn .vn</div>
+        <div id="kpi-vn-sub" class="kpi-sub">Tích cực vs Tiêu cực</div>
       </div>
       <div class="kpi-card">
-        <div class="kpi-label">Biên độ Tone 30 ngày</div>
-        <div id="kpi-range" class="kpi-value">--</div>
-        <div id="kpi-range-sub" class="kpi-sub">Cao nhất / Thấp nhất</div>
+        <div class="kpi-label">Lĩnh vực tiềm năng #1</div>
+        <div id="kpi-top" class="kpi-value" style="font-size:18px;">--</div>
+        <div id="kpi-top-sub" class="kpi-sub">Xếp hạng tổng hợp</div>
       </div>
     </div>
 
-    <!-- Main Tone Chart -->
-    <div class="card">
-      <div class="section-head">
-        <h2>Diễn biến điểm cảm xúc (Tone) toàn cầu về Việt Nam (30 ngày)</h2>
-        <span class="section-note">Chấm xanh/đỏ: ngày lệch khỏi chuẩn (|Z| lớn hơn 1)</span>
-      </div>
-      <div class="main-chart-wrap">
-        <canvas id="toneChart"></canvas>
-      </div>
-    </div>
+    <div id="insight-box" class="insight-box">Đang tổng hợp nhận định so sánh Thế giới và Việt Nam...</div>
 
-    <!-- Dual Summary Charts -->
     <div class="charts-row">
       <div class="card">
         <div class="section-head">
-          <h2>Top quốc gia đưa tin (GDELT)</h2>
-          <span class="section-note">Mẫu bài thế giới 7 ngày gần nhất</span>
+          <h2>Ma trận Tiềm năng: Thế giới vs Việt Nam</h2>
+          <span class="section-note">Kích thước bóng = tổng số bài báo • Ngưỡng chia: +10 điểm</span>
         </div>
-        <div class="sub-chart-wrap">
-          <canvas id="countryChart"></canvas>
+        <div class="chart-wrap">
+          <canvas id="matrixChart"></canvas>
         </div>
       </div>
       <div class="card">
         <div class="section-head">
-          <h2>Số bài theo nguồn Việt Nam</h2>
-          <span class="section-note">RSS công khai + nguồn VN từ GDELT</span>
+          <h2>So sánh Điểm Cơ hội Việc làm (-100 → +100)</h2>
+          <span class="section-note">Xanh: Thế giới • Đỏ: Việt Nam</span>
         </div>
-        <div class="sub-chart-wrap">
-          <canvas id="vnSourceChart"></canvas>
+        <div class="chart-wrap">
+          <canvas id="compareBarChart"></canvas>
         </div>
       </div>
     </div>
 
-    <!-- Unified News Directory with Tabs -->
     <div class="card">
       <div class="section-head">
-        <h2 id="list-title">Danh sách tin tức</h2>
-        <span id="list-count" class="section-note">0 bài</span>
+        <h2>Bảng xếp hạng 8 lĩnh vực nghề nghiệp (bấm vào dòng để xem bài bằng chứng)</h2>
+        <span class="section-note">Sắp xếp theo Chỉ số Tiềm năng Tương lai</span>
       </div>
-
-      <div id="view-tabs" class="view-tabs">
-        <button type="button" class="tab-btn active" data-view="world_all">Tổng hợp báo thế giới (GDELT)</button>
-        <button type="button" class="tab-btn vn-tab" data-view="vn_only">Chỉ báo Việt Nam (RSS + .vn)</button>
-        <button type="button" class="tab-btn" data-view="intl_only">Báo nước ngoài (ngoài VN)</button>
-        <button type="button" class="tab-btn" data-view="combined">Gộp tất cả (Thế giới + RSS VN)</button>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>Lĩnh vực</th>
+              <th>Nhóm xu hướng</th>
+              <th>Tiềm năng (0–100)</th>
+              <th>Thế giới (+ / -)</th>
+              <th>Việt Nam (+ / -)</th>
+              <th>Lệch (TG - VN)</th>
+            </tr>
+          </thead>
+          <tbody id="sector-tbody"></tbody>
+        </table>
       </div>
-
-      <div id="topic-bar" class="topic-bar"></div>
-      <ul id="news-list" class="news-list"></ul>
     </div>
 
-    <div id="meta-info" class="footer-note"></div>
+    <div class="card">
+      <div class="section-head">
+        <h2 id="evidence-title">Bài báo bằng chứng chấm điểm</h2>
+        <span class="section-note">Hiển thị từ khóa khiến thuật toán chấm Tích cực / Tiêu cực</span>
+      </div>
+      <div id="sector-chips" class="chip-bar"></div>
+      <div class="sent-tabs">
+        <button type="button" class="sent-btn all active" data-sent="all">Tất cả tín hiệu</button>
+        <button type="button" class="sent-btn pos" data-sent="positive">▲ Chỉ tin Tích cực (+)</button>
+        <button type="button" class="sent-btn neg" data-sent="negative">▼ Chỉ tin Tiêu cực (-)</button>
+      </div>
+      <div class="news-grid">
+        <div class="news-col">
+          <h3><span class="blue-text">Báo Thế giới (Quốc tế)</span><span id="gl-count">0 bài</span></h3>
+          <ul id="gl-list" class="news-list"></ul>
+        </div>
+        <div class="news-col">
+          <h3><span class="neg-text">Báo Việt Nam (Trong nước)</span><span id="vn-count">0 bài</span></h3>
+          <ul id="vn-list" class="news-list"></ul>
+        </div>
+      </div>
+    </div>
+
+    <div id="footer-note" class="footer-note"></div>
   </div>
 
   <script>
     const nf = new Intl.NumberFormat("vi-VN");
-    let dataStore = { world: [], vnAll: [], intlOnly: [], combined: [] };
-    let currentView = "world_all";
-    let currentTopic = "Tất cả";
+    let sectorsData = [];
+    let evidenceData = [];
+    let selectedSector = "all";
+    let selectedSent = "all";
 
-    function escapeHtml(str) {
-      return String(str || "")
+    const QUAD_COLORS = {
+      aligned_growth: "rgba(5, 150, 105, 0.78)",
+      wave_coming: "rgba(124, 58, 237, 0.78)",
+      local_strength: "rgba(217, 119, 6, 0.78)",
+      caution: "rgba(220, 38, 38, 0.75)"
+    };
+
+    function escapeHtml(s) {
+      return String(s || "")
         .replace(/&/g, "&amp;")
         .replace(/</g, "&lt;")
         .replace(/>/g, "&gt;")
         .replace(/"/g, "&quot;")
         .replace(/'/g, "&#39;");
     }
-
-    function safeUrl(url) {
-      const s = String(url || "").trim();
+    function safeUrl(u) {
+      const s = String(u || "").trim();
       return (s.startsWith("https://") || s.startsWith("http://")) ? s : "#";
     }
-
-    function fmtDayMonth(iso) {
-      return iso && iso.length >= 10 ? `${iso.slice(8, 10)}/${iso.slice(5, 7)}` : iso || "";
+    function fmtSigned(n, d = 1) {
+      const v = Number(n);
+      if (Number.isNaN(v)) return "--";
+      return (v > 0 ? "+" : "") + v.toFixed(d);
     }
 
-    function fmtSigned(num, d = 2) {
-      const n = Number(num);
-      if (Number.isNaN(n)) return "--";
-      return (n > 0 ? "+" : "") + n.toFixed(d);
-    }
+    // Plugin vẽ 4 góc phần tư và nhãn trực tiếp cho từng bong bóng
+    const quadrantPlugin = {
+      id: "quadrantPlugin",
+      beforeDatasetsDraw(chart) {
+        const { ctx, chartArea: { left, right, top, bottom }, scales: { x, y } } = chart;
+        const x10 = x.getPixelForValue(10);
+        const y10 = y.getPixelForValue(10);
 
-    function getActiveArticles() {
-      if (currentView === "vn_only") return dataStore.vnAll;
-      if (currentView === "intl_only") return dataStore.intlOnly;
-      if (currentView === "combined") return dataStore.combined;
-      return dataStore.world;
-    }
+        ctx.save();
+        // Nền nhẹ cho 2 góc giá trị nhất
+        ctx.fillStyle = "rgba(16, 185, 129, 0.06)";
+        ctx.fillRect(Math.max(left, x10), top, Math.max(0, right - Math.max(left, x10)), Math.max(0, y10 - top));
 
-    function renderTopics(articles) {
-      const counts = {};
-      articles.forEach(a => {
-        const t = a.topic || "Khác";
-        counts[t] = (counts[t] || 0) + 1;
-      });
-      const sorted = Object.entries(counts).sort((a, b) => b[1] - a[1]);
-      const bar = document.getElementById("topic-bar");
+        ctx.fillStyle = "rgba(124, 58, 237, 0.06)";
+        ctx.fillRect(Math.max(left, x10), Math.max(top, y10), Math.max(0, right - Math.max(left, x10)), Math.max(0, bottom - Math.max(top, y10)));
 
-      const items = [["Tất cả", articles.length], ...sorted];
-      if (!items.some(([t]) => t === currentTopic)) currentTopic = "Tất cả";
+        // Đường chia ngưỡng +10
+        ctx.strokeStyle = "#94a3b8";
+        ctx.lineWidth = 1;
+        ctx.setLineDash([4, 4]);
+        ctx.beginPath();
+        ctx.moveTo(x10, top); ctx.lineTo(x10, bottom);
+        ctx.moveTo(left, y10); ctx.lineTo(right, y10);
+        ctx.stroke();
+        ctx.setLineDash([]);
 
-      bar.innerHTML = items.map(([t, c]) => `
-        <button type="button" class="topic-btn ${t === currentTopic ? "active" : ""}" data-topic="${escapeHtml(t)}">
-          ${escapeHtml(t)} (${c})
-        </button>
-      `).join("");
+        // Nhãn 4 góc
+        ctx.font = "600 10.5px system-ui, sans-serif";
+        ctx.fillStyle = "#047857";
+        ctx.textAlign = "right";
+        ctx.fillText("Tăng trưởng đồng pha ↗", right - 6, top + 14);
 
-      bar.querySelectorAll(".topic-btn").forEach(btn => {
-        btn.addEventListener("click", () => {
-          currentTopic = btn.dataset.topic;
-          renderView();
+        ctx.fillStyle = "#6d28d9";
+        ctx.fillText("Sóng sắp về VN ↘", right - 6, bottom - 6);
+
+        ctx.fillStyle = "#b45309";
+        ctx.textAlign = "left";
+        ctx.fillText("↖ Lợi thế bản địa VN", left + 6, top + 14);
+
+        ctx.fillStyle = "#b91c1c";
+        ctx.fillText("↙ Cẩn trọng", left + 6, bottom - 6);
+        ctx.restore();
+      },
+      afterDatasetsDraw(chart) {
+        const { ctx } = chart;
+        const meta = chart.getDatasetMeta(0);
+        const dataset = chart.data.datasets[0].data;
+        ctx.save();
+        ctx.font = "600 10.5px system-ui, sans-serif";
+        ctx.fillStyle = "#0f172a";
+        ctx.textAlign = "center";
+        meta.data.forEach((pt, i) => {
+          const item = dataset[i];
+          if (!item) return;
+          ctx.fillText(item.shortName, pt.x, pt.y - (item.r + 5));
         });
+        ctx.restore();
+      }
+    };
+
+    function drawMatrixChart(sectors) {
+      const points = sectors.map(s => {
+        const total = s.global_total + s.vn_total;
+        const r = Math.max(7, Math.min(20, Math.sqrt(total) * 1.15));
+        return {
+          x: s.global_score,
+          y: s.vn_score,
+          r,
+          name: s.name,
+          shortName: s.name.split(" & ")[0].split(" – ")[0].split(",")[0],
+          quad: s.quadrant_label,
+          quadCode: s.quadrant_code,
+          total,
+          sectorId: s.id
+        };
+      });
+
+      const xs = points.map(p => p.x);
+      const ys = points.map(p => p.y);
+      const minX = Math.min(-35, Math.floor((Math.min(...xs) - 18) / 10) * 10);
+      const maxX = Math.max(65, Math.ceil((Math.max(...xs) + 18) / 10) * 10);
+      const minY = Math.min(-35, Math.floor((Math.min(...ys) - 18) / 10) * 10);
+      const maxY = Math.max(65, Math.ceil((Math.max(...ys) + 18) / 10) * 10);
+
+      new Chart(document.getElementById("matrixChart"), {
+        type: "bubble",
+        plugins: [quadrantPlugin],
+        data: {
+          datasets: [{
+            label: "Lĩnh vực",
+            data: points,
+            backgroundColor: points.map(p => QUAD_COLORS[p.quadCode] || "rgba(37,99,235,0.75)"),
+            borderColor: "#ffffff",
+            borderWidth: 1.5
+          }]
+        },
+        options: {
+          responsive: true,
+          maintainAspectRatio: false,
+          onClick(_, elements) {
+            if (!elements.length) return;
+            selectSector(points[elements[0].index].sectorId);
+          },
+          plugins: {
+            legend: { display: false },
+            tooltip: {
+              backgroundColor: "rgba(15, 23, 42, 0.94)",
+              padding: 10,
+              callbacks: {
+                title: items => points[items[0].dataIndex].name,
+                label: ctx => {
+                  const p = points[ctx.dataIndex];
+                  return [
+                    ` Thế giới: ${fmtSigned(p.x)} điểm`,
+                    ` Việt Nam: ${fmtSigned(p.y)} điểm`,
+                    ` Tổng tin quét: ${nf.format(p.total)} bài`,
+                    ` Phân nhóm: ${p.quad}`
+                  ];
+                }
+              }
+            }
+          },
+          scales: {
+            x: {
+              min: minX, max: maxX,
+              title: { display: true, text: "Điểm việc làm Thế giới", font: { size: 11.5, weight: "600" } },
+              grid: { color: "#f1f5f9" }
+            },
+            y: {
+              min: minY, max: maxY,
+              title: { display: true, text: "Điểm việc làm Việt Nam", font: { size: 11.5, weight: "600" } },
+              grid: { color: "#f1f5f9" }
+            }
+          }
+        }
       });
     }
 
-    function renderView() {
-      document.querySelectorAll(".tab-btn").forEach(btn => {
-        btn.classList.toggle("active", btn.dataset.view === currentView);
+    function drawCompareBar(sectors) {
+      new Chart(document.getElementById("compareBarChart"), {
+        type: "bar",
+        data: {
+          labels: sectors.map(s => s.name),
+          datasets: [
+            {
+              label: "Thế giới",
+              data: sectors.map(s => s.global_score),
+              backgroundColor: "rgba(37, 99, 235, 0.85)",
+              borderRadius: 4
+            },
+            {
+              label: "Việt Nam",
+              data: sectors.map(s => s.vn_score),
+              backgroundColor: "rgba(220, 38, 38, 0.80)",
+              borderRadius: 4
+            }
+          ]
+        },
+        options: {
+          indexAxis: "y",
+          responsive: true,
+          maintainAspectRatio: false,
+          onClick(_, elements) {
+            if (!elements.length) return;
+            selectSector(sectors[elements[0].index].id);
+          },
+          plugins: {
+            legend: { position: "top", align: "start", labels: { boxWidth: 10 } }
+          },
+          scales: {
+            x: {
+              suggestedMin: -40, suggestedMax: 80,
+              grid: { color: "#f1f5f9" },
+              title: { display: true, text: "Điểm cơ hội việc làm", font: { size: 11 } }
+            },
+            y: { grid: { display: false }, ticks: { font: { size: 11 } } }
+          }
+        }
       });
+    }
 
-      const base = getActiveArticles();
-      renderTopics(base);
+    function renderTable() {
+      const tbody = document.getElementById("sector-tbody");
+      tbody.innerHTML = sectorsData.map(s => {
+        const gap = s.gap_global_minus_vn;
+        const gapCls = gap >= 10 ? "blue-text" : (gap <= -10 ? "neg-text" : "");
+        const selectedCls = selectedSector === s.id ? "selected" : "";
+        return `
+          <tr class="${selectedCls}" data-sid="${escapeHtml(s.id)}">
+            <td><b>${escapeHtml(s.name)}</b></td>
+            <td><span class="q-badge q-${escapeHtml(s.quadrant_code)}">${escapeHtml(s.quadrant_label)}</span></td>
+            <td>
+              <div class="pot-wrap">
+                <div class="pot-bar"><div class="pot-fill" style="width:${Math.min(100, Math.max(0, s.potential_index))}%;"></div></div>
+                <b>${s.potential_index}</b>
+              </div>
+            </td>
+            <td><b>${fmtSigned(s.global_score)}</b> <span class="section-note">(<span class="pos-text">+${s.global_pos}</span>/<span class="neg-text">-${s.global_neg}</span>)</span></td>
+            <td><b>${fmtSigned(s.vn_score)}</b> <span class="section-note">(<span class="pos-text">+${s.vn_pos}</span>/<span class="neg-text">-${s.vn_neg}</span>)</span></td>
+            <td class="${gapCls}">${fmtSigned(gap)}</td>
+          </tr>
+        `;
+      }).join("");
 
-      const filtered = currentTopic === "Tất cả"
-        ? base
-        : base.filter(a => (a.topic || "Khác") === currentTopic);
+      tbody.querySelectorAll("tr").forEach(tr => {
+        tr.addEventListener("click", () => selectSector(tr.dataset.sid));
+      });
+    }
 
-      const titleMap = {
-        world_all: "Danh sách đầy đủ báo thế giới (GDELT — đa ngôn ngữ)",
-        vn_only: "Chỉ báo Việt Nam (RSS báo trong nước + nguồn VN từ GDELT)",
-        intl_only: "Báo quốc tế (đã tách riêng các nguồn Việt Nam)",
-        combined: "Toàn bộ tin tức gộp chung (Báo thế giới + RSS Việt Nam)"
-      };
-      document.getElementById("list-title").textContent = titleMap[currentView];
-      document.getElementById("list-count").textContent = `${nf.format(filtered.length)} bài`;
-
-      const ul = document.getElementById("news-list");
-      if (!filtered.length) {
-        ul.innerHTML = `<li class="empty">Chưa có bài báo nào trong mục này.</li>`;
+    function renderEvidenceList(elId, countId, list) {
+      document.getElementById(countId).textContent = `${list.length} bài`;
+      const ul = document.getElementById(elId);
+      if (!list.length) {
+        ul.innerHTML = `<li class="empty">Không có bài nào khớp bộ lọc hiện tại.</li>`;
         return;
       }
-
-      ul.innerHTML = filtered.map(a => {
-        const originBadge = a.is_vn
-          ? `<span class="tag tag-vn">Việt Nam${a.origin === "vn_rss" ? " • RSS" : " • GDELT"}</span>`
-          : `<span class="tag tag-world">${escapeHtml(a.country || "Quốc tế")}</span>`;
-        const srcText = escapeHtml(a.source_name || a.domain || "");
-        const langPart = a.language ? ` • ${escapeHtml(a.language)}` : "";
-        const datePart = a.date ? ` • ${escapeHtml(a.date)}` : "";
-
+      ul.innerHTML = list.map(a => {
+        const sCls = a.sentiment === "positive" ? "s-pos" : (a.sentiment === "negative" ? "s-neg" : "s-neu");
+        const sTxt = a.sentiment === "positive" ? `Tích cực (+${a.net})` : (a.sentiment === "negative" ? `Tiêu cực (${a.net})` : "Trung tính");
+        const kws = (a.hits || []).map(k => `<span class="kw-tag">${escapeHtml(k)}</span>`).join("");
         return `
           <li class="news-item">
             <a href="${escapeHtml(safeUrl(a.url))}" target="_blank" rel="noopener noreferrer">${escapeHtml(a.title)}</a>
-            <div class="item-meta">
-              ${originBadge}
-              <span class="tag tag-topic">${escapeHtml(a.topic || "Khác")}</span>
-              <span>${srcText}${langPart}${datePart}</span>
+            <div class="meta-row">
+              <span class="s-tag ${sCls}">${sTxt}</span>
+              <span class="kw-tag">${escapeHtml(a.sector_name)}</span>
+              ${kws}
+              <span>${escapeHtml(a.source)}${a.date ? " • " + escapeHtml(a.date) : ""}</span>
             </div>
           </li>
         `;
       }).join("");
     }
 
-    function drawToneChart(series, avgTone) {
-      const labels = series.map(d => fmtDayMonth(d.date));
-      const tones = series.map(d => d.tone);
-      const ma7 = series.map(d => d.ma7 ?? d.tone);
-      const zScores = series.map(d => d.z_score ?? 0);
+    function renderEvidence() {
+      document.querySelectorAll(".chip").forEach(c => c.classList.toggle("active", c.dataset.sid === selectedSector));
+      document.querySelectorAll(".sent-btn").forEach(b => b.classList.toggle("active", b.dataset.sent === selectedSent));
 
-      new Chart(document.getElementById("toneChart"), {
-        type: "line",
-        data: {
-          labels,
-          datasets: [
-            {
-              label: `TB 30 ngày (${fmtSigned(avgTone)})`,
-              data: series.map(() => avgTone),
-              borderColor: "#94a3b8",
-              borderDash: [5, 5],
-              borderWidth: 1.5,
-              pointRadius: 0
-            },
-            {
-              label: "Trung bình trượt 7 ngày (MA7)",
-              data: ma7,
-              borderColor: "#0f172a",
-              borderWidth: 2,
-              tension: 0.35,
-              pointRadius: 0
-            },
-            {
-              label: "Tone hàng ngày",
-              data: tones,
-              borderColor: "#2563eb",
-              backgroundColor: "rgba(37, 99, 235, 0.08)",
-              fill: true,
-              borderWidth: 2,
-              tension: 0.25,
-              pointRadius: 3,
-              pointBorderColor: "#ffffff",
-              pointBorderWidth: 1,
-              pointBackgroundColor: zScores.map(z => z > 1 ? "#059669" : (z < -1 ? "#dc2626" : "#2563eb"))
-            }
-          ]
-        },
-        options: {
-          responsive: true,
-          maintainAspectRatio: false,
-          interaction: { mode: "index", intersect: false },
-          plugins: {
-            legend: { position: "top", align: "start", labels: { usePointStyle: true, boxWidth: 8 } }
-          },
-          scales: {
-            x: { grid: { display: false }, ticks: { maxTicksLimit: 10, maxRotation: 0 } },
-            y: { grid: { color: "#f1f5f9" }, title: { display: true, text: "Điểm Tone" } }
-          }
-        }
+      const filtered = evidenceData.filter(a => {
+        if (selectedSector !== "all" && a.sector_id !== selectedSector) return false;
+        if (selectedSent !== "all" && a.sentiment !== selectedSent) return false;
+        return true;
       });
+
+      renderEvidenceList("gl-list", "gl-count", filtered.filter(a => a.region === "global"));
+      renderEvidenceList("vn-list", "vn-count", filtered.filter(a => a.region === "vn"));
     }
 
-    function drawBarChart(canvasId, rows, color) {
-      new Chart(document.getElementById(canvasId), {
-        type: "bar",
-        data: {
-          labels: rows.map(r => r.label),
-          datasets: [{
-            label: "Số bài",
-            data: rows.map(r => r.count),
-            backgroundColor: color,
-            borderRadius: 5
-          }]
-        },
-        options: {
-          indexAxis: "y",
-          responsive: true,
-          maintainAspectRatio: false,
-          plugins: { legend: { display: false } },
-          scales: {
-            x: { beginAtZero: true, ticks: { precision: 0 }, grid: { color: "#f1f5f9" } },
-            y: { grid: { display: false } }
-          }
-        }
-      });
+    function selectSector(sid) {
+      selectedSector = sid;
+      renderTable();
+      renderEvidence();
     }
 
     async function init() {
-      const badge = document.getElementById("status-badge");
       try {
         const res = await fetch("./vietnam_mood.json?t=" + Date.now());
         if (!res.ok) throw new Error("Không tìm thấy vietnam_mood.json");
         const json = await res.json();
 
-        const series = json.data || [];
-        const latest = Number(json.latest_tone ?? 0);
-        const avg = Number(json.avg_tone ?? 0);
-        const std = Number(json.std_tone ?? 0);
-        const z = Number(json.latest_z_score ?? 0);
-
-        if (z > 1) {
-          badge.innerHTML = `<span class="dot"></span><span>Lạc quan bất thường (Z=${fmtSigned(z)})</span>`;
-          badge.style.background = "var(--green-bg)";
-          badge.style.color = "var(--green)";
-        } else if (z < -1) {
-          badge.innerHTML = `<span class="dot"></span><span>Căng thẳng bất thường (Z=${fmtSigned(z)})</span>`;
-          badge.style.background = "var(--vn-bg)";
-          badge.style.color = "var(--vn)";
-        } else {
-          badge.innerHTML = `<span class="dot"></span><span>Ổn định (Z=${fmtSigned(z)})</span>`;
-          badge.style.background = "var(--amber-bg)";
-          badge.style.color = "var(--amber)";
-        }
+        sectorsData = json.sectors || [];
+        evidenceData = json.evidence_articles || [];
 
         document.getElementById("header-sub").textContent =
-          `Cập nhật lần cuối: ${json.updated_at} • Kết hợp GDELT (thế giới) + RSS (báo Việt Nam)`;
+          `Cập nhật lần cuối: ${json.updated_at} • Dữ liệu tin tuyển dụng / sa thải / mở rộng ngành (14 ngày gần nhất)`;
+        document.getElementById("feed-pill").textContent =
+          `${json.feeds_ok}/${json.feeds_total} nguồn hoạt động`;
 
-        document.getElementById("kpi-tone").textContent = fmtSigned(latest);
-        const diff = latest - avg;
-        document.getElementById("kpi-tone-sub").innerHTML =
-          `<span class="${diff >= 0 ? "pos-text" : "neg-text"}">${fmtSigned(diff)}</span> so với TB 30 ngày (${fmtSigned(avg)}, σ=${std.toFixed(2)})`;
+        document.getElementById("kpi-total").textContent = `${nf.format(json.total_scanned)} bài`;
+        document.getElementById("kpi-total-sub").innerHTML =
+          `Thế giới: <b>${nf.format(json.global_scanned)}</b> • Việt Nam: <b>${nf.format(json.vn_scanned)}</b>`;
 
-        const world = json.world_articles || [];
-        const vnRss = json.vn_articles || [];
-        const seenVn = new Set(vnRss.map(a => a.url));
-        const gdeltVnExtras = world.filter(a => a.is_vn && !seenVn.has(a.url));
-        const vnAll = [...vnRss, ...gdeltVnExtras];
-        const intlOnly = world.filter(a => !a.is_vn);
+        const glScore = Number(json.global_overall_score || 0);
+        document.getElementById("kpi-global").textContent = fmtSigned(glScore);
+        document.getElementById("kpi-global").className = `kpi-value ${glScore >= 0 ? "pos-text" : "neg-text"}`;
+        document.getElementById("kpi-global-sub").innerHTML =
+          `<span class="pos-text">+${json.global_overall_pos} tích cực</span> / <span class="neg-text">-${json.global_overall_neg} tiêu cực</span>`;
 
-        const seenWorld = new Set(world.map(a => a.url));
-        const combined = [...world, ...vnRss.filter(a => !seenWorld.has(a.url))];
-
-        dataStore = { world, vnAll, intlOnly, combined };
-
-        document.getElementById("kpi-world").textContent = `${nf.format(world.length)} bài`;
-        document.getElementById("kpi-world-sub").innerHTML =
-          `Từ <b>${json.world_countries_count || 0}</b> quốc gia • Ngoài VN: <b>${intlOnly.length}</b> • Có nhãn VN: <b>${world.length - intlOnly.length}</b>`;
-
-        document.getElementById("kpi-vn").textContent = `${nf.format(vnAll.length)} bài`;
+        const vnScore = Number(json.vn_overall_score || 0);
+        document.getElementById("kpi-vn").textContent = fmtSigned(vnScore);
+        document.getElementById("kpi-vn").className = `kpi-value ${vnScore >= 0 ? "pos-text" : "neg-text"}`;
         document.getElementById("kpi-vn-sub").innerHTML =
-          `RSS trong nước: <b>${vnRss.length}</b> • Nguồn VN trên GDELT: <b>+${gdeltVnExtras.length}</b>`;
+          `<span class="pos-text">+${json.vn_overall_pos} tích cực</span> / <span class="neg-text">-${json.vn_overall_neg} tiêu cực</span>`;
 
-        if (json.highest_tone_day && json.lowest_tone_day) {
-          document.getElementById("kpi-range").innerHTML =
-            `<span class="pos-text">${fmtSigned(json.highest_tone_day.tone)}</span> / <span class="neg-text">${fmtSigned(json.lowest_tone_day.tone)}</span>`;
-          document.getElementById("kpi-range-sub").textContent =
-            `Đỉnh ${fmtDayMonth(json.highest_tone_day.date)} • Đáy ${fmtDayMonth(json.lowest_tone_day.date)}`;
+        const top = json.top_potential_sector;
+        if (top) {
+          document.getElementById("kpi-top").textContent = top.name;
+          document.getElementById("kpi-top-sub").innerHTML =
+            `Tiềm năng: <b>${top.potential_index}/100</b> • ${escapeHtml(top.quadrant_label)}`;
         }
 
-        // Cập nhật số bài trên từng tab
-        const tabLabels = {
-          world_all: `Tổng hợp báo thế giới (${world.length})`,
-          vn_only: `Chỉ báo Việt Nam (${vnAll.length})`,
-          intl_only: `Báo nước ngoài (${intlOnly.length})`,
-          combined: `Gộp tất cả (${combined.length})`
-        };
-        document.querySelectorAll(".tab-btn").forEach(btn => {
-          btn.textContent = tabLabels[btn.dataset.view];
-          btn.addEventListener("click", () => {
-            currentView = btn.dataset.view;
-            currentTopic = "Tất cả";
-            renderView();
-          });
-        });
+        // Insight nhanh
+        const waveList = json.wave_coming_sectors || [];
+        const aligned = sectorsData.filter(s => s.quadrant_code === "aligned_growth").map(s => s.name);
+        const caution = sectorsData.filter(s => s.quadrant_code === "caution").map(s => s.name);
+        const parts = [];
+        if (aligned.length) parts.push(`<b>Tăng trưởng đồng pha (cả TG & VN đều tích cực):</b> ${aligned.join(", ")}.`);
+        if (waveList.length) parts.push(`<b>Sóng sắp về VN (TG mạnh hơn VN):</b> ${waveList.join(", ")} — đáng chú ý để đón đầu.`);
+        if (caution.length) parts.push(`<b>Cần sàng lọc kỹ:</b> ${caution.join(", ")}.`);
+        document.getElementById("insight-box").innerHTML = parts.join(" ") || "Đã tải dữ liệu so sánh 8 lĩnh vực.";
 
-        drawToneChart(series, avg);
-        drawBarChart("countryChart", json.world_country_summary || [], "rgba(37, 99, 235, 0.8)");
-        drawBarChart("vnSourceChart", json.vn_source_summary || [], "rgba(220, 38, 38, 0.78)");
+        // Filter chips
+        const chips = [{ id: "all", name: "Tất cả lĩnh vực" }, ...sectorsData.map(s => ({ id: s.id, name: s.name }))];
+        document.getElementById("sector-chips").innerHTML = chips.map(c =>
+          `<button type="button" class="chip" data-sid="${escapeHtml(c.id)}">${escapeHtml(c.name)}</button>`
+        ).join("");
+        document.querySelectorAll(".chip").forEach(c => c.addEventListener("click", () => selectSector(c.dataset.sid)));
+        document.querySelectorAll(".sent-btn").forEach(b => b.addEventListener("click", () => {
+          selectedSent = b.dataset.sent;
+          renderEvidence();
+        }));
 
-        renderView();
+        drawMatrixChart(sectorsData);
+        drawCompareBar(sectorsData);
+        renderTable();
+        renderEvidence();
 
-        const okList = (json.rss_ok_feeds || []).join(", ") || "Không có";
-        const failNote = (json.rss_failed_feeds || []).length
-          ? ` (tạm lỗi: ${json.rss_failed_feeds.join(", ")})`
+        const failNote = (json.feeds_failed || []).length
+          ? ` Nguồn tạm lỗi: ${json.feeds_failed.join(", ")}.`
           : "";
-        document.getElementById("meta-info").innerHTML =
-          `<b>Nguồn dữ liệu:</b> Biểu đồ cảm xúc (Tone) và danh sách báo thế giới lấy từ GDELT Project (từ khóa <code>vietnam</code>). ` +
-          `Mục <b>Chỉ báo Việt Nam</b> lấy trực tiếp từ RSS công khai (${escapeHtml(okList)}${escapeHtml(failNote)}) kết hợp các nguồn có đuôi <code>.vn</code>, quốc gia <code>Vietnam</code> hoặc tiếng Việt phát hiện trong GDELT.`;
+        document.getElementById("footer-note").innerHTML =
+          `<b>Phương pháp chấm điểm:</b> Quét toàn bộ ${nf.format(json.total_scanned)} bài báo duy nhất (bỏ giới hạn 100 bài cũ). ` +
+          `Điểm từng lĩnh vực dùng công thức làm mượt <code>(Tích cực − Tiêu cực) / (Tích cực + Tiêu cực + 3) × 100</code> nhằm tránh sai lệch khi mẫu ít bài. ` +
+          `Chỉ số Tiềm năng Tương lai kết hợp Điểm Thế giới (35%), Điểm Việt Nam (30%), Độ phủ Thế giới (20%) và Độ phủ Việt Nam (15%).` +
+          escapeHtml(failNote);
       } catch (err) {
-        badge.innerHTML = `<span class="dot"></span><span>Lỗi tải dữ liệu</span>`;
-        document.getElementById("header-sub").textContent = "Chi tiết lỗi: " + err.message;
+        document.getElementById("header-sub").textContent = "Lỗi tải dữ liệu: " + err.message;
       }
     }
 
