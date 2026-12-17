@@ -192,6 +192,23 @@ SECTORS = [
         ],
         "abbr": [],
     },
+    {
+        "id": "tourism_hospitality",
+        "name": "Du lịch, Khách sạn & F&B",
+        "vi_query": '("du lịch" OR "khách sạn" OR "resort" OR "lữ hành" OR "nhà hàng" OR "F&B") (tuyển OR "nhân lực" OR "việc làm" OR "sa thải" OR "lương") when:30d',
+        "en_query": '(tourism OR hospitality OR hotel OR resort OR restaurant OR "travel industry") (hiring OR jobs OR layoffs OR shortage OR workers) when:30d',
+        "vi_kw": [
+            "du lịch", "du khách", "khách sạn", "resort", "lữ hành", "tour",
+            "hướng dẫn viên", "nhà hàng", "f&b", "pha chế", "đầu bếp",
+            "lưu trú", "dịch vụ ăn uống", "quán cà phê", "tiếp viên",
+        ],
+        "en_kw": [
+            "tourism", "tourist", "hospitality", "hotel", "hotels", "resort",
+            "travel industry", "restaurant", "restaurants", "chef", "waiter",
+            "barista", "food service", "cruise", "booking", "lodging",
+        ],
+        "abbr": ["F&B", "OTA"],
+    },
 ]
 
 SECTOR_MAP = {s["id"]: s for s in SECTORS}
