@@ -3,175 +3,410 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Chỉ số Cơ hội Việc làm: Thế giới vs Việt Nam</title>
+  <title>Chỉ số Cơ hội Việc làm: Thế giới vs Việt Nam — phantichdulieu.vn</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
   <script src="https://cdn.jsdelivr.net/npm/chart.js@4"></script>
   <style>
     :root {
-      --bg: #f8fafc;
+      --bg: #f3f6fb;
       --surface: #ffffff;
-      --border: #e2e8f0;
+      --border: #e4eaf3;
       --text: #0f172a;
       --muted: #64748b;
+      --subtle: #94a3b8;
       --global: #2563eb;
+      --global-soft: #eff6ff;
       --vn: #dc2626;
+      --vn-soft: #fef2f2;
       --pos: #059669;
-      --pos-bg: #ecfdf5;
-      --neg: #dc2626;
-      --neg-bg: #fef2f2;
+      --pos-soft: #ecfdf5;
+      --neg: #e11d48;
+      --neg-soft: #fff1f2;
       --wave: #7c3aed;
-      --wave-bg: #f5f3ff;
+      --wave-soft: #f5f3ff;
       --local: #d97706;
-      --local-bg: #fffbeb;
+      --local-soft: #fffbeb;
+      --neu: #475569;
+      --neu-soft: #f1f5f9;
+      --radius: 16px;
+      --shadow: 0 1px 3px rgba(15, 23, 42, 0.04), 0 8px 24px -12px rgba(15, 23, 42, 0.08);
     }
+
     * { box-sizing: border-box; }
     body {
-      font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
-      background: var(--bg);
+      font-family: "Be Vietnam Pro", system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      background:
+        radial-gradient(900px 380px at 10% -5%, rgba(37, 99, 235, 0.08), transparent 60%),
+        radial-gradient(700px 340px at 92% 2%, rgba(16, 185, 129, 0.07), transparent 55%),
+        var(--bg);
       color: var(--text);
       margin: 0;
-      padding: 16px;
+      padding: 18px 16px 28px;
       font-variant-numeric: tabular-nums;
+      -webkit-font-smoothing: antialiased;
     }
+
     .dashboard {
-      max-width: 1080px;
+      max-width: 1120px;
       margin: 0 auto;
       display: flex;
       flex-direction: column;
-      gap: 16px;
+      gap: 18px;
     }
+
     .card {
       background: var(--surface);
       border: 1px solid var(--border);
-      border-radius: 14px;
-      padding: 18px 20px;
-      box-shadow: 0 1px 2px rgba(15, 23, 42, 0.04);
+      border-radius: var(--radius);
+      padding: 20px 22px;
+      box-shadow: var(--shadow);
     }
-    .top-header {
+
+    /* Hero Banner */
+    .hero {
+      position: relative;
+      overflow: hidden;
+      background: linear-gradient(135deg, #0b1224 0%, #16223d 55%, #12284a 100%);
+      color: #f8fafc;
+      border-radius: 18px;
+      padding: 24px 26px;
+      box-shadow: 0 14px 34px -14px rgba(15, 23, 42, 0.45);
+    }
+    .hero::after {
+      content: "";
+      position: absolute;
+      width: 340px;
+      height: 340px;
+      right: -90px;
+      top: -120px;
+      background: radial-gradient(circle, rgba(59, 130, 246, 0.35), transparent 68%);
+      pointer-events: none;
+    }
+    .hero-top {
+      position: relative;
+      z-index: 1;
       display: flex;
       justify-content: space-between;
       align-items: flex-start;
-      gap: 12px;
+      gap: 14px;
       flex-wrap: wrap;
     }
-    h1 { font-size: 20px; font-weight: 700; margin: 0 0 4px 0; }
-    .subtitle { font-size: 13px; color: var(--muted); margin: 0; line-height: 1.5; }
-    .pill-live {
+    .brand-row {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      margin-bottom: 8px;
+    }
+    .brand-tag {
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      padding: 4px 10px;
+      border-radius: 999px;
+      background: rgba(56, 189, 248, 0.16);
+      border: 1px solid rgba(56, 189, 248, 0.35);
+      color: #7dd3fc;
+    }
+    .live-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      font-size: 12px;
+      font-weight: 600;
       padding: 6px 12px;
       border-radius: 999px;
-      background: #eff6ff;
-      color: #1d4ed8;
-      font-size: 12.5px;
-      font-weight: 600;
+      background: rgba(16, 185, 129, 0.16);
+      border: 1px solid rgba(16, 185, 129, 0.35);
+      color: #6ee7b7;
       white-space: nowrap;
     }
+    .live-dot {
+      width: 7px;
+      height: 7px;
+      border-radius: 50%;
+      background: #34d399;
+      box-shadow: 0 0 0 3px rgba(52, 211, 153, 0.25);
+    }
+    .hero h1 {
+      font-size: 24px;
+      font-weight: 800;
+      margin: 0 0 6px 0;
+      letter-spacing: -0.02em;
+      line-height: 1.25;
+    }
+    .hero-sub {
+      font-size: 13px;
+      color: #cbd5e1;
+      margin: 0;
+      line-height: 1.55;
+    }
 
-    /* KPIs */
+    /* Depth coverage bar inside Hero */
+    .depth-strip {
+      position: relative;
+      z-index: 1;
+      margin-top: 18px;
+      padding-top: 16px;
+      border-top: 1px solid rgba(255, 255, 255, 0.11);
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+    }
+    .depth-head {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 8px;
+      font-size: 12px;
+      color: #cbd5e1;
+    }
+    .depth-legend {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 14px;
+    }
+    .depth-legend span {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      font-weight: 500;
+    }
+    .swatch {
+      width: 9px;
+      height: 9px;
+      border-radius: 3px;
+      display: inline-block;
+    }
+    .depth-bar {
+      height: 8px;
+      border-radius: 999px;
+      overflow: hidden;
+      background: rgba(255, 255, 255, 0.1);
+      display: flex;
+    }
+    .depth-seg-full { background: #10b981; transition: width 0.6s ease; }
+    .depth-seg-sum { background: #3b82f6; transition: width 0.6s ease; }
+    .depth-seg-title { background: #64748b; transition: width 0.6s ease; }
+
+    /* KPI Grid */
     .kpi-grid {
       display: grid;
       grid-template-columns: repeat(4, 1fr);
-      gap: 12px;
+      gap: 14px;
     }
-    @media (max-width: 860px) { .kpi-grid { grid-template-columns: repeat(2, 1fr); } }
-    @media (max-width: 480px) { .kpi-grid { grid-template-columns: 1fr; } }
+    @media (max-width: 900px) { .kpi-grid { grid-template-columns: repeat(2, 1fr); } }
+    @media (max-width: 500px) { .kpi-grid { grid-template-columns: 1fr; } }
+
     .kpi-card {
       background: var(--surface);
       border: 1px solid var(--border);
-      border-radius: 12px;
-      padding: 14px 16px;
+      border-radius: 15px;
+      padding: 16px 18px;
+      box-shadow: var(--shadow);
+      position: relative;
+      overflow: hidden;
+    }
+    .kpi-card::before {
+      content: "";
+      position: absolute;
+      left: 0;
+      top: 0;
+      right: 0;
+      height: 3px;
+      background: var(--kpi-accent, #cbd5e1);
     }
     .kpi-label {
       font-size: 11px;
       font-weight: 700;
       color: var(--muted);
       text-transform: uppercase;
-      letter-spacing: 0.04em;
-      margin-bottom: 6px;
+      letter-spacing: 0.05em;
+      margin-bottom: 8px;
     }
-    .kpi-value { font-size: 23px; font-weight: 700; line-height: 1.2; }
-    .kpi-sub { font-size: 12px; color: var(--muted); margin-top: 6px; line-height: 1.45; }
+    .kpi-value {
+      font-size: 27px;
+      font-weight: 800;
+      letter-spacing: -0.025em;
+      line-height: 1.15;
+    }
+    .kpi-sub {
+      font-size: 12px;
+      color: var(--muted);
+      margin-top: 8px;
+      line-height: 1.48;
+    }
     .pos-text { color: var(--pos); font-weight: 600; }
     .neg-text { color: var(--neg); font-weight: 600; }
     .blue-text { color: var(--global); font-weight: 600; }
 
-    /* Insight banner */
-    .insight-box {
-      background: #eff6ff;
-      border: 1px solid #bfdbfe;
-      color: #1e3a8a;
-      border-radius: 10px;
-      padding: 11px 15px;
-      font-size: 13px;
-      line-height: 1.55;
+    /* Insights row */
+    .insights-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 12px;
     }
+    @media (max-width: 820px) { .insights-grid { grid-template-columns: 1fr; } }
+    .insight-card {
+      border-radius: 14px;
+      padding: 13px 16px;
+      border: 1px solid;
+      font-size: 12.8px;
+      line-height: 1.52;
+    }
+    .insight-title {
+      font-size: 11.5px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      margin-bottom: 4px;
+    }
+    .ic-pos { background: var(--pos-soft); border-color: #a7f3d0; color: #065f46; }
+    .ic-wave { background: var(--wave-soft); border-color: #ddd6fe; color: #5b21b6; }
+    .ic-caution { background: var(--neg-soft); border-color: #fecdd3; color: #9f1239; }
 
     /* Charts */
     .charts-row {
       display: grid;
-      grid-template-columns: 1.15fr 1fr;
+      grid-template-columns: 1.18fr 1fr;
       gap: 16px;
     }
-    @media (max-width: 880px) { .charts-row { grid-template-columns: 1fr; } }
+    @media (max-width: 900px) { .charts-row { grid-template-columns: 1fr; } }
+
     .section-head {
       display: flex;
       justify-content: space-between;
       align-items: baseline;
       flex-wrap: wrap;
       gap: 6px;
-      margin-bottom: 12px;
+      margin-bottom: 14px;
     }
-    .section-head h2 { font-size: 15px; font-weight: 700; margin: 0; }
-    .section-note { font-size: 12px; color: var(--muted); }
-    .chart-wrap { position: relative; height: 360px; width: 100%; }
+    .section-head h2 {
+      font-size: 15.5px;
+      font-weight: 700;
+      margin: 0;
+      letter-spacing: -0.01em;
+    }
+    .section-note {
+      font-size: 12px;
+      color: var(--muted);
+    }
+    .chart-wrap { position: relative; height: 370px; width: 100%; }
 
-    /* Table */
-    .table-wrap { overflow-x: auto; }
+    /* Leaderboard Table */
+    .table-wrap { overflow-x: auto; margin: 0 -6px; padding: 0 6px; }
     table {
       width: 100%;
-      border-collapse: collapse;
+      border-collapse: separate;
+      border-spacing: 0;
       font-size: 13px;
     }
     th {
       text-align: left;
-      padding: 10px 8px;
+      padding: 11px 10px;
       border-bottom: 2px solid var(--border);
       color: #475569;
-      font-size: 11.5px;
+      font-size: 11px;
+      font-weight: 700;
       text-transform: uppercase;
-      letter-spacing: 0.03em;
+      letter-spacing: 0.04em;
       white-space: nowrap;
+      background: #fafcff;
     }
     td {
-      padding: 11px 8px;
-      border-bottom: 1px solid #f1f5f9;
+      padding: 13px 10px;
+      border-bottom: 1px solid #eef2f7;
       vertical-align: middle;
     }
-    tbody tr { cursor: pointer; transition: background 0.12s; }
+    tbody tr { cursor: pointer; transition: background 0.14s ease; }
     tbody tr:hover { background: #f8fafc; }
     tbody tr.selected { background: #eff6ff; }
+    tbody tr:last-child td { border-bottom: none; }
+
+    .rank-num {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 24px;
+      height: 24px;
+      border-radius: 8px;
+      font-size: 11.5px;
+      font-weight: 700;
+      background: #f1f5f9;
+      color: #475569;
+    }
+    .rank-1 { background: #fef3c7; color: #b45309; }
+    .rank-2 { background: #e2e8f0; color: #334155; }
+    .rank-3 { background: #ffedd5; color: #c2410c; }
+
+    .sector-name-cell { font-weight: 700; color: var(--text); }
+    .sector-sub { font-size: 11.5px; color: var(--muted); margin-top: 2px; font-weight: 400; }
+
     .q-badge {
-      display: inline-block;
+      display: inline-flex;
+      align-items: center;
       font-size: 11px;
       font-weight: 600;
-      padding: 3px 8px;
+      padding: 4px 9px;
       border-radius: 999px;
       white-space: nowrap;
     }
-    .q-aligned_growth { background: var(--pos-bg); color: var(--pos); }
-    .q-wave_coming { background: var(--wave-bg); color: var(--wave); }
-    .q-local_strength { background: var(--local-bg); color: var(--local); }
-    .q-caution { background: var(--neg-bg); color: var(--neg); }
+    .q-aligned_growth { background: var(--pos-soft); color: var(--pos); border: 1px solid #a7f3d0; }
+    .q-wave_coming { background: var(--wave-soft); color: var(--wave); border: 1px solid #ddd6fe; }
+    .q-local_strength { background: var(--local-soft); color: var(--local); border: 1px solid #fde68a; }
+    .q-caution { background: var(--neg-soft); color: var(--neg); border: 1px solid #fecdd3; }
 
-    .pot-wrap { display: flex; align-items: center; gap: 8px; min-width: 110px; }
+    .pot-wrap { display: flex; align-items: center; gap: 8px; min-width: 118px; }
     .pot-bar {
       flex: 1;
-      height: 7px;
+      height: 8px;
       background: #e2e8f0;
       border-radius: 999px;
       overflow: hidden;
     }
-    .pot-fill { height: 100%; background: linear-gradient(90deg, #2563eb, #059669); border-radius: 999px; }
+    .pot-fill {
+      height: 100%;
+      background: linear-gradient(90deg, #2563eb 0%, #10b981 100%);
+      border-radius: 999px;
+    }
 
-    /* Filters & Evidence */
+    .mini-stack {
+      display: flex;
+      height: 6px;
+      width: 96px;
+      border-radius: 999px;
+      overflow: hidden;
+      background: #e2e8f0;
+      margin-top: 5px;
+    }
+    .ms-pos { background: #10b981; }
+    .ms-neu { background: #cbd5e1; }
+    .ms-neg { background: #f43f5e; }
+
+    .gap-pill {
+      display: inline-block;
+      font-size: 11.5px;
+      font-weight: 700;
+      padding: 3px 8px;
+      border-radius: 6px;
+      background: #f1f5f9;
+      color: #475569;
+    }
+    .gap-gl { background: #dbeafe; color: #1d4ed8; }
+    .gap-vn { background: #fee2e2; color: #b91c1c; }
+
+    /* Filters & Evidence Explorer */
+    .controls-row {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 10px;
+      margin-bottom: 12px;
+    }
     .chip-bar {
       display: flex;
       flex-wrap: wrap;
@@ -183,133 +418,271 @@
       background: #f8fafc;
       color: #334155;
       border-radius: 999px;
-      padding: 5px 11px;
+      padding: 5px 12px;
       font-size: 12px;
       font-weight: 500;
+      font-family: inherit;
       cursor: pointer;
+      transition: all 0.14s ease;
     }
-    .chip.active { background: #0f172a; border-color: #0f172a; color: #fff; }
-    .sent-tabs { display: flex; gap: 8px; margin-bottom: 14px; flex-wrap: wrap; }
-    .sent-btn {
+    .chip:hover { border-color: #93c5fd; background: #eff6ff; }
+    .chip.active { background: #0f172a; border-color: #0f172a; color: #fff; font-weight: 600; }
+
+    .filter-group {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+      align-items: center;
+    }
+    .seg-btn {
       border: 1px solid var(--border);
       background: #fff;
       color: #334155;
       border-radius: 8px;
-      padding: 5px 12px;
+      padding: 5px 11px;
       font-size: 12px;
       font-weight: 600;
+      font-family: inherit;
       cursor: pointer;
+      transition: all 0.14s ease;
     }
-    .sent-btn.active.all { background: #0f172a; color: #fff; border-color: #0f172a; }
-    .sent-btn.active.pos { background: var(--pos); color: #fff; border-color: var(--pos); }
-    .sent-btn.active.neg { background: var(--neg); color: #fff; border-color: var(--neg); }
+    .seg-btn:hover { background: #f8fafc; }
+    .seg-btn.active.all { background: #0f172a; border-color: #0f172a; color: #fff; }
+    .seg-btn.active.pos { background: var(--pos); border-color: var(--pos); color: #fff; }
+    .seg-btn.active.neg { background: var(--neg); border-color: var(--neg); color: #fff; }
+    .seg-btn.active.neu { background: #475569; border-color: #475569; color: #fff; }
+
+    .search-box {
+      border: 1px solid var(--border);
+      border-radius: 9px;
+      padding: 6px 12px;
+      font-size: 12.5px;
+      font-family: inherit;
+      color: var(--text);
+      min-width: 210px;
+      outline: none;
+      transition: border-color 0.15s;
+    }
+    .search-box:focus { border-color: var(--global); box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.12); }
 
     .news-grid {
       display: grid;
       grid-template-columns: 1fr 1fr;
       gap: 16px;
     }
-    @media (max-width: 740px) { .news-grid { grid-template-columns: 1fr; } }
+    @media (max-width: 800px) { .news-grid { grid-template-columns: 1fr; } }
+
     .news-col {
       border: 1px solid var(--border);
-      border-radius: 10px;
-      padding: 13px;
-      background: #fcfdff;
+      border-radius: 14px;
+      padding: 14px;
+      background: #fafcff;
     }
-    .news-col h3 {
-      font-size: 14px;
-      margin: 0 0 10px 0;
+    .news-col-head {
       display: flex;
       justify-content: space-between;
       align-items: center;
+      margin: 0 0 12px 0;
+      padding-bottom: 10px;
+      border-bottom: 1px solid var(--border);
+      font-size: 14px;
+      font-weight: 700;
+    }
+    .col-count {
+      font-size: 11.5px;
+      font-weight: 600;
+      background: #e2e8f0;
+      color: #334155;
+      padding: 2px 9px;
+      border-radius: 999px;
     }
     .news-list {
       list-style: none;
       padding: 0;
       margin: 0;
-      max-height: 440px;
+      max-height: 520px;
       overflow-y: auto;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      padding-right: 4px;
     }
-    .news-item {
-      padding: 10px 0;
-      border-bottom: 1px solid #f1f5f9;
-      font-size: 13px;
+    .article-card {
+      background: #ffffff;
+      border: 1px solid var(--border);
+      border-radius: 11px;
+      padding: 12px 13px;
+      transition: border-color 0.15s ease, transform 0.15s ease;
+    }
+    .article-card:hover {
+      border-color: #cbd5e1;
+      transform: translateY(-1px);
+    }
+    .article-title {
+      color: var(--text);
+      text-decoration: none;
+      font-size: 13.5px;
+      font-weight: 600;
       line-height: 1.45;
+      display: block;
     }
-    .news-item:last-child { border-bottom: none; }
-    .news-item a { color: var(--text); text-decoration: none; font-weight: 500; }
-    .news-item a:hover { color: var(--global); text-decoration: underline; }
+    .article-title:hover { color: var(--global); text-decoration: underline; }
+    .article-snippet {
+      margin: 7px 0 0 0;
+      padding: 5px 9px;
+      border-left: 2.5px solid #cbd5e1;
+      background: #f8fafc;
+      border-radius: 0 6px 6px 0;
+      font-size: 12px;
+      line-height: 1.48;
+      color: #475569;
+    }
     .meta-row {
       display: flex;
       flex-wrap: wrap;
       align-items: center;
       gap: 5px;
-      margin-top: 5px;
+      margin-top: 8px;
       font-size: 11px;
       color: var(--muted);
     }
     .s-tag {
       font-size: 10.5px;
       font-weight: 700;
+      padding: 2px 7px;
+      border-radius: 6px;
+    }
+    .s-pos { background: var(--pos-soft); color: var(--pos); }
+    .s-neg { background: var(--neg-soft); color: var(--neg); }
+    .s-neu { background: var(--neu-soft); color: var(--neu); }
+
+    .d-tag {
+      font-size: 10px;
+      font-weight: 600;
       padding: 2px 6px;
       border-radius: 5px;
+      border: 1px solid;
     }
-    .s-pos { background: var(--pos-bg); color: var(--pos); }
-    .s-neg { background: var(--neg-bg); color: var(--neg); }
-    .s-neu { background: #f1f5f9; color: #475569; }
-    .kw-tag {
-      background: #f1f5f9;
-      color: #334155;
+    .d-full_text { background: #ecfdf5; color: #047857; border-color: #a7f3d0; }
+    .d-summary { background: #eff6ff; color: #1d4ed8; border-color: #bfdbfe; }
+    .d-title { background: #f1f5f9; color: #475569; border-color: #cbd5e1; }
+
+    .kw-pos {
+      background: #dcfce7;
+      color: #166534;
       border-radius: 4px;
-      padding: 1px 5px;
+      padding: 1px 6px;
       font-size: 10.5px;
+      font-weight: 500;
     }
-    .empty { color: var(--muted); font-size: 13px; padding: 12px 0; }
-    .footer-note { font-size: 12px; color: var(--muted); line-height: 1.6; padding: 0 2px; }
+    .kw-neg {
+      background: #ffe4e6;
+      color: #9f1239;
+      border-radius: 4px;
+      padding: 1px 6px;
+      font-size: 10.5px;
+      font-weight: 500;
+    }
+    .src-meta { color: var(--muted); margin-left: auto; font-size: 11px; }
+    .empty { font-size: 13px; color: var(--muted); text-align: center; padding: 24px 8px; }
+
+    /* Methodology Accordion */
+    details.method-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 14px 20px;
+      box-shadow: var(--shadow);
+      font-size: 12.8px;
+      line-height: 1.6;
+      color: #334155;
+    }
+    details.method-card summary {
+      font-weight: 700;
+      font-size: 13.5px;
+      cursor: pointer;
+      color: var(--text);
+      list-style: none;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+    details.method-card summary::after { content: "+"; font-size: 18px; color: var(--muted); }
+    details.method-card[open] summary::after { content: "−"; }
+    details.method-card .method-body { margin-top: 12px; padding-top: 12px; border-top: 1px dashed var(--border); }
+    details.method-card code {
+      background: #f1f5f9;
+      padding: 1px 5px;
+      border-radius: 4px;
+      font-size: 11.8px;
+    }
   </style>
 </head>
 <body>
   <div class="dashboard">
-    <div class="card">
-      <div class="top-header">
+    <!-- Hero Header -->
+    <header class="hero">
+      <div class="hero-top">
         <div>
+          <div class="brand-row">
+            <span class="brand-tag">phantichdulieu.vn • Market Pulse</span>
+          </div>
           <h1>Chỉ số Cơ hội Việc làm: Thế giới vs Việt Nam</h1>
-          <p id="header-sub" class="subtitle">Đang tải dữ liệu thị trường lao động...</p>
+          <p id="header-sub" class="hero-sub">Đang tải dữ liệu phân tích nội dung báo chí 14 ngày gần nhất...</p>
         </div>
-        <span id="feed-pill" class="pill-live">Đang tải nguồn...</span>
+        <span id="feed-pill" class="live-pill"><span class="live-dot"></span><span>Đang tải...</span></span>
       </div>
-    </div>
 
-    <div class="kpi-grid">
-      <div class="kpi-card">
-        <div class="kpi-label">Tổng bài đã quét (14 ngày)</div>
-        <div id="kpi-total" class="kpi-value">--</div>
-        <div id="kpi-total-sub" class="kpi-sub">Việt Nam &amp; Thế giới</div>
+      <div class="depth-strip">
+        <div class="depth-head">
+          <span id="depth-summary">Độ sâu phân tích nội dung bài báo:</span>
+          <div class="depth-legend">
+            <span><i class="swatch" style="background:#10b981;"></i><span id="leg-full">Toàn văn: --</span></span>
+            <span><i class="swatch" style="background:#3b82f6;"></i><span id="leg-sum">Tóm tắt / Sapo: --</span></span>
+            <span><i class="swatch" style="background:#64748b;"></i><span id="leg-title">Tiêu đề: --</span></span>
+          </div>
+        </div>
+        <div class="depth-bar">
+          <div id="seg-full" class="depth-seg-full" style="width:0%"></div>
+          <div id="seg-sum" class="depth-seg-sum" style="width:0%"></div>
+          <div id="seg-title" class="depth-seg-title" style="width:0%"></div>
+        </div>
       </div>
-      <div class="kpi-card">
+    </header>
+
+    <!-- KPI Cards -->
+    <section class="kpi-grid">
+      <div class="kpi-card" style="--kpi-accent:#0f172a;">
+        <div class="kpi-label">Tổng bài phân tích (14 ngày)</div>
+        <div id="kpi-total" class="kpi-value">--</div>
+        <div id="kpi-total-sub" class="kpi-sub">Đang đếm nguồn...</div>
+      </div>
+      <div class="kpi-card" style="--kpi-accent:#2563eb;">
         <div class="kpi-label">Điểm việc làm Thế giới</div>
         <div id="kpi-global" class="kpi-value">--</div>
-        <div id="kpi-global-sub" class="kpi-sub">Tích cực vs Tiêu cực</div>
+        <div id="kpi-global-sub" class="kpi-sub">Đang tính...</div>
       </div>
-      <div class="kpi-card">
+      <div class="kpi-card" style="--kpi-accent:#dc2626;">
         <div class="kpi-label">Điểm việc làm Việt Nam</div>
         <div id="kpi-vn" class="kpi-value">--</div>
-        <div id="kpi-vn-sub" class="kpi-sub">Tích cực vs Tiêu cực</div>
+        <div id="kpi-vn-sub" class="kpi-sub">Đang tính...</div>
       </div>
-      <div class="kpi-card">
+      <div class="kpi-card" style="--kpi-accent:#059669;">
         <div class="kpi-label">Lĩnh vực tiềm năng #1</div>
-        <div id="kpi-top" class="kpi-value" style="font-size:18px;">--</div>
-        <div id="kpi-top-sub" class="kpi-sub">Xếp hạng tổng hợp</div>
+        <div id="kpi-top" class="kpi-value" style="font-size:20px;">--</div>
+        <div id="kpi-top-sub" class="kpi-sub">Đang xếp hạng...</div>
       </div>
-    </div>
+    </section>
 
-    <div id="insight-box" class="insight-box">Đang tổng hợp nhận định so sánh Thế giới và Việt Nam...</div>
+    <!-- 3 Key Insights -->
+    <section id="insights-grid" class="insights-grid"></section>
 
-    <div class="charts-row">
+    <!-- Charts -->
+    <section class="charts-row">
       <div class="card">
         <div class="section-head">
           <h2>Ma trận Tiềm năng: Thế giới vs Việt Nam</h2>
-          <span class="section-note">Kích thước bóng = tổng số bài báo • Ngưỡng chia: +10 điểm</span>
+          <span class="section-note">Kích thước bóng = lượng tin • Bấm bóng để lọc bài</span>
         </div>
         <div class="chart-wrap">
           <canvas id="matrixChart"></canvas>
@@ -324,54 +697,93 @@
           <canvas id="compareBarChart"></canvas>
         </div>
       </div>
-    </div>
+    </section>
 
-    <div class="card">
+    <!-- Sector Leaderboard -->
+    <section class="card">
       <div class="section-head">
-        <h2>Bảng xếp hạng 8 lĩnh vực nghề nghiệp (bấm vào dòng để xem bài bằng chứng)</h2>
-        <span class="section-note">Sắp xếp theo Chỉ số Tiềm năng Tương lai</span>
+        <h2>Bảng xếp hạng 8 lĩnh vực nghề nghiệp</h2>
+        <span class="section-note">Bấm từng dòng để soi bài báo bằng chứng bên dưới</span>
       </div>
       <div class="table-wrap">
         <table>
           <thead>
             <tr>
-              <th>Lĩnh vực</th>
+              <th>#</th>
+              <th>Lĩnh vực &amp; gợi ý</th>
               <th>Nhóm xu hướng</th>
-              <th>Tiềm năng (0–100)</th>
+              <th>Tiềm năng</th>
               <th>Thế giới (+ / -)</th>
               <th>Việt Nam (+ / -)</th>
-              <th>Lệch (TG - VN)</th>
+              <th>Lệch (TG − VN)</th>
             </tr>
           </thead>
           <tbody id="sector-tbody"></tbody>
         </table>
       </div>
-    </div>
+    </section>
 
-    <div class="card">
+    <!-- Evidence Explorer -->
+    <section class="card">
       <div class="section-head">
-        <h2 id="evidence-title">Bài báo bằng chứng chấm điểm</h2>
-        <span class="section-note">Hiển thị từ khóa khiến thuật toán chấm Tích cực / Tiêu cực</span>
+        <h2>Khám phá bài báo bằng chứng &amp; câu trích chấm điểm</h2>
+        <span id="evidence-count-note" class="section-note">Đang tải...</span>
       </div>
+
       <div id="sector-chips" class="chip-bar"></div>
-      <div class="sent-tabs">
-        <button type="button" class="sent-btn all active" data-sent="all">Tất cả tín hiệu</button>
-        <button type="button" class="sent-btn pos" data-sent="positive">▲ Chỉ tin Tích cực (+)</button>
-        <button type="button" class="sent-btn neg" data-sent="negative">▼ Chỉ tin Tiêu cực (-)</button>
+
+      <div class="controls-row">
+        <div class="filter-group">
+          <button type="button" class="seg-btn all active" data-sent="all">Tất cả tín hiệu</button>
+          <button type="button" class="seg-btn pos" data-sent="positive">▲ Tích cực</button>
+          <button type="button" class="seg-btn neg" data-sent="negative">▼ Tiêu cực</button>
+          <button type="button" class="seg-btn neu" data-sent="neutral">• Trung tính</button>
+        </div>
+
+        <div class="filter-group">
+          <select id="depth-filter" class="seg-btn" aria-label="Lọc theo độ sâu nội dung">
+            <option value="all">Mọi độ sâu đọc</option>
+            <option value="full_text">Chỉ bài đọc Toàn văn</option>
+            <option value="summary">Chỉ bài có Tóm tắt</option>
+            <option value="title">Chỉ Tiêu đề</option>
+          </select>
+          <input id="search-input" class="search-box" type="search" placeholder="Tìm từ khóa, tên báo..." />
+        </div>
       </div>
+
       <div class="news-grid">
         <div class="news-col">
-          <h3><span class="blue-text">Báo Thế giới (Quốc tế)</span><span id="gl-count">0 bài</span></h3>
+          <div class="news-col-head">
+            <span class="blue-text">Báo Thế giới (Quốc tế)</span>
+            <span id="gl-count" class="col-count">0 bài</span>
+          </div>
           <ul id="gl-list" class="news-list"></ul>
         </div>
         <div class="news-col">
-          <h3><span class="neg-text">Báo Việt Nam (Trong nước)</span><span id="vn-count">0 bài</span></h3>
+          <div class="news-col-head">
+            <span class="neg-text">Báo Việt Nam (Trong nước)</span>
+            <span id="vn-count" class="col-count">0 bài</span>
+          </div>
           <ul id="vn-list" class="news-list"></ul>
         </div>
       </div>
-    </div>
+    </section>
 
-    <div id="footer-note" class="footer-note"></div>
+    <!-- Methodology -->
+    <details class="method-card">
+      <summary>Phương pháp chấm điểm theo nội dung &amp; giới hạn minh bạch</summary>
+      <div class="method-body">
+        <p style="margin-top:0;">
+          <b>1. Thu thập &amp; đọc nội dung 2 tầng:</b> Quét song song RSS báo chính thống (Việt Nam &amp; quốc tế) cùng truy vấn Google News RSS trong khung 14 ngày. Với bài từ báo trực tiếp không khóa trả phí, hệ thống tải HTML và bóc phần thân bài chính (<code>&lt;article&gt;</code>/<code>&lt;main&gt;</code>/<code>&lt;p&gt;</code>, lọc bỏ menu, quảng cáo, bản quyền). Các bài chuyển hướng qua Google News hoặc trang khóa trả phí tự động dùng tóm tắt RSS hoặc tiêu đề và gắn nhãn minh bạch ngay trên từng thẻ bài.
+        </p>
+        <p>
+          <b>2. Trọng số vùng &amp; lọc ngữ cảnh:</b> Điểm bài báo kết hợp <b>Tiêu đề (×2.5)</b> + <b>Sapo/Mở đầu (×1.5)</b> + <b>Thân bài (×1.0, tối đa 2 lần/từ khóa)</b>. Hệ thống quét cụm phủ định/đảo nghĩa trước (ví dụ <i>“không sa thải”</i>, <i>“thất nghiệp giảm”</i>, <i>“ngừng tuyển dụng”</i>, <i>“hiring freeze”</i>). Chỉ những bài có ít nhất 1 <b>tín hiệu việc làm cốt lõi</b> và độ áp đảo tín hiệu <code>≥ 22%</code> mới được tính Tích cực/Tiêu cực; bài chỉ bàn chung chung hoặc trái chiều cân bằng sẽ giữ nhãn Trung tính.
+        </p>
+        <p style="margin-bottom:0;">
+          <b>3. Công thức xếp hạng ngành:</b> Điểm từng lĩnh vực dùng làm mượt Bayesian <code>(Tích cực − Tiêu cực) / (Tích cực + Tiêu cực + 3) × 100</code>. Chỉ số Tiềm năng Tương lai (0–100) kết hợp: Điểm Thế giới (35%), Điểm Việt Nam (30%), Độ phủ Thế giới (20%) và Độ phủ Việt Nam (15%). <span id="fail-feeds-note"></span>
+        </p>
+      </div>
+    </details>
   </div>
 
   <script>
@@ -380,12 +792,19 @@
     let evidenceData = [];
     let selectedSector = "all";
     let selectedSent = "all";
+    let selectedDepth = "all";
+    let searchQuery = "";
 
     const QUAD_COLORS = {
-      aligned_growth: "rgba(5, 150, 105, 0.78)",
-      wave_coming: "rgba(124, 58, 237, 0.78)",
-      local_strength: "rgba(217, 119, 6, 0.78)",
-      caution: "rgba(220, 38, 38, 0.75)"
+      aligned_growth: "rgba(5, 150, 105, 0.80)",
+      wave_coming: "rgba(124, 58, 237, 0.80)",
+      local_strength: "rgba(217, 119, 6, 0.80)",
+      caution: "rgba(225, 29, 72, 0.78)"
+    };
+    const DEPTH_LABELS = {
+      full_text: "Toàn văn",
+      summary: "Tóm tắt",
+      title: "Tiêu đề"
     };
 
     function escapeHtml(s) {
@@ -406,61 +825,75 @@
       return (v > 0 ? "+" : "") + v.toFixed(d);
     }
 
-    // Plugin vẽ 4 góc phần tư và nhãn trực tiếp cho từng bong bóng
     const quadrantPlugin = {
       id: "quadrantPlugin",
       beforeDatasetsDraw(chart) {
         const { ctx, chartArea: { left, right, top, bottom }, scales: { x, y } } = chart;
         const x10 = x.getPixelForValue(10);
         const y10 = y.getPixelForValue(10);
+        const cx = Math.min(right, Math.max(left, x10));
+        const cy = Math.min(bottom, Math.max(top, y10));
 
         ctx.save();
-        // Nền nhẹ cho 2 góc giá trị nhất
-        ctx.fillStyle = "rgba(16, 185, 129, 0.06)";
-        ctx.fillRect(Math.max(left, x10), top, Math.max(0, right - Math.max(left, x10)), Math.max(0, y10 - top));
-
+        ctx.fillStyle = "rgba(16, 185, 129, 0.065)";
+        ctx.fillRect(cx, top, right - cx, cy - top);
         ctx.fillStyle = "rgba(124, 58, 237, 0.06)";
-        ctx.fillRect(Math.max(left, x10), Math.max(top, y10), Math.max(0, right - Math.max(left, x10)), Math.max(0, bottom - Math.max(top, y10)));
+        ctx.fillRect(cx, cy, right - cx, bottom - cy);
+        ctx.fillStyle = "rgba(217, 119, 6, 0.05)";
+        ctx.fillRect(left, top, cx - left, cy - top);
+        ctx.fillStyle = "rgba(225, 29, 72, 0.045)";
+        ctx.fillRect(left, cy, cx - left, bottom - cy);
 
-        // Đường chia ngưỡng +10
         ctx.strokeStyle = "#94a3b8";
-        ctx.lineWidth = 1;
-        ctx.setLineDash([4, 4]);
+        ctx.lineWidth = 1.2;
+        ctx.setLineDash([5, 4]);
         ctx.beginPath();
-        ctx.moveTo(x10, top); ctx.lineTo(x10, bottom);
-        ctx.moveTo(left, y10); ctx.lineTo(right, y10);
+        ctx.moveTo(cx, top); ctx.lineTo(cx, bottom);
+        ctx.moveTo(left, cy); ctx.lineTo(right, cy);
         ctx.stroke();
         ctx.setLineDash([]);
 
-        // Nhãn 4 góc
-        ctx.font = "600 10.5px system-ui, sans-serif";
+        ctx.font = '700 10.5px "Be Vietnam Pro", system-ui, sans-serif';
         ctx.fillStyle = "#047857";
         ctx.textAlign = "right";
-        ctx.fillText("Tăng trưởng đồng pha ↗", right - 6, top + 14);
+        ctx.fillText("Tăng trưởng đồng pha ↗", right - 8, top + 16);
 
         ctx.fillStyle = "#6d28d9";
-        ctx.fillText("Sóng sắp về VN ↘", right - 6, bottom - 6);
+        ctx.fillText("Sóng sắp về VN ↘", right - 8, bottom - 8);
 
-        ctx.fillStyle = "#b45309";
         ctx.textAlign = "left";
-        ctx.fillText("↖ Lợi thế bản địa VN", left + 6, top + 14);
+        ctx.fillStyle = "#b45309";
+        ctx.fillText("↖ Lợi thế bản địa VN", left + 8, top + 16);
 
-        ctx.fillStyle = "#b91c1c";
-        ctx.fillText("↙ Cẩn trọng", left + 6, bottom - 6);
+        ctx.fillStyle = "#be123c";
+        ctx.fillText("↙ Cẩn trọng", left + 8, bottom - 8);
         ctx.restore();
       },
       afterDatasetsDraw(chart) {
         const { ctx } = chart;
         const meta = chart.getDatasetMeta(0);
         const dataset = chart.data.datasets[0].data;
+        const placed = [];
+
         ctx.save();
-        ctx.font = "600 10.5px system-ui, sans-serif";
-        ctx.fillStyle = "#0f172a";
+        ctx.font = '600 10.5px "Be Vietnam Pro", system-ui, sans-serif';
         ctx.textAlign = "center";
+
         meta.data.forEach((pt, i) => {
           const item = dataset[i];
           if (!item) return;
-          ctx.fillText(item.shortName, pt.x, pt.y - (item.r + 5));
+          let ly = pt.y - (item.r + 6);
+          // Tránh đè nhãn nếu 2 bong bóng gần nhau
+          if (placed.some(p => Math.abs(p.x - pt.x) < 58 && Math.abs(p.y - ly) < 13)) {
+            ly = pt.y + item.r + 13;
+          }
+          placed.push({ x: pt.x, y: ly });
+
+          ctx.lineWidth = 3;
+          ctx.strokeStyle = "rgba(255,255,255,0.92)";
+          ctx.strokeText(item.shortName, pt.x, ly);
+          ctx.fillStyle = "#0f172a";
+          ctx.fillText(item.shortName, pt.x, ly);
         });
         ctx.restore();
       }
@@ -469,51 +902,55 @@
     function drawMatrixChart(sectors) {
       const points = sectors.map(s => {
         const total = s.global_total + s.vn_total;
-        const r = Math.max(7, Math.min(20, Math.sqrt(total) * 1.15));
         return {
           x: s.global_score,
           y: s.vn_score,
-          r,
+          r: Math.max(8, Math.min(22, Math.sqrt(total) * 1.25)),
           name: s.name,
           shortName: s.name.split(" & ")[0].split(" – ")[0].split(",")[0],
           quad: s.quadrant_label,
           quadCode: s.quadrant_code,
           total,
+          rel: s.global_job_relevant + s.vn_job_relevant,
           sectorId: s.id
         };
       });
 
-      const xs = points.map(p => p.x);
-      const ys = points.map(p => p.y);
-      const minX = Math.min(-35, Math.floor((Math.min(...xs) - 18) / 10) * 10);
-      const maxX = Math.max(65, Math.ceil((Math.max(...xs) + 18) / 10) * 10);
-      const minY = Math.min(-35, Math.floor((Math.min(...ys) - 18) / 10) * 10);
-      const maxY = Math.max(65, Math.ceil((Math.max(...ys) + 18) / 10) * 10);
+      const xs = [...points.map(p => p.x), 10];
+      const ys = [...points.map(p => p.y), 10];
+      const minX = Math.min(-25, Math.floor((Math.min(...xs) - 18) / 10) * 10);
+      const maxX = Math.max(55, Math.ceil((Math.max(...xs) + 18) / 10) * 10);
+      const minY = Math.min(-25, Math.floor((Math.min(...ys) - 18) / 10) * 10);
+      const maxY = Math.max(55, Math.ceil((Math.max(...ys) + 18) / 10) * 10);
 
       new Chart(document.getElementById("matrixChart"), {
         type: "bubble",
         plugins: [quadrantPlugin],
         data: {
           datasets: [{
-            label: "Lĩnh vực",
             data: points,
-            backgroundColor: points.map(p => QUAD_COLORS[p.quadCode] || "rgba(37,99,235,0.75)"),
+            backgroundColor: points.map(p => QUAD_COLORS[p.quadCode] || "rgba(37,99,235,0.78)"),
             borderColor: "#ffffff",
-            borderWidth: 1.5
+            borderWidth: 2,
+            hoverBorderColor: "#0f172a",
+            hoverBorderWidth: 2
           }]
         },
         options: {
           responsive: true,
           maintainAspectRatio: false,
-          onClick(_, elements) {
-            if (!elements.length) return;
-            selectSector(points[elements[0].index].sectorId);
+          onClick(_, els) {
+            if (els.length) selectSector(points[els[0].index].sectorId);
+          },
+          onHover(ev, els) {
+            ev.native.target.style.cursor = els.length ? "pointer" : "default";
           },
           plugins: {
             legend: { display: false },
             tooltip: {
-              backgroundColor: "rgba(15, 23, 42, 0.94)",
-              padding: 10,
+              backgroundColor: "rgba(11, 18, 36, 0.95)",
+              padding: 11,
+              cornerRadius: 10,
               callbacks: {
                 title: items => points[items[0].dataIndex].name,
                 label: ctx => {
@@ -521,8 +958,8 @@
                   return [
                     ` Thế giới: ${fmtSigned(p.x)} điểm`,
                     ` Việt Nam: ${fmtSigned(p.y)} điểm`,
-                    ` Tổng tin quét: ${nf.format(p.total)} bài`,
-                    ` Phân nhóm: ${p.quad}`
+                    ` Tổng bài ngành: ${nf.format(p.total)} (${nf.format(p.rel)} bài có tín hiệu tuyển/cắt)`,
+                    ` Nhóm: ${p.quad}`
                   ];
                 }
               }
@@ -531,13 +968,15 @@
           scales: {
             x: {
               min: minX, max: maxX,
-              title: { display: true, text: "Điểm việc làm Thế giới", font: { size: 11.5, weight: "600" } },
-              grid: { color: "#f1f5f9" }
+              title: { display: true, text: "Điểm việc làm Thế giới", font: { size: 11.5, weight: "600" }, color: "#475569" },
+              grid: { color: "#eef2f7" },
+              ticks: { color: "#64748b", font: { size: 11 } }
             },
             y: {
               min: minY, max: maxY,
-              title: { display: true, text: "Điểm việc làm Việt Nam", font: { size: 11.5, weight: "600" } },
-              grid: { color: "#f1f5f9" }
+              title: { display: true, text: "Điểm việc làm Việt Nam", font: { size: 11.5, weight: "600" }, color: "#475569" },
+              grid: { color: "#eef2f7" },
+              ticks: { color: "#64748b", font: { size: 11 } }
             }
           }
         }
@@ -553,14 +992,16 @@
             {
               label: "Thế giới",
               data: sectors.map(s => s.global_score),
-              backgroundColor: "rgba(37, 99, 235, 0.85)",
-              borderRadius: 4
+              backgroundColor: "rgba(37, 99, 235, 0.88)",
+              borderRadius: 5,
+              barPercentage: 0.78
             },
             {
               label: "Việt Nam",
               data: sectors.map(s => s.vn_score),
-              backgroundColor: "rgba(220, 38, 38, 0.80)",
-              borderRadius: 4
+              backgroundColor: "rgba(220, 38, 38, 0.82)",
+              borderRadius: 5,
+              barPercentage: 0.78
             }
           ]
         },
@@ -568,34 +1009,72 @@
           indexAxis: "y",
           responsive: true,
           maintainAspectRatio: false,
-          onClick(_, elements) {
-            if (!elements.length) return;
-            selectSector(sectors[elements[0].index].id);
+          onClick(_, els) {
+            if (els.length) selectSector(sectors[els[0].index].id);
+          },
+          onHover(ev, els) {
+            ev.native.target.style.cursor = els.length ? "pointer" : "default";
           },
           plugins: {
-            legend: { position: "top", align: "start", labels: { boxWidth: 10 } }
+            legend: {
+              position: "top",
+              align: "start",
+              labels: { boxWidth: 10, usePointStyle: true, padding: 14, color: "#334155", font: { size: 12, weight: "600" } }
+            },
+            tooltip: {
+              backgroundColor: "rgba(11, 18, 36, 0.95)",
+              padding: 10,
+              cornerRadius: 8,
+              callbacks: {
+                label: ctx => ` ${ctx.dataset.label}: ${fmtSigned(ctx.parsed.x)} điểm`
+              }
+            }
           },
           scales: {
             x: {
-              suggestedMin: -40, suggestedMax: 80,
-              grid: { color: "#f1f5f9" },
-              title: { display: true, text: "Điểm cơ hội việc làm", font: { size: 11 } }
+              suggestedMin: -30, suggestedMax: 70,
+              grid: {
+                color: ctx => ctx.tick && ctx.tick.value === 0 ? "#64748b" : "#eef2f7",
+                lineWidth: ctx => ctx.tick && ctx.tick.value === 0 ? 1.5 : 1
+              },
+              ticks: { color: "#64748b", font: { size: 11 } },
+              title: { display: true, text: "Điểm cơ hội việc làm (làm mượt)", font: { size: 11, weight: "600" }, color: "#475569" }
             },
-            y: { grid: { display: false }, ticks: { font: { size: 11 } } }
+            y: {
+              grid: { display: false },
+              ticks: { color: "#1e293b", font: { size: 11.5, weight: "500" } }
+            }
           }
         }
       });
     }
 
+    function miniStackHtml(pos, neu, neg) {
+      const tot = pos + neu + neg;
+      if (!tot) return `<div class="mini-stack"></div>`;
+      return `
+        <div class="mini-stack" title="Tích cực: ${pos} • Trung tính: ${neu} • Tiêu cực: ${neg}">
+          <div class="ms-pos" style="width:${(pos / tot) * 100}%"></div>
+          <div class="ms-neu" style="width:${(neu / tot) * 100}%"></div>
+          <div class="ms-neg" style="width:${(neg / tot) * 100}%"></div>
+        </div>
+      `;
+    }
+
     function renderTable() {
       const tbody = document.getElementById("sector-tbody");
-      tbody.innerHTML = sectorsData.map(s => {
+      tbody.innerHTML = sectorsData.map((s, idx) => {
+        const rankCls = idx === 0 ? "rank-1" : (idx === 1 ? "rank-2" : (idx === 2 ? "rank-3" : ""));
         const gap = s.gap_global_minus_vn;
-        const gapCls = gap >= 10 ? "blue-text" : (gap <= -10 ? "neg-text" : "");
-        const selectedCls = selectedSector === s.id ? "selected" : "";
+        const gapCls = gap >= 10 ? "gap-gl" : (gap <= -10 ? "gap-vn" : "");
+        const sel = selectedSector === s.id ? "selected" : "";
         return `
-          <tr class="${selectedCls}" data-sid="${escapeHtml(s.id)}">
-            <td><b>${escapeHtml(s.name)}</b></td>
+          <tr class="${sel}" data-sid="${escapeHtml(s.id)}">
+            <td><span class="rank-num ${rankCls}">${idx + 1}</span></td>
+            <td>
+              <div class="sector-name-cell">${escapeHtml(s.name)}</div>
+              <div class="sector-sub">${escapeHtml(s.advice)}</div>
+            </td>
             <td><span class="q-badge q-${escapeHtml(s.quadrant_code)}">${escapeHtml(s.quadrant_label)}</span></td>
             <td>
               <div class="pot-wrap">
@@ -603,9 +1082,17 @@
                 <b>${s.potential_index}</b>
               </div>
             </td>
-            <td><b>${fmtSigned(s.global_score)}</b> <span class="section-note">(<span class="pos-text">+${s.global_pos}</span>/<span class="neg-text">-${s.global_neg}</span>)</span></td>
-            <td><b>${fmtSigned(s.vn_score)}</b> <span class="section-note">(<span class="pos-text">+${s.vn_pos}</span>/<span class="neg-text">-${s.vn_neg}</span>)</span></td>
-            <td class="${gapCls}">${fmtSigned(gap)}</td>
+            <td>
+              <b>${fmtSigned(s.global_score)}</b>
+              <span class="section-note">(<span class="pos-text">+${s.global_pos}</span>/<span class="neg-text">-${s.global_neg}</span>)</span>
+              ${miniStackHtml(s.global_pos, s.global_neu, s.global_neg)}
+            </td>
+            <td>
+              <b>${fmtSigned(s.vn_score)}</b>
+              <span class="section-note">(<span class="pos-text">+${s.vn_pos}</span>/<span class="neg-text">-${s.vn_neg}</span>)</span>
+              ${miniStackHtml(s.vn_pos, s.vn_neu, s.vn_neg)}
+            </td>
+            <td><span class="gap-pill ${gapCls}">${fmtSigned(gap)}</span></td>
           </tr>
         `;
       }).join("");
@@ -619,21 +1106,34 @@
       document.getElementById(countId).textContent = `${list.length} bài`;
       const ul = document.getElementById(elId);
       if (!list.length) {
-        ul.innerHTML = `<li class="empty">Không có bài nào khớp bộ lọc hiện tại.</li>`;
+        ul.innerHTML = `<li class="empty">Không có bài báo nào khớp bộ lọc hiện tại.</li>`;
         return;
       }
+
       ul.innerHTML = list.map(a => {
         const sCls = a.sentiment === "positive" ? "s-pos" : (a.sentiment === "negative" ? "s-neg" : "s-neu");
-        const sTxt = a.sentiment === "positive" ? `Tích cực (+${a.net})` : (a.sentiment === "negative" ? `Tiêu cực (${a.net})` : "Trung tính");
-        const kws = (a.hits || []).map(k => `<span class="kw-tag">${escapeHtml(k)}</span>`).join("");
+        const sLabel = a.sentiment === "positive"
+          ? `Tích cực (${fmtSigned(a.score, 0)})`
+          : (a.sentiment === "negative" ? `Tiêu cực (${fmtSigned(a.score, 0)})` : "Trung tính");
+        const dLvl = a.analysis_level || "title";
+        const dTxt = DEPTH_LABELS[dLvl] || "Tiêu đề";
+        const dTitle = dLvl === "full_text" ? `Đã đọc ${nf.format(a.content_chars || 0)} ký tự thân bài` : dTxt;
+        const posKws = (a.pos_hits || []).map(k => `<span class="kw-pos">+${escapeHtml(k)}</span>`).join("");
+        const negKws = (a.neg_hits || []).map(k => `<span class="kw-neg">-${escapeHtml(k)}</span>`).join("");
+        const snippetHtml = a.snippet
+          ? `<p class="article-snippet">“${escapeHtml(a.snippet)}”</p>`
+          : "";
+
         return `
-          <li class="news-item">
-            <a href="${escapeHtml(safeUrl(a.url))}" target="_blank" rel="noopener noreferrer">${escapeHtml(a.title)}</a>
+          <li class="article-card">
+            <a class="article-title" href="${escapeHtml(safeUrl(a.url))}" target="_blank" rel="noopener noreferrer">${escapeHtml(a.title)}</a>
+            ${snippetHtml}
             <div class="meta-row">
-              <span class="s-tag ${sCls}">${sTxt}</span>
-              <span class="kw-tag">${escapeHtml(a.sector_name)}</span>
-              ${kws}
-              <span>${escapeHtml(a.source)}${a.date ? " • " + escapeHtml(a.date) : ""}</span>
+              <span class="s-tag ${sCls}">${sLabel}</span>
+              <span class="d-tag d-${escapeHtml(dLvl)}" title="${escapeHtml(dTitle)}">${dTxt}</span>
+              <span class="kw-tag" style="background:#f1f5f9;color:#334155;padding:1px 6px;border-radius:4px;font-size:10.5px;">${escapeHtml(a.sector_name)}</span>
+              ${posKws}${negKws}
+              <span class="src-meta">${escapeHtml(a.source)}${a.date ? " • " + escapeHtml(a.date) : ""}</span>
             </div>
           </li>
         `;
@@ -642,14 +1142,22 @@
 
     function renderEvidence() {
       document.querySelectorAll(".chip").forEach(c => c.classList.toggle("active", c.dataset.sid === selectedSector));
-      document.querySelectorAll(".sent-btn").forEach(b => b.classList.toggle("active", b.dataset.sent === selectedSent));
+      document.querySelectorAll(".seg-btn[data-sent]").forEach(b => b.classList.toggle("active", b.dataset.sent === selectedSent));
 
+      const q = searchQuery.trim().toLowerCase();
       const filtered = evidenceData.filter(a => {
         if (selectedSector !== "all" && a.sector_id !== selectedSector) return false;
         if (selectedSent !== "all" && a.sentiment !== selectedSent) return false;
+        if (selectedDepth !== "all" && a.analysis_level !== selectedDepth) return false;
+        if (q) {
+          const hay = `${a.title} ${a.snippet || ""} ${a.source || ""} ${(a.pos_hits || []).join(" ")} ${(a.neg_hits || []).join(" ")}`.toLowerCase();
+          if (!hay.includes(q)) return false;
+        }
         return true;
       });
 
+      document.getElementById("evidence-count-note").textContent =
+        `Đang hiển thị ${filtered.length}/${evidenceData.length} bài bằng chứng tiêu biểu`;
       renderEvidenceList("gl-list", "gl-count", filtered.filter(a => a.region === "global"));
       renderEvidenceList("vn-list", "vn-count", filtered.filter(a => a.region === "vn"));
     }
@@ -669,26 +1177,41 @@
         sectorsData = json.sectors || [];
         evidenceData = json.evidence_articles || [];
 
-        document.getElementById("header-sub").textContent =
-          `Cập nhật lần cuối: ${json.updated_at} • Dữ liệu tin tuyển dụng / sa thải / mở rộng ngành (14 ngày gần nhất)`;
-        document.getElementById("feed-pill").textContent =
-          `${json.feeds_ok}/${json.feeds_total} nguồn hoạt động`;
+        const total = Number(json.total_scanned || 0);
+        const dc = json.depth_counts || { full_text: 0, summary: 0, title: total };
+        const pFull = total ? (dc.full_text / total) * 100 : 0;
+        const pSum = total ? (dc.summary / total) * 100 : 0;
+        const pTitle = total ? (dc.title / total) * 100 : 0;
 
-        document.getElementById("kpi-total").textContent = `${nf.format(json.total_scanned)} bài`;
+        document.getElementById("header-sub").textContent =
+          `Cập nhật: ${json.updated_at} • Khung ${json.window_days || 14} ngày • Chấm điểm đa vùng (Tiêu đề ×2.5, Sapo ×1.5, Thân bài ×1.0)`;
+        document.getElementById("feed-pill").innerHTML =
+          `<span class="live-dot"></span><span>${json.feeds_ok || 0}/${json.feeds_total || 0} nguồn hoạt động</span>`;
+
+        document.getElementById("leg-full").textContent = `Toàn văn: ${nf.format(dc.full_text)} (${pFull.toFixed(0)}%)`;
+        document.getElementById("leg-sum").textContent = `Tóm tắt / Sapo: ${nf.format(dc.summary)} (${pSum.toFixed(0)}%)`;
+        document.getElementById("leg-title").textContent = `Tiêu đề: ${nf.format(dc.title)} (${pTitle.toFixed(0)}%)`;
+        document.getElementById("seg-full").style.width = `${pFull}%`;
+        document.getElementById("seg-sum").style.width = `${pSum}%`;
+        document.getElementById("seg-title").style.width = `${pTitle}%`;
+
+        document.getElementById("kpi-total").textContent = `${nf.format(total)} bài`;
         document.getElementById("kpi-total-sub").innerHTML =
-          `Thế giới: <b>${nf.format(json.global_scanned)}</b> • Việt Nam: <b>${nf.format(json.vn_scanned)}</b>`;
+          `Thế giới: <b>${nf.format(json.global_scanned || 0)}</b> • Việt Nam: <b>${nf.format(json.vn_scanned || 0)}</b>`;
 
         const glScore = Number(json.global_overall_score || 0);
-        document.getElementById("kpi-global").textContent = fmtSigned(glScore);
-        document.getElementById("kpi-global").className = `kpi-value ${glScore >= 0 ? "pos-text" : "neg-text"}`;
+        const glEl = document.getElementById("kpi-global");
+        glEl.textContent = fmtSigned(glScore);
+        glEl.className = `kpi-value ${glScore >= 0 ? "pos-text" : "neg-text"}`;
         document.getElementById("kpi-global-sub").innerHTML =
-          `<span class="pos-text">+${json.global_overall_pos} tích cực</span> / <span class="neg-text">-${json.global_overall_neg} tiêu cực</span>`;
+          `<span class="pos-text">+${json.global_overall_pos || 0} tích cực</span> / <span class="neg-text">-${json.global_overall_neg || 0} tiêu cực</span> • ${nf.format(json.global_job_relevant || 0)} bài có tín hiệu việc làm`;
 
         const vnScore = Number(json.vn_overall_score || 0);
-        document.getElementById("kpi-vn").textContent = fmtSigned(vnScore);
-        document.getElementById("kpi-vn").className = `kpi-value ${vnScore >= 0 ? "pos-text" : "neg-text"}`;
+        const vnEl = document.getElementById("kpi-vn");
+        vnEl.textContent = fmtSigned(vnScore);
+        vnEl.className = `kpi-value ${vnScore >= 0 ? "pos-text" : "neg-text"}`;
         document.getElementById("kpi-vn-sub").innerHTML =
-          `<span class="pos-text">+${json.vn_overall_pos} tích cực</span> / <span class="neg-text">-${json.vn_overall_neg} tiêu cực</span>`;
+          `<span class="pos-text">+${json.vn_overall_pos || 0} tích cực</span> / <span class="neg-text">-${json.vn_overall_neg || 0} tiêu cực</span> • ${nf.format(json.vn_job_relevant || 0)} bài có tín hiệu việc làm`;
 
         const top = json.top_potential_sector;
         if (top) {
@@ -697,40 +1220,53 @@
             `Tiềm năng: <b>${top.potential_index}/100</b> • ${escapeHtml(top.quadrant_label)}`;
         }
 
-        // Insight nhanh
-        const waveList = json.wave_coming_sectors || [];
+        // Render 3 Insight Cards
         const aligned = sectorsData.filter(s => s.quadrant_code === "aligned_growth").map(s => s.name);
+        const wave = sectorsData.filter(s => s.quadrant_code === "wave_coming").map(s => s.name);
         const caution = sectorsData.filter(s => s.quadrant_code === "caution").map(s => s.name);
-        const parts = [];
-        if (aligned.length) parts.push(`<b>Tăng trưởng đồng pha (cả TG & VN đều tích cực):</b> ${aligned.join(", ")}.`);
-        if (waveList.length) parts.push(`<b>Sóng sắp về VN (TG mạnh hơn VN):</b> ${waveList.join(", ")} — đáng chú ý để đón đầu.`);
-        if (caution.length) parts.push(`<b>Cần sàng lọc kỹ:</b> ${caution.join(", ")}.`);
-        document.getElementById("insight-box").innerHTML = parts.join(" ") || "Đã tải dữ liệu so sánh 8 lĩnh vực.";
+        document.getElementById("insights-grid").innerHTML = `
+          <div class="insight-card ic-pos">
+            <div class="insight-title">Tăng trưởng đồng pha</div>
+            ${aligned.length ? escapeHtml(aligned.join(", ")) : "Chưa có lĩnh vực nào cùng vượt ngưỡng +10 điểm."}
+          </div>
+          <div class="insight-card ic-wave">
+            <div class="insight-title">Sóng sắp về Việt Nam</div>
+            ${wave.length ? escapeHtml(wave.join(", ")) + " — quốc tế sôi động hơn trong nước." : "Chưa ghi nhận khoảng lệch rõ rệt theo chiều TG → VN."}
+          </div>
+          <div class="insight-card ic-caution">
+            <div class="insight-title">Cần sàng lọc kỹ</div>
+            ${caution.length ? escapeHtml(caution.join(", ")) : "Không có ngành nào rơi vào vùng cẩn trọng."}
+          </div>
+        `;
 
-        // Filter chips
+        // Chips & Controls
         const chips = [{ id: "all", name: "Tất cả lĩnh vực" }, ...sectorsData.map(s => ({ id: s.id, name: s.name }))];
         document.getElementById("sector-chips").innerHTML = chips.map(c =>
           `<button type="button" class="chip" data-sid="${escapeHtml(c.id)}">${escapeHtml(c.name)}</button>`
         ).join("");
         document.querySelectorAll(".chip").forEach(c => c.addEventListener("click", () => selectSector(c.dataset.sid)));
-        document.querySelectorAll(".sent-btn").forEach(b => b.addEventListener("click", () => {
+        document.querySelectorAll(".seg-btn[data-sent]").forEach(b => b.addEventListener("click", () => {
           selectedSent = b.dataset.sent;
           renderEvidence();
         }));
+        document.getElementById("depth-filter").addEventListener("change", e => {
+          selectedDepth = e.target.value;
+          renderEvidence();
+        });
+        document.getElementById("search-input").addEventListener("input", e => {
+          searchQuery = e.target.value;
+          renderEvidence();
+        });
+
+        const failList = json.feeds_failed || [];
+        document.getElementById("fail-feeds-note").textContent = failList.length
+          ? `Nguồn tạm lỗi ở lần chạy gần nhất: ${failList.join(", ")}.`
+          : "Toàn bộ nguồn RSS hoạt động bình thường.";
 
         drawMatrixChart(sectorsData);
         drawCompareBar(sectorsData);
         renderTable();
         renderEvidence();
-
-        const failNote = (json.feeds_failed || []).length
-          ? ` Nguồn tạm lỗi: ${json.feeds_failed.join(", ")}.`
-          : "";
-        document.getElementById("footer-note").innerHTML =
-          `<b>Phương pháp chấm điểm:</b> Quét toàn bộ ${nf.format(json.total_scanned)} bài báo duy nhất (bỏ giới hạn 100 bài cũ). ` +
-          `Điểm từng lĩnh vực dùng công thức làm mượt <code>(Tích cực − Tiêu cực) / (Tích cực + Tiêu cực + 3) × 100</code> nhằm tránh sai lệch khi mẫu ít bài. ` +
-          `Chỉ số Tiềm năng Tương lai kết hợp Điểm Thế giới (35%), Điểm Việt Nam (30%), Độ phủ Thế giới (20%) và Độ phủ Việt Nam (15%).` +
-          escapeHtml(failNote);
       } catch (err) {
         document.getElementById("header-sub").textContent = "Lỗi tải dữ liệu: " + err.message;
       }
