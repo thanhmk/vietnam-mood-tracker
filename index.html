@@ -6,6 +6,7 @@
   <title>Nhiệt kế cảm xúc tin tức Việt Nam</title>
   <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
   <style>
+    * { box-sizing: border-box; }
     body {
       font-family: system-ui, -apple-system, sans-serif;
       background: #ffffff;
@@ -14,7 +15,7 @@
       padding: 16px;
     }
     .card {
-      max-width: 780px;
+      max-width: 900px;
       margin: auto;
       border: 1px solid #e5e7eb;
       border-radius: 12px;
@@ -24,7 +25,7 @@
       display: flex;
       justify-content: space-between;
       align-items: center;
-      margin-bottom: 16px;
+      margin-bottom: 8px;
       flex-wrap: wrap;
       gap: 8px;
     }
@@ -32,12 +33,142 @@
     .badge {
       padding: 6px 12px;
       border-radius: 999px;
-      font-size: 14px;
+      font-size: 13px;
       font-weight: 600;
       background: #f3f4f6;
     }
-    .meta { font-size: 12px; color: #6b7280; margin-top: 12px; }
-    .error { color: #dc2626; font-size: 14px; }
+    .subtitle {
+      font-size: 13px;
+      color: #4b5563;
+      margin: 0 0 16px 0;
+      line-height: 1.5;
+    }
+    .filter-section {
+      margin-top: 20px;
+      padding-top: 16px;
+      border-top: 1px solid #e5e7eb;
+    }
+    .filter-label {
+      font-size: 13px;
+      font-weight: 600;
+      color: #374151;
+      margin: 0 0 10px 0;
+    }
+    .topic-bar {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+    .topic-btn {
+      border: 1px solid #d1d5db;
+      background: #f9fafb;
+      color: #374151;
+      border-radius: 999px;
+      padding: 5px 12px;
+      font-size: 12px;
+      font-weight: 500;
+      cursor: pointer;
+      transition: all 0.15s ease;
+    }
+    .topic-btn:hover { background: #eef2ff; border-color: #93c5fd; }
+    .topic-btn.active {
+      background: #1d4ed8;
+      border-color: #1d4ed8;
+      color: #ffffff;
+    }
+    .news-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 16px;
+      margin-top: 16px;
+    }
+    @media (max-width: 680px) {
+      .news-grid { grid-template-columns: 1fr; }
+    }
+    .news-box {
+      border: 1px solid #f3f4f6;
+      border-radius: 10px;
+      padding: 12px;
+      background: #fcfcfd;
+    }
+    .news-box h3 {
+      font-size: 14px;
+      margin: 0 0 10px 0;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+    .pos-title { color: #166534; }
+    .neg-title { color: #991b1b; }
+    .news-list {
+      list-style: none;
+      padding: 0;
+      margin: 0;
+      max-height: 440px;
+      overflow-y: auto;
+      padding-right: 4px;
+    }
+    .news-item {
+      padding: 9px 0;
+      border-bottom: 1px solid #f1f5f9;
+      font-size: 13px;
+      line-height: 1.45;
+    }
+    .news-item:last-child { border-bottom: none; }
+    .news-row {
+      display: flex;
+      gap: 8px;
+      align-items: flex-start;
+    }
+    .rank {
+      font-size: 11px;
+      font-weight: 700;
+      color: #6b7280;
+      background: #f3f4f6;
+      border-radius: 4px;
+      padding: 1px 6px;
+      flex-shrink: 0;
+      margin-top: 2px;
+    }
+    .news-item a {
+      color: #1f2937;
+      text-decoration: none;
+      font-weight: 500;
+    }
+    .news-item a:hover {
+      color: #2563eb;
+      text-decoration: underline;
+    }
+    .item-meta {
+      display: flex;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 6px;
+      margin-top: 5px;
+      margin-left: 28px;
+    }
+    .tag {
+      font-size: 11px;
+      font-weight: 600;
+      padding: 2px 7px;
+      border-radius: 6px;
+    }
+    .domain {
+      font-size: 11px;
+      color: #6b7280;
+    }
+    .empty {
+      font-size: 13px;
+      color: #6b7280;
+      padding: 12px 0;
+    }
+    .meta {
+      font-size: 12px;
+      color: #6b7280;
+      margin-top: 16px;
+      padding-top: 12px;
+      border-top: 1px dashed #e5e7eb;
+    }
   </style>
 </head>
 <body>
@@ -46,17 +177,136 @@
       <h2 class="title">Nhiệt kế cảm xúc tin tức Việt Nam (30 ngày)</h2>
       <span id="status-badge" class="badge">Đang tải...</span>
     </div>
-    <canvas id="moodChart" height="110"></canvas>
+    <p id="summary-text" class="subtitle">Đang phân tích dữ liệu từ GDELT...</p>
+
+    <canvas id="moodChart" height="100"></canvas>
+
+    <div class="filter-section">
+      <p id="filter-label" class="filter-label">Lọc theo chủ đề:</p>
+      <div id="topic-bar" class="topic-bar"></div>
+    </div>
+
+    <div class="news-grid">
+      <div class="news-box">
+        <h3 class="pos-title">
+          <span>▲ Tin tích cực kéo điểm lên</span>
+          <span id="pos-count">0</span>
+        </h3>
+        <ul id="pos-list" class="news-list"></ul>
+      </div>
+      <div class="news-box">
+        <h3 class="neg-title">
+          <span>▼ Tin tiêu cực kéo điểm xuống</span>
+          <span id="neg-count">0</span>
+        </h3>
+        <ul id="neg-list" class="news-list"></ul>
+      </div>
+    </div>
+
     <div id="meta-info" class="meta">Nguồn: GDELT Project • Tự động cập nhật mỗi ngày</div>
   </div>
 
   <script>
+    const TOPIC_COLORS = {
+      "Kinh tế & Tài chính": { bg: "#dbeafe", color: "#1e40af" },
+      "Công nghệ & AI": { bg: "#ede9fe", color: "#5b21b6" },
+      "Môi trường & Thiên tai": { bg: "#ccfbf1", color: "#115e59" },
+      "Xã hội & Sức khỏe": { bg: "#ffe4e6", color: "#9f1239" },
+      "Du lịch & Văn hóa": { bg: "#fef3c7", color: "#92400e" },
+      "Thể thao": { bg: "#dcfce7", color: "#166534" },
+      "Chính trị & Đối ngoại": { bg: "#e2e8f0", color: "#334155" },
+      "Khác": { bg: "#f3f4f6", color: "#4b5563" }
+    };
+
+    let allPos = [];
+    let allNeg = [];
+    let currentTopic = "Tất cả";
+
+    function escapeHtml(str) {
+      return String(str || "")
+        .replace(/&/g, "&amp;")
+        .replace(/</g, "&lt;")
+        .replace(/>/g, "&gt;")
+        .replace(/"/g, "&quot;")
+        .replace(/'/g, "&#39;");
+    }
+
+    function safeUrl(url) {
+      const s = String(url || "").trim();
+      return (s.startsWith("https://") || s.startsWith("http://")) ? s : "#";
+    }
+
+    function renderList(elementId, countId, articles) {
+      const ul = document.getElementById(elementId);
+      document.getElementById(countId).textContent = `${articles.length} bài`;
+
+      if (!articles.length) {
+        ul.innerHTML = `<li class="empty">Không có bài báo nào thuộc chủ đề này.</li>`;
+        return;
+      }
+
+      ul.innerHTML = articles.map((a, idx) => {
+        const topic = a.topic || "Khác";
+        const style = TOPIC_COLORS[topic] || TOPIC_COLORS["Khác"];
+        const datePart = a.date ? ` • ${escapeHtml(a.date)}` : "";
+
+        return `
+          <li class="news-item">
+            <div class="news-row">
+              <span class="rank">#${idx + 1}</span>
+              <a href="${escapeHtml(safeUrl(a.url))}" target="_blank" rel="noopener noreferrer">
+                ${escapeHtml(a.title)}
+              </a>
+            </div>
+            <div class="item-meta">
+              <span class="tag" style="background:${style.bg};color:${style.color};">${escapeHtml(topic)}</span>
+              <span class="domain">${escapeHtml(a.domain)}${datePart}</span>
+            </div>
+          </li>
+        `;
+      }).join("");
+    }
+
+    function applyFilter(topic) {
+      currentTopic = topic;
+
+      document.querySelectorAll(".topic-btn").forEach(btn => {
+        btn.classList.toggle("active", btn.dataset.topic === topic);
+      });
+
+      const filteredPos = topic === "Tất cả" ? allPos : allPos.filter(a => (a.topic || "Khác") === topic);
+      const filteredNeg = topic === "Tất cả" ? allNeg : allNeg.filter(a => (a.topic || "Khác") === topic);
+
+      renderList("pos-list", "pos-count", filteredPos);
+      renderList("neg-list", "neg-count", filteredNeg);
+    }
+
+    function renderTopicBar(summary) {
+      const bar = document.getElementById("topic-bar");
+      const total = allPos.length + allNeg.length;
+
+      const items = [
+        { topic: "Tất cả", total },
+        ...summary
+      ];
+
+      bar.innerHTML = items.map(item => `
+        <button type="button" class="topic-btn" data-topic="${escapeHtml(item.topic)}">
+          ${escapeHtml(item.topic)} (${item.total})
+        </button>
+      `).join("");
+
+      bar.querySelectorAll(".topic-btn").forEach(btn => {
+        btn.addEventListener("click", () => applyFilter(btn.dataset.topic));
+      });
+    }
+
     async function loadChart() {
       const badge = document.getElementById("status-badge");
+      const summary = document.getElementById("summary-text");
       const meta = document.getElementById("meta-info");
 
       try {
-        // Đọc file JSON nằm cùng thư mục, thêm ?t= để tránh cache cũ
         const res = await fetch("./vietnam_mood.json?t=" + Date.now());
         if (!res.ok) throw new Error("Không tìm thấy file vietnam_mood.json");
         const json = await res.json();
@@ -64,6 +314,8 @@
         const labels = json.data.map(d => d.date.slice(5));
         const values = json.data.map(d => d.tone);
         const latest = json.latest_tone;
+        const avg = json.avg_tone ?? 0;
+        const diff = (latest - avg).toFixed(2);
 
         if (latest > 1) {
           badge.textContent = `Tích cực (${latest})`;
@@ -79,7 +331,21 @@
           badge.style.color = "#854d0e";
         }
 
-        meta.textContent = `Nguồn: GDELT Project • Cập nhật lần cuối: ${json.updated_at}`;
+        const trendWord = Number(diff) >= 0
+          ? `cao hơn +${diff} điểm (lạc quan hơn)`
+          : `thấp hơn ${diff} điểm (bi quan hơn)`;
+
+        const period = json.timespan_articles || "7d";
+        summary.innerHTML = `Chỉ số <b>Tone</b> đo sắc thái ngôn từ báo chí (âm là tiêu cực, dương là tích cực). Hôm nay đạt <b>${latest}</b>, ${trendWord} so với trung bình 30 ngày (<b>${avg}</b>).`;
+        document.getElementById("filter-label").textContent = `Lọc danh sách bài báo nổi bật (${period} gần nhất) theo chủ đề:`;
+
+        allPos = json.positive_articles || [];
+        allNeg = json.negative_articles || [];
+
+        renderTopicBar(json.topic_summary || []);
+        applyFilter("Tất cả");
+
+        meta.textContent = `Nguồn: GDELT Project • Cập nhật lần cuối: ${json.updated_at} • Tự động phân loại theo từ khóa tiêu đề`;
 
         new Chart(document.getElementById("moodChart"), {
           type: "line",
@@ -100,7 +366,7 @@
             responsive: true,
             plugins: { legend: { display: false } },
             scales: {
-              y: { title: { display: true, text: "Tone (Âm: Tiêu cực | Dương: Tích cực)" } }
+              y: { title: { display: true, text: "Điểm Tone" } }
             }
           }
         });
@@ -108,7 +374,7 @@
         badge.textContent = "Lỗi tải dữ liệu";
         badge.style.background = "#fee2e2";
         badge.style.color = "#991b1b";
-        meta.innerHTML = `<span class="error">Chi tiết lỗi: ${err.message}</span>`;
+        summary.textContent = "Chi tiết lỗi: " + err.message;
       }
     }
 
