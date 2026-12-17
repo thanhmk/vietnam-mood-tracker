@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Chỉ số Cơ hội Việc làm: Thế giới vs Việt Nam — phantichdulieu.vn</title>
+  <title>Chỉ số Cơ hội Việc làm 30 ngày: Thế giới vs Việt Nam — phantichdulieu.vn</title>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
@@ -15,7 +15,6 @@
       --border: #e4eaf3;
       --text: #0f172a;
       --muted: #64748b;
-      --subtle: #94a3b8;
       --global: #2563eb;
       --global-soft: #eff6ff;
       --vn: #dc2626;
@@ -144,54 +143,6 @@
       line-height: 1.55;
     }
 
-    /* Depth coverage bar inside Hero */
-    .depth-strip {
-      position: relative;
-      z-index: 1;
-      margin-top: 18px;
-      padding-top: 16px;
-      border-top: 1px solid rgba(255, 255, 255, 0.11);
-      display: flex;
-      flex-direction: column;
-      gap: 8px;
-    }
-    .depth-head {
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      flex-wrap: wrap;
-      gap: 8px;
-      font-size: 12px;
-      color: #cbd5e1;
-    }
-    .depth-legend {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 14px;
-    }
-    .depth-legend span {
-      display: inline-flex;
-      align-items: center;
-      gap: 6px;
-      font-weight: 500;
-    }
-    .swatch {
-      width: 9px;
-      height: 9px;
-      border-radius: 3px;
-      display: inline-block;
-    }
-    .depth-bar {
-      height: 8px;
-      border-radius: 999px;
-      overflow: hidden;
-      background: rgba(255, 255, 255, 0.1);
-      display: flex;
-    }
-    .depth-seg-full { background: #10b981; transition: width 0.6s ease; }
-    .depth-seg-sum { background: #3b82f6; transition: width 0.6s ease; }
-    .depth-seg-title { background: #64748b; transition: width 0.6s ease; }
-
     /* KPI Grid */
     .kpi-grid {
       display: grid;
@@ -213,9 +164,7 @@
     .kpi-card::before {
       content: "";
       position: absolute;
-      left: 0;
-      top: 0;
-      right: 0;
+      left: 0; top: 0; right: 0;
       height: 3px;
       background: var(--kpi-accent, #cbd5e1);
     }
@@ -290,11 +239,112 @@
       margin: 0;
       letter-spacing: -0.01em;
     }
-    .section-note {
-      font-size: 12px;
-      color: var(--muted);
-    }
+    .section-note { font-size: 12px; color: var(--muted); }
     .chart-wrap { position: relative; height: 370px; width: 100%; }
+
+    /* Always-visible Potential Guide */
+    .guide-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 12px;
+      margin-bottom: 14px;
+    }
+    @media (max-width: 860px) { .guide-grid { grid-template-columns: 1fr; } }
+    .guide-box {
+      background: #f8fafc;
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 13px 15px;
+      font-size: 12.5px;
+      line-height: 1.55;
+      color: #334155;
+    }
+    .guide-box h3 {
+      margin: 0 0 6px 0;
+      font-size: 13px;
+      font-weight: 700;
+      color: var(--text);
+    }
+    .guide-box code {
+      background: #e2e8f0;
+      color: #0f172a;
+      padding: 1px 5px;
+      border-radius: 4px;
+      font-size: 11px;
+    }
+    .weight-bar {
+      display: flex;
+      height: 8px;
+      border-radius: 999px;
+      overflow: hidden;
+      margin: 8px 0 6px;
+    }
+    .wb-gl-s { width: 35%; background: #2563eb; }
+    .wb-vn-s { width: 30%; background: #dc2626; }
+    .wb-gl-v { width: 20%; background: #60a5fa; }
+    .wb-vn-v { width: 15%; background: #f87171; }
+    .weight-legend {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px 12px;
+      font-size: 11px;
+      color: #475569;
+    }
+    .weight-legend span { display: inline-flex; align-items: center; gap: 4px; }
+    .w-dot { width: 8px; height: 8px; border-radius: 2px; display: inline-block; }
+
+    .tier-strip {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+      margin-top: 8px;
+      font-size: 11px;
+      font-weight: 600;
+    }
+    .tier-pill {
+      padding: 2px 7px;
+      border-radius: 6px;
+      border: 1px solid;
+      white-space: nowrap;
+    }
+    .tier-very_high { background: var(--pos-soft); color: #047857; border-color: #a7f3d0; }
+    .tier-high { background: var(--global-soft); color: #1d4ed8; border-color: #bfdbfe; }
+    .tier-mixed { background: var(--local-soft); color: #b45309; border-color: #fde68a; }
+    .tier-low { background: var(--neg-soft); color: #be123c; border-color: #fecdd3; }
+
+    .quad-guide {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 10px;
+    }
+    @media (max-width: 960px) { .quad-guide { grid-template-columns: repeat(2, 1fr); } }
+    @media (max-width: 520px) { .quad-guide { grid-template-columns: 1fr; } }
+    .qg-card {
+      border-radius: 12px;
+      padding: 12px 13px;
+      border: 1px solid;
+      font-size: 12px;
+      line-height: 1.5;
+    }
+    .qg-head {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 6px;
+      margin-bottom: 5px;
+      font-weight: 700;
+      font-size: 12.2px;
+    }
+    .qg-rule {
+      font-size: 10.5px;
+      font-weight: 600;
+      opacity: 0.85;
+      white-space: nowrap;
+    }
+    .qg-aligned { background: var(--pos-soft); border-color: #a7f3d0; color: #065f46; }
+    .qg-wave { background: var(--wave-soft); border-color: #ddd6fe; color: #5b21b6; }
+    .qg-local { background: var(--local-soft); border-color: #fde68a; color: #92400e; }
+    .qg-caution { background: var(--neg-soft); border-color: #fecdd3; color: #9f1239; }
 
     /* Leaderboard Table */
     .table-wrap { overflow-x: auto; margin: 0 -6px; padding: 0 6px; }
@@ -343,7 +393,7 @@
     .rank-3 { background: #ffedd5; color: #c2410c; }
 
     .sector-name-cell { font-weight: 700; color: var(--text); }
-    .sector-sub { font-size: 11.5px; color: var(--muted); margin-top: 2px; font-weight: 400; }
+    .sector-sub { font-size: 11.5px; color: var(--muted); margin-top: 2px; font-weight: 400; line-height: 1.4; }
 
     .q-badge {
       display: inline-flex;
@@ -371,6 +421,15 @@
       height: 100%;
       background: linear-gradient(90deg, #2563eb 0%, #10b981 100%);
       border-radius: 999px;
+    }
+    .pot-tier-note {
+      margin-top: 4px;
+      display: inline-block;
+      font-size: 10.5px;
+      font-weight: 600;
+      padding: 1px 6px;
+      border-radius: 5px;
+      border: 1px solid;
     }
 
     .mini-stack {
@@ -459,7 +518,7 @@
       font-size: 12.5px;
       font-family: inherit;
       color: var(--text);
-      min-width: 210px;
+      min-width: 220px;
       outline: none;
       transition: border-color 0.15s;
     }
@@ -556,17 +615,6 @@
     .s-neg { background: var(--neg-soft); color: var(--neg); }
     .s-neu { background: var(--neu-soft); color: var(--neu); }
 
-    .d-tag {
-      font-size: 10px;
-      font-weight: 600;
-      padding: 2px 6px;
-      border-radius: 5px;
-      border: 1px solid;
-    }
-    .d-full_text { background: #ecfdf5; color: #047857; border-color: #a7f3d0; }
-    .d-summary { background: #eff6ff; color: #1d4ed8; border-color: #bfdbfe; }
-    .d-title { background: #f1f5f9; color: #475569; border-color: #cbd5e1; }
-
     .kw-pos {
       background: #dcfce7;
       color: #166534;
@@ -586,35 +634,11 @@
     .src-meta { color: var(--muted); margin-left: auto; font-size: 11px; }
     .empty { font-size: 13px; color: var(--muted); text-align: center; padding: 24px 8px; }
 
-    /* Methodology Accordion */
-    details.method-card {
-      background: var(--surface);
-      border: 1px solid var(--border);
-      border-radius: 14px;
-      padding: 14px 20px;
-      box-shadow: var(--shadow);
-      font-size: 12.8px;
+    .footer-note {
+      font-size: 12px;
+      color: var(--muted);
       line-height: 1.6;
-      color: #334155;
-    }
-    details.method-card summary {
-      font-weight: 700;
-      font-size: 13.5px;
-      cursor: pointer;
-      color: var(--text);
-      list-style: none;
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-    }
-    details.method-card summary::after { content: "+"; font-size: 18px; color: var(--muted); }
-    details.method-card[open] summary::after { content: "−"; }
-    details.method-card .method-body { margin-top: 12px; padding-top: 12px; border-top: 1px dashed var(--border); }
-    details.method-card code {
-      background: #f1f5f9;
-      padding: 1px 5px;
-      border-radius: 4px;
-      font-size: 11.8px;
+      padding: 2px 4px;
     }
   </style>
 </head>
@@ -628,32 +652,16 @@
             <span class="brand-tag">phantichdulieu.vn • Market Pulse</span>
           </div>
           <h1>Chỉ số Cơ hội Việc làm: Thế giới vs Việt Nam</h1>
-          <p id="header-sub" class="hero-sub">Đang tải dữ liệu phân tích nội dung báo chí 14 ngày gần nhất...</p>
+          <p id="header-sub" class="hero-sub">Đang tải dữ liệu thị trường lao động 30 ngày gần nhất...</p>
         </div>
         <span id="feed-pill" class="live-pill"><span class="live-dot"></span><span>Đang tải...</span></span>
-      </div>
-
-      <div class="depth-strip">
-        <div class="depth-head">
-          <span id="depth-summary">Độ sâu phân tích nội dung bài báo:</span>
-          <div class="depth-legend">
-            <span><i class="swatch" style="background:#10b981;"></i><span id="leg-full">Toàn văn: --</span></span>
-            <span><i class="swatch" style="background:#3b82f6;"></i><span id="leg-sum">Tóm tắt / Sapo: --</span></span>
-            <span><i class="swatch" style="background:#64748b;"></i><span id="leg-title">Tiêu đề: --</span></span>
-          </div>
-        </div>
-        <div class="depth-bar">
-          <div id="seg-full" class="depth-seg-full" style="width:0%"></div>
-          <div id="seg-sum" class="depth-seg-sum" style="width:0%"></div>
-          <div id="seg-title" class="depth-seg-title" style="width:0%"></div>
-        </div>
       </div>
     </header>
 
     <!-- KPI Cards -->
     <section class="kpi-grid">
       <div class="kpi-card" style="--kpi-accent:#0f172a;">
-        <div class="kpi-label">Tổng bài phân tích (14 ngày)</div>
+        <div class="kpi-label">Tổng bài đã quét (30 ngày)</div>
         <div id="kpi-total" class="kpi-value">--</div>
         <div id="kpi-total-sub" class="kpi-sub">Đang đếm nguồn...</div>
       </div>
@@ -674,7 +682,7 @@
       </div>
     </section>
 
-    <!-- 3 Key Insights -->
+    <!-- 3 Quick Insights -->
     <section id="insights-grid" class="insights-grid"></section>
 
     <!-- Charts -->
@@ -690,7 +698,7 @@
       </div>
       <div class="card">
         <div class="section-head">
-          <h2>So sánh Điểm Cơ hội Việc làm (-100 → +100)</h2>
+          <h2>So sánh Điểm Cơ hội Việc làm (−100 → +100)</h2>
           <span class="section-note">Xanh: Thế giới • Đỏ: Việt Nam</span>
         </div>
         <div class="chart-wrap">
@@ -699,22 +707,91 @@
       </div>
     </section>
 
+    <!-- Always-visible Guide explaining Potential & Indicators -->
+    <section class="card">
+      <div class="section-head">
+        <h2>Giải nghĩa các chỉ số &amp; 4 nhóm tiềm năng</h2>
+        <span class="section-note">Cách đọc nhanh báo cáo trong 30 giây</span>
+      </div>
+
+      <div class="guide-grid">
+        <div class="guide-box">
+          <h3>Điểm Cơ hội Việc làm (−100 → +100)</h3>
+          Đo mức cân bằng giữa tin <b>tích cực</b> (tuyển dụng, thiếu nhân lực, tăng lương, mở nhà máy) và tin <b>tiêu cực</b> (sa thải, ngừng tuyển, cắt giảm). Điểm <b>dương</b> = cơ hội nổi trội hơn rủi ro; điểm <b>âm</b> = áp lực thu hẹp mạnh hơn.<br />
+          <span style="display:inline-block;margin-top:6px;">Công thức làm mượt: <code>(Tích cực − Tiêu cực) / (Tổng + 3) × 100</code> để ngành ít tin không bị nhảy điểm ảo.</span>
+        </div>
+
+        <div class="guide-box">
+          <h3>Chỉ số Tiềm năng Tương lai (0–100)</h3>
+          Xếp hạng ngành vừa có <b>tín hiệu tuyển tốt</b> vừa được <b>thị trường quan tâm nhiều</b> theo 4 trọng số:
+          <div class="weight-bar" aria-hidden="true">
+            <div class="wb-gl-s"></div>
+            <div class="wb-vn-s"></div>
+            <div class="wb-gl-v"></div>
+            <div class="wb-vn-v"></div>
+          </div>
+          <div class="weight-legend">
+            <span><i class="w-dot" style="background:#2563eb;"></i>35% Điểm TG</span>
+            <span><i class="w-dot" style="background:#dc2626;"></i>30% Điểm VN</span>
+            <span><i class="w-dot" style="background:#60a5fa;"></i>20% Độ nóng TG</span>
+            <span><i class="w-dot" style="background:#f87171;"></i>15% Độ nóng VN</span>
+          </div>
+          <div class="tier-strip">
+            <span class="tier-pill tier-very_high">≥ 70: Rất tiềm năng</span>
+            <span class="tier-pill tier-high">55–69: Khả quan</span>
+            <span class="tier-pill tier-mixed">40–54: Phân hóa</span>
+            <span class="tier-pill tier-low">&lt; 40: Thận trọng</span>
+          </div>
+        </div>
+
+        <div class="guide-box">
+          <h3>Độ lệch (TG − VN) &amp; Ngưỡng +10</h3>
+          Lấy điểm Thế giới trừ điểm Việt Nam để thấy thị trường nào đang đi trước:
+          <ul style="margin:6px 0 0 16px;padding:0;">
+            <li><b>Dương lớn (≥ +10):</b> Quốc tế sôi động trước Việt Nam — đáng để học đón đầu.</li>
+            <li><b>Âm lớn (≤ −10):</b> Việt Nam đang tích cực hơn mặt bằng quốc tế.</li>
+            <li><b>Quanh 0:</b> Hai thị trường vận động cùng nhịp.</li>
+          </ul>
+          <div style="margin-top:5px;">Đường chia trên Ma trận đặt ở <b>+10 điểm</b> để tránh gán nhãn lạc quan cho những ngành chỉ nhỉnh nhẹ quanh 0.</div>
+        </div>
+      </div>
+
+      <div class="quad-guide">
+        <div class="qg-card qg-aligned">
+          <div class="qg-head"><span>Tăng trưởng đồng pha</span><span class="qg-rule">TG ≥ +10 • VN ≥ +10</span></div>
+          Cả quốc tế lẫn Việt Nam đều phát tín hiệu tuyển dụng mạnh. Nhóm ngành an toàn và giàu cơ hội nhất cả hiện tại lẫn trung hạn.
+        </div>
+        <div class="qg-card qg-wave">
+          <div class="qg-head"><span>Sóng sắp về VN</span><span class="qg-rule">TG ≥ +10 • VN &lt; +10</span></div>
+          Thế giới đã tăng tốc mở rộng trước, trong nước chưa bùng nổ. Lợi thế lớn nếu sớm tích lũy kỹ năng để đón đầu 6–18 tháng tới.
+        </div>
+        <div class="qg-card qg-local">
+          <div class="qg-head"><span>Lợi thế bản địa VN</span><span class="qg-rule">TG &lt; +10 • VN ≥ +10</span></div>
+          Quốc tế chững lại nhưng Việt Nam vẫn hút nhân lực nhờ dịch chuyển sản xuất, vốn đầu tư nước ngoài hoặc nhu cầu nội địa.
+        </div>
+        <div class="qg-card qg-caution">
+          <div class="qg-head"><span>Cẩn trọng / Sàng lọc cao</span><span class="qg-rule">TG &lt; +10 • VN &lt; +10</span></div>
+          Nhiều tin cắt giảm, đóng băng tuyển hoặc cạnh tranh gắt. Vẫn có cửa vào nhưng đòi hỏi chuyên môn sâu hoặc biết kết hợp AI.
+        </div>
+      </div>
+    </section>
+
     <!-- Sector Leaderboard -->
     <section class="card">
       <div class="section-head">
-        <h2>Bảng xếp hạng 8 lĩnh vực nghề nghiệp</h2>
-        <span class="section-note">Bấm từng dòng để soi bài báo bằng chứng bên dưới</span>
+        <h2>Bảng xếp hạng 8 lĩnh vực nghề nghiệp (30 ngày)</h2>
+        <span class="section-note">Rê chuột vào cột Tiềm năng để xem chi tiết 4 thành phần • Bấm dòng để lọc bài</span>
       </div>
       <div class="table-wrap">
         <table>
           <thead>
             <tr>
               <th>#</th>
-              <th>Lĩnh vực &amp; gợi ý</th>
+              <th>Lĩnh vực &amp; định hướng</th>
               <th>Nhóm xu hướng</th>
-              <th>Tiềm năng</th>
-              <th>Thế giới (+ / -)</th>
-              <th>Việt Nam (+ / -)</th>
+              <th>Tiềm năng (0–100)</th>
+              <th>Thế giới (+ / −)</th>
+              <th>Việt Nam (+ / −)</th>
               <th>Lệch (TG − VN)</th>
             </tr>
           </thead>
@@ -726,7 +803,7 @@
     <!-- Evidence Explorer -->
     <section class="card">
       <div class="section-head">
-        <h2>Khám phá bài báo bằng chứng &amp; câu trích chấm điểm</h2>
+        <h2>Bài báo bằng chứng &amp; câu trích chấm điểm</h2>
         <span id="evidence-count-note" class="section-note">Đang tải...</span>
       </div>
 
@@ -740,15 +817,7 @@
           <button type="button" class="seg-btn neu" data-sent="neutral">• Trung tính</button>
         </div>
 
-        <div class="filter-group">
-          <select id="depth-filter" class="seg-btn" aria-label="Lọc theo độ sâu nội dung">
-            <option value="all">Mọi độ sâu đọc</option>
-            <option value="full_text">Chỉ bài đọc Toàn văn</option>
-            <option value="summary">Chỉ bài có Tóm tắt</option>
-            <option value="title">Chỉ Tiêu đề</option>
-          </select>
-          <input id="search-input" class="search-box" type="search" placeholder="Tìm từ khóa, tên báo..." />
-        </div>
+        <input id="search-input" class="search-box" type="search" placeholder="Tìm từ khóa, tên báo..." />
       </div>
 
       <div class="news-grid">
@@ -769,21 +838,7 @@
       </div>
     </section>
 
-    <!-- Methodology -->
-    <details class="method-card">
-      <summary>Phương pháp chấm điểm theo nội dung &amp; giới hạn minh bạch</summary>
-      <div class="method-body">
-        <p style="margin-top:0;">
-          <b>1. Thu thập &amp; đọc nội dung 2 tầng:</b> Quét song song RSS báo chính thống (Việt Nam &amp; quốc tế) cùng truy vấn Google News RSS trong khung 14 ngày. Với bài từ báo trực tiếp không khóa trả phí, hệ thống tải HTML và bóc phần thân bài chính (<code>&lt;article&gt;</code>/<code>&lt;main&gt;</code>/<code>&lt;p&gt;</code>, lọc bỏ menu, quảng cáo, bản quyền). Các bài chuyển hướng qua Google News hoặc trang khóa trả phí tự động dùng tóm tắt RSS hoặc tiêu đề và gắn nhãn minh bạch ngay trên từng thẻ bài.
-        </p>
-        <p>
-          <b>2. Trọng số vùng &amp; lọc ngữ cảnh:</b> Điểm bài báo kết hợp <b>Tiêu đề (×2.5)</b> + <b>Sapo/Mở đầu (×1.5)</b> + <b>Thân bài (×1.0, tối đa 2 lần/từ khóa)</b>. Hệ thống quét cụm phủ định/đảo nghĩa trước (ví dụ <i>“không sa thải”</i>, <i>“thất nghiệp giảm”</i>, <i>“ngừng tuyển dụng”</i>, <i>“hiring freeze”</i>). Chỉ những bài có ít nhất 1 <b>tín hiệu việc làm cốt lõi</b> và độ áp đảo tín hiệu <code>≥ 22%</code> mới được tính Tích cực/Tiêu cực; bài chỉ bàn chung chung hoặc trái chiều cân bằng sẽ giữ nhãn Trung tính.
-        </p>
-        <p style="margin-bottom:0;">
-          <b>3. Công thức xếp hạng ngành:</b> Điểm từng lĩnh vực dùng làm mượt Bayesian <code>(Tích cực − Tiêu cực) / (Tích cực + Tiêu cực + 3) × 100</code>. Chỉ số Tiềm năng Tương lai (0–100) kết hợp: Điểm Thế giới (35%), Điểm Việt Nam (30%), Độ phủ Thế giới (20%) và Độ phủ Việt Nam (15%). <span id="fail-feeds-note"></span>
-        </p>
-      </div>
-    </details>
+    <footer id="footer-note" class="footer-note"></footer>
   </div>
 
   <script>
@@ -792,7 +847,6 @@
     let evidenceData = [];
     let selectedSector = "all";
     let selectedSent = "all";
-    let selectedDepth = "all";
     let searchQuery = "";
 
     const QUAD_COLORS = {
@@ -800,11 +854,6 @@
       wave_coming: "rgba(124, 58, 237, 0.80)",
       local_strength: "rgba(217, 119, 6, 0.80)",
       caution: "rgba(225, 29, 72, 0.78)"
-    };
-    const DEPTH_LABELS = {
-      full_text: "Toàn văn",
-      summary: "Tóm tắt",
-      title: "Tiêu đề"
     };
 
     function escapeHtml(s) {
@@ -883,7 +932,6 @@
           const item = dataset[i];
           if (!item) return;
           let ly = pt.y - (item.r + 6);
-          // Tránh đè nhãn nếu 2 bong bóng gần nhau
           if (placed.some(p => Math.abs(p.x - pt.x) < 58 && Math.abs(p.y - ly) < 13)) {
             ly = pt.y + item.r + 13;
           }
@@ -905,7 +953,7 @@
         return {
           x: s.global_score,
           y: s.vn_score,
-          r: Math.max(8, Math.min(22, Math.sqrt(total) * 1.25)),
+          r: Math.max(8, Math.min(22, Math.sqrt(total) * 1.2)),
           name: s.name,
           shortName: s.name.split(" & ")[0].split(" – ")[0].split(",")[0],
           quad: s.quadrant_label,
@@ -1061,6 +1109,13 @@
       `;
     }
 
+    function fallbackTier(score) {
+      if (score >= 70) return { code: "very_high", label: "Rất tiềm năng" };
+      if (score >= 55) return { code: "high", label: "Khả quan" };
+      if (score >= 40) return { code: "mixed", label: "Phân hóa" };
+      return { code: "low", label: "Cần thận trọng" };
+    }
+
     function renderTable() {
       const tbody = document.getElementById("sector-tbody");
       tbody.innerHTML = sectorsData.map((s, idx) => {
@@ -1068,6 +1123,15 @@
         const gap = s.gap_global_minus_vn;
         const gapCls = gap >= 10 ? "gap-gl" : (gap <= -10 ? "gap-vn" : "");
         const sel = selectedSector === s.id ? "selected" : "";
+        const ft = fallbackTier(Number(s.potential_index || 0));
+        const tierCode = s.potential_tier_code || ft.code;
+        const tierLabel = s.potential_tier_label || ft.label;
+
+        const bd = s.potential_breakdown;
+        const bdTitle = bd
+          ? `Đóng góp: Điểm TG ${bd.gl_sentiment_pts} + Điểm VN ${bd.vn_sentiment_pts} + Độ nóng TG ${bd.gl_volume_pts} + Độ nóng VN ${bd.vn_volume_pts}`
+          : "Điểm tổng hợp theo 4 trọng số (35/30/20/15)";
+
         return `
           <tr class="${sel}" data-sid="${escapeHtml(s.id)}">
             <td><span class="rank-num ${rankCls}">${idx + 1}</span></td>
@@ -1076,11 +1140,12 @@
               <div class="sector-sub">${escapeHtml(s.advice)}</div>
             </td>
             <td><span class="q-badge q-${escapeHtml(s.quadrant_code)}">${escapeHtml(s.quadrant_label)}</span></td>
-            <td>
+            <td title="${escapeHtml(bdTitle)}">
               <div class="pot-wrap">
                 <div class="pot-bar"><div class="pot-fill" style="width:${Math.min(100, Math.max(0, s.potential_index))}%;"></div></div>
                 <b>${s.potential_index}</b>
               </div>
+              <span class="pot-tier-note tier-${escapeHtml(tierCode)}">${escapeHtml(tierLabel)}</span>
             </td>
             <td>
               <b>${fmtSigned(s.global_score)}</b>
@@ -1115,9 +1180,6 @@
         const sLabel = a.sentiment === "positive"
           ? `Tích cực (${fmtSigned(a.score, 0)})`
           : (a.sentiment === "negative" ? `Tiêu cực (${fmtSigned(a.score, 0)})` : "Trung tính");
-        const dLvl = a.analysis_level || "title";
-        const dTxt = DEPTH_LABELS[dLvl] || "Tiêu đề";
-        const dTitle = dLvl === "full_text" ? `Đã đọc ${nf.format(a.content_chars || 0)} ký tự thân bài` : dTxt;
         const posKws = (a.pos_hits || []).map(k => `<span class="kw-pos">+${escapeHtml(k)}</span>`).join("");
         const negKws = (a.neg_hits || []).map(k => `<span class="kw-neg">-${escapeHtml(k)}</span>`).join("");
         const snippetHtml = a.snippet
@@ -1130,8 +1192,7 @@
             ${snippetHtml}
             <div class="meta-row">
               <span class="s-tag ${sCls}">${sLabel}</span>
-              <span class="d-tag d-${escapeHtml(dLvl)}" title="${escapeHtml(dTitle)}">${dTxt}</span>
-              <span class="kw-tag" style="background:#f1f5f9;color:#334155;padding:1px 6px;border-radius:4px;font-size:10.5px;">${escapeHtml(a.sector_name)}</span>
+              <span style="background:#f1f5f9;color:#334155;padding:1px 6px;border-radius:4px;font-size:10.5px;">${escapeHtml(a.sector_name)}</span>
               ${posKws}${negKws}
               <span class="src-meta">${escapeHtml(a.source)}${a.date ? " • " + escapeHtml(a.date) : ""}</span>
             </div>
@@ -1148,7 +1209,6 @@
       const filtered = evidenceData.filter(a => {
         if (selectedSector !== "all" && a.sector_id !== selectedSector) return false;
         if (selectedSent !== "all" && a.sentiment !== selectedSent) return false;
-        if (selectedDepth !== "all" && a.analysis_level !== selectedDepth) return false;
         if (q) {
           const hay = `${a.title} ${a.snippet || ""} ${a.source || ""} ${(a.pos_hits || []).join(" ")} ${(a.neg_hits || []).join(" ")}`.toLowerCase();
           if (!hay.includes(q)) return false;
@@ -1178,22 +1238,12 @@
         evidenceData = json.evidence_articles || [];
 
         const total = Number(json.total_scanned || 0);
-        const dc = json.depth_counts || { full_text: 0, summary: 0, title: total };
-        const pFull = total ? (dc.full_text / total) * 100 : 0;
-        const pSum = total ? (dc.summary / total) * 100 : 0;
-        const pTitle = total ? (dc.title / total) * 100 : 0;
+        const days = json.window_days || 30;
 
         document.getElementById("header-sub").textContent =
-          `Cập nhật: ${json.updated_at} • Khung ${json.window_days || 14} ngày • Chấm điểm đa vùng (Tiêu đề ×2.5, Sapo ×1.5, Thân bài ×1.0)`;
+          `Cập nhật: ${json.updated_at} • Khung ${days} ngày • Đối chiếu tín hiệu tuyển dụng, nhân lực và mở rộng ngành giữa Thế giới và Việt Nam`;
         document.getElementById("feed-pill").innerHTML =
           `<span class="live-dot"></span><span>${json.feeds_ok || 0}/${json.feeds_total || 0} nguồn hoạt động</span>`;
-
-        document.getElementById("leg-full").textContent = `Toàn văn: ${nf.format(dc.full_text)} (${pFull.toFixed(0)}%)`;
-        document.getElementById("leg-sum").textContent = `Tóm tắt / Sapo: ${nf.format(dc.summary)} (${pSum.toFixed(0)}%)`;
-        document.getElementById("leg-title").textContent = `Tiêu đề: ${nf.format(dc.title)} (${pTitle.toFixed(0)}%)`;
-        document.getElementById("seg-full").style.width = `${pFull}%`;
-        document.getElementById("seg-sum").style.width = `${pSum}%`;
-        document.getElementById("seg-title").style.width = `${pTitle}%`;
 
         document.getElementById("kpi-total").textContent = `${nf.format(total)} bài`;
         document.getElementById("kpi-total-sub").innerHTML =
@@ -1216,18 +1266,18 @@
         const top = json.top_potential_sector;
         if (top) {
           document.getElementById("kpi-top").textContent = top.name;
+          const ft = fallbackTier(Number(top.potential_index || 0));
           document.getElementById("kpi-top-sub").innerHTML =
-            `Tiềm năng: <b>${top.potential_index}/100</b> • ${escapeHtml(top.quadrant_label)}`;
+            `Tiềm năng: <b>${top.potential_index}/100</b> (${escapeHtml(top.potential_tier_label || ft.label)}) • ${escapeHtml(top.quadrant_label)}`;
         }
 
-        // Render 3 Insight Cards
         const aligned = sectorsData.filter(s => s.quadrant_code === "aligned_growth").map(s => s.name);
         const wave = sectorsData.filter(s => s.quadrant_code === "wave_coming").map(s => s.name);
         const caution = sectorsData.filter(s => s.quadrant_code === "caution").map(s => s.name);
         document.getElementById("insights-grid").innerHTML = `
           <div class="insight-card ic-pos">
             <div class="insight-title">Tăng trưởng đồng pha</div>
-            ${aligned.length ? escapeHtml(aligned.join(", ")) : "Chưa có lĩnh vực nào cùng vượt ngưỡng +10 điểm."}
+            ${aligned.length ? escapeHtml(aligned.join(", ")) : "Chưa có lĩnh vực nào cùng đạt ngưỡng +10 điểm."}
           </div>
           <div class="insight-card ic-wave">
             <div class="insight-title">Sóng sắp về Việt Nam</div>
@@ -1239,7 +1289,6 @@
           </div>
         `;
 
-        // Chips & Controls
         const chips = [{ id: "all", name: "Tất cả lĩnh vực" }, ...sectorsData.map(s => ({ id: s.id, name: s.name }))];
         document.getElementById("sector-chips").innerHTML = chips.map(c =>
           `<button type="button" class="chip" data-sid="${escapeHtml(c.id)}">${escapeHtml(c.name)}</button>`
@@ -1249,19 +1298,16 @@
           selectedSent = b.dataset.sent;
           renderEvidence();
         }));
-        document.getElementById("depth-filter").addEventListener("change", e => {
-          selectedDepth = e.target.value;
-          renderEvidence();
-        });
         document.getElementById("search-input").addEventListener("input", e => {
           searchQuery = e.target.value;
           renderEvidence();
         });
 
         const failList = json.feeds_failed || [];
-        document.getElementById("fail-feeds-note").textContent = failList.length
-          ? `Nguồn tạm lỗi ở lần chạy gần nhất: ${failList.join(", ")}.`
-          : "Toàn bộ nguồn RSS hoạt động bình thường.";
+        const failText = failList.length ? ` • Nguồn tạm gián đoạn: ${failList.join(", ")}.` : "";
+        document.getElementById("footer-note").textContent =
+          `Tự động cập nhật hằng ngày từ các nguồn báo chí chính thống (Việt Nam & quốc tế) và Google News trong ${days} ngày gần nhất. ` +
+          `Chỉ số phản ánh xu hướng truyền thông về tuyển dụng/nhân lực nhằm mục đích tham khảo định hướng, không thay thế khảo sát lương hoặc nhu cầu thực tế của từng doanh nghiệp.${failText}`;
 
         drawMatrixChart(sectorsData);
         drawCompareBar(sectorsData);
