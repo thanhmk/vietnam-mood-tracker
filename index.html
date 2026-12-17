@@ -30,24 +30,46 @@
     }
 
     * { box-sizing: border-box; }
-    body {
-      font-family: "Be Vietnam Pro", system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    html, body {
+      width: 100%;
+      margin: 0;
+      padding: 0;
       background: var(--bg);
       color: var(--text);
-      margin: 0;
-      padding: 8px;
+      font-family: "Be Vietnam Pro", system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
       font-variant-numeric: tabular-nums;
       -webkit-font-smoothing: antialiased;
     }
 
     .widget {
-      max-width: 1080px;
-      margin: 0 auto;
+      width: 100%;
+      max-width: none;
+      margin: 0;
       background: #ffffff;
-      border: 1px solid var(--border);
-      border-radius: 16px;
-      padding: 18px 20px 14px;
+      border: none;
+      border-radius: 0;
+      padding: 18px clamp(14px, 2.4vw, 32px) 16px;
     }
+
+    /* Chế độ kéo giãn full chiều cao khi mở trực tiếp hoặc bật fullscreen */
+    html.is-full body,
+    html.is-full .widget {
+      min-height: 100vh;
+    }
+    html.is-full .widget,
+    html.is-full .panel.active,
+    html.is-full .box {
+      display: flex;
+      flex-direction: column;
+    }
+    html.is-full .panel.active { flex: 1; }
+    html.is-full .charts-grid { flex: 1; min-height: 420px; }
+    html.is-full .chart-wrap {
+      flex: 1;
+      height: clamp(420px, 58vh, 720px);
+      min-height: 400px;
+    }
+    html.is-full .foot { margin-top: auto; }
 
     /* Header & Tabs */
     .topbar {
@@ -66,13 +88,13 @@
       flex-wrap: wrap;
     }
     .brand-title h1 {
-      font-size: 17px;
+      font-size: 18px;
       font-weight: 800;
       margin: 0;
       letter-spacing: -0.015em;
     }
     .meta-inline {
-      font-size: 11.5px;
+      font-size: 11.8px;
       color: var(--muted);
       margin-top: 2px;
     }
@@ -224,15 +246,16 @@
     .kpi-grid {
       display: grid;
       grid-template-columns: repeat(4, 1fr);
-      gap: 10px;
+      gap: 12px;
     }
     @media (max-width: 780px) { .kpi-grid { grid-template-columns: repeat(2, 1fr); } }
     @media (max-width: 440px) { .kpi-grid { grid-template-columns: 1fr; } }
     .kpi {
+      min-width: 0;
       background: var(--soft);
       border: 1px solid #eef2f7;
       border-radius: 12px;
-      padding: 12px 14px;
+      padding: 13px 16px;
     }
     .kpi-label {
       font-size: 10.5px;
@@ -243,7 +266,7 @@
       margin-bottom: 4px;
     }
     .kpi-val {
-      font-size: 22px;
+      font-size: 24px;
       font-weight: 800;
       letter-spacing: -0.02em;
       line-height: 1.2;
@@ -251,9 +274,9 @@
       overflow: hidden;
       text-overflow: ellipsis;
     }
-    .kpi-val.sm-text { font-size: 16px; padding-top: 4px; }
+    .kpi-val.sm-text { font-size: 17px; padding-top: 5px; }
     .kpi-sub {
-      font-size: 11.2px;
+      font-size: 11.4px;
       color: var(--muted);
       margin-top: 4px;
       white-space: nowrap;
@@ -269,13 +292,13 @@
       display: flex;
       flex-wrap: wrap;
       align-items: center;
-      gap: 8px 16px;
+      gap: 8px 18px;
       margin-top: 12px;
-      padding: 9px 12px;
+      padding: 10px 14px;
       border-radius: 10px;
       border: 1px solid #eef2f7;
       background: #fcfdff;
-      font-size: 11.8px;
+      font-size: 12px;
     }
     .sig-group {
       display: flex;
@@ -294,9 +317,9 @@
     .sig-chip {
       border: none;
       font-family: inherit;
-      font-size: 11.2px;
+      font-size: 11.3px;
       font-weight: 600;
-      padding: 3px 8px;
+      padding: 3px 9px;
       border-radius: 999px;
       cursor: pointer;
     }
@@ -314,6 +337,7 @@
     }
     @media (max-width: 840px) { .charts-grid { grid-template-columns: 1fr; } }
     .box {
+      min-width: 0;
       border: 1px solid var(--border);
       border-radius: 12px;
       padding: 14px 16px 12px;
@@ -328,16 +352,23 @@
       flex-wrap: wrap;
     }
     .box-head h2 {
-      font-size: 13.5px;
+      font-size: 14px;
       font-weight: 700;
       margin: 0;
     }
     .box-note {
-      font-size: 11px;
+      font-size: 11.2px;
       color: var(--muted);
     }
-    .chart-wrap { position: relative; height: 370px; width: 100%; }
-    @media (max-width: 520px) { .chart-wrap { height: 330px; } }
+    .chart-wrap { position: relative; height: 430px; width: 100%; }
+    @media (max-width: 840px) {
+      .chart-wrap,
+      html.is-full .chart-wrap {
+        flex: none;
+        height: 360px;
+        min-height: 340px;
+      }
+    }
 
     /* Table */
     .toolbar {
@@ -356,11 +387,11 @@
     table {
       width: 100%;
       border-collapse: collapse;
-      font-size: 12.6px;
+      font-size: 12.8px;
     }
     th {
       text-align: left;
-      padding: 10px 10px;
+      padding: 11px 12px;
       background: var(--soft);
       color: #475569;
       font-size: 10.8px;
@@ -371,7 +402,7 @@
       white-space: nowrap;
     }
     td {
-      padding: 10px 10px;
+      padding: 11px 12px;
       border-bottom: 1px solid #f1f5f9;
       vertical-align: middle;
       white-space: nowrap;
@@ -406,12 +437,12 @@
     .q-local_strength { background: var(--local-bg); color: var(--local); }
     .q-caution { background: var(--neg-bg); color: var(--neg); }
 
-    .pot-cell { display: flex; align-items: center; gap: 8px; min-width: 112px; }
+    .pot-cell { display: flex; align-items: center; gap: 8px; min-width: 120px; }
     .pot-track { flex: 1; height: 6px; background: #e2e8f0; border-radius: 999px; overflow: hidden; }
     .pot-fill { height: 100%; background: linear-gradient(90deg, #2563eb, #10b981); border-radius: 999px; }
 
-    .score-mini { display: flex; align-items: center; gap: 7px; }
-    .s-bar { width: 46px; height: 5px; border-radius: 999px; background: #e2e8f0; overflow: hidden; display: flex; }
+    .score-mini { display: flex; align-items: center; gap: 8px; }
+    .s-bar { width: 54px; height: 5px; border-radius: 999px; background: #e2e8f0; overflow: hidden; display: flex; }
     .s-bar .p { background: #10b981; }
     .s-bar .n { background: #e2e8f0; }
     .s-bar .d { background: #f43f5e; }
@@ -448,7 +479,7 @@
       outline: none;
     }
     .ctrl:focus { border-color: var(--global); }
-    .search-inp { flex: 1; min-width: 170px; max-width: 260px; }
+    .search-inp { flex: 1; min-width: 170px; max-width: 280px; }
     .sent-pills { display: inline-flex; gap: 4px; flex-wrap: wrap; }
     .s-pill {
       border: 1px solid var(--border);
@@ -469,10 +500,11 @@
     .news-cols {
       display: grid;
       grid-template-columns: 1fr 1fr;
-      gap: 12px;
+      gap: 14px;
     }
     @media (max-width: 760px) { .news-cols { grid-template-columns: 1fr; } }
     .news-box {
+      min-width: 0;
       border: 1px solid var(--border);
       border-radius: 12px;
       overflow: hidden;
@@ -482,10 +514,10 @@
       display: flex;
       justify-content: space-between;
       align-items: center;
-      padding: 9px 13px;
+      padding: 10px 14px;
       background: var(--soft);
       border-bottom: 1px solid var(--border);
-      font-size: 12.5px;
+      font-size: 12.8px;
       font-weight: 700;
     }
     .count-tag {
@@ -498,7 +530,7 @@
     }
     .news-ul { list-style: none; margin: 0; padding: 0; }
     .news-li {
-      padding: 10px 13px;
+      padding: 10px 14px;
       border-bottom: 1px solid #f1f5f9;
     }
     .news-li:last-child { border-bottom: none; }
@@ -506,9 +538,9 @@
       display: block;
       color: var(--text);
       text-decoration: none;
-      font-size: 12.8px;
+      font-size: 13px;
       font-weight: 600;
-      line-height: 1.42;
+      line-height: 1.44;
     }
     .news-link:hover { color: var(--global); text-decoration: underline; }
     .news-meta {
@@ -517,7 +549,7 @@
       align-items: center;
       gap: 6px;
       margin-top: 5px;
-      font-size: 11px;
+      font-size: 11.2px;
       color: var(--muted);
     }
     .score-tag {
@@ -544,12 +576,12 @@
     .snip-body {
       display: none;
       margin-top: 6px;
-      padding: 6px 9px;
+      padding: 7px 10px;
       background: var(--soft);
       border-left: 2px solid #cbd5e1;
       border-radius: 0 6px 6px 0;
-      font-size: 11.5px;
-      line-height: 1.45;
+      font-size: 11.8px;
+      line-height: 1.48;
       color: #475569;
     }
     .snip-body.open { display: block; }
@@ -573,7 +605,7 @@
 
     /* Compact Footer */
     .foot {
-      margin-top: 12px;
+      margin-top: 14px;
       padding-top: 10px;
       border-top: 1px solid #f1f5f9;
       display: flex;
@@ -604,6 +636,7 @@
           <button type="button" class="tab-btn" data-tab="articles">Bài báo</button>
         </nav>
         <button type="button" id="guide-toggle" class="help-btn">? Cách đọc</button>
+        <button type="button" id="fs-btn" class="help-btn" title="Xem toàn màn hình">⛶ Xem full</button>
       </div>
     </header>
 
@@ -824,11 +857,22 @@
     }
 
     function sendHeight() {
+      if (document.fullscreenElement) return;
       const el = document.getElementById("widget-root") || document.body;
-      const h = Math.ceil(el.getBoundingClientRect().height + 24);
+      const h = Math.ceil(el.getBoundingClientRect().height + 8);
       try {
         window.parent.postMessage({ type: "ptdl_iframe_height", height: h }, "*");
       } catch (_) {}
+    }
+
+    function syncFullMode() {
+      let isTop = false;
+      try { isTop = (window.self === window.top); } catch (_) { isTop = false; }
+      const isFull = isTop || Boolean(document.fullscreenElement);
+      document.documentElement.classList.toggle("is-full", isFull);
+      const fsBtn = document.getElementById("fs-btn");
+      if (fsBtn) fsBtn.textContent = document.fullscreenElement ? "✕ Thu nhỏ" : "⛶ Xem full";
+      setTimeout(() => { window.dispatchEvent(new Event("resize")); }, 100);
     }
 
     function switchTab(tab) {
@@ -878,17 +922,17 @@
         ctx.stroke();
         ctx.setLineDash([]);
 
-        ctx.font = '700 10px "Be Vietnam Pro", system-ui, sans-serif';
+        ctx.font = '700 10.5px "Be Vietnam Pro", system-ui, sans-serif';
         ctx.textAlign = "right";
         ctx.fillStyle = "#047857";
-        ctx.fillText("Đồng pha ↗", right - 6, top + 14);
+        ctx.fillText("Đồng pha ↗", right - 8, top + 15);
         ctx.fillStyle = "#6d28d9";
-        ctx.fillText("Sóng về VN ↘", right - 6, bottom - 6);
+        ctx.fillText("Sóng về VN ↘", right - 8, bottom - 7);
         ctx.textAlign = "left";
         ctx.fillStyle = "#b45309";
-        ctx.fillText("↖ Bản địa VN", left + 6, top + 14);
+        ctx.fillText("↖ Bản địa VN", left + 8, top + 15);
         ctx.fillStyle = "#be123c";
-        ctx.fillText("↙ Cẩn trọng", left + 6, bottom - 6);
+        ctx.fillText("↙ Cẩn trọng", left + 8, bottom - 7);
         ctx.restore();
       },
       afterDatasetsDraw(chart) {
@@ -898,17 +942,17 @@
         const placed = [];
 
         ctx.save();
-        ctx.font = '600 9.8px "Be Vietnam Pro", system-ui, sans-serif';
+        ctx.font = '600 10px "Be Vietnam Pro", system-ui, sans-serif';
         ctx.textAlign = "center";
         meta.data.forEach((pt, i) => {
           const item = dataset[i];
           if (!item) return;
           let ly = pt.y - (item.r + 5);
-          if (ly < top + 14) ly = pt.y + item.r + 11;
+          if (ly < top + 14) ly = pt.y + item.r + 12;
           for (let step = 0; step < 3; step++) {
-            if (!placed.some(p => Math.abs(p.x - pt.x) < 58 && Math.abs(p.y - ly) < 12)) break;
+            if (!placed.some(p => Math.abs(p.x - pt.x) < 60 && Math.abs(p.y - ly) < 12)) break;
             ly = step % 2 === 0
-              ? Math.min(bottom - 5, pt.y + item.r + 11 + step * 5)
+              ? Math.min(bottom - 6, pt.y + item.r + 12 + step * 5)
               : Math.max(top + 14, pt.y - item.r - 14 - step * 4);
           }
           placed.push({ x: pt.x, y: ly });
@@ -930,7 +974,7 @@
         return {
           x: s.global_score,
           y: s.vn_score,
-          r: Math.max(7, Math.min(18, Math.sqrt(total) * 1.1)),
+          r: Math.max(7.5, Math.min(20, Math.sqrt(total) * 1.15)),
           name: s.name,
           shortName: SHORT_NAMES[s.id] || s.name.split(" & ")[0].split(" – ")[0],
           quad: SHORT_QUAD[s.quadrant_code] || s.quadrant_label,
@@ -978,16 +1022,16 @@
             x: {
               min: Math.min(-25, Math.floor((Math.min(...xs) - 16) / 10) * 10),
               max: Math.max(55, Math.ceil((Math.max(...xs) + 16) / 10) * 10),
-              title: { display: true, text: "Thế giới", font: { size: 11, weight: "600" }, color: "#64748b" },
+              title: { display: true, text: "Thế giới", font: { size: 11.5, weight: "600" }, color: "#64748b" },
               grid: { color: "#f1f5f9" },
-              ticks: { color: "#64748b", font: { size: 10.5 } }
+              ticks: { color: "#64748b", font: { size: 11 } }
             },
             y: {
               min: Math.min(-25, Math.floor((Math.min(...ys) - 16) / 10) * 10),
               max: Math.max(55, Math.ceil((Math.max(...ys) + 16) / 10) * 10),
-              title: { display: true, text: "Việt Nam", font: { size: 11, weight: "600" }, color: "#64748b" },
+              title: { display: true, text: "Việt Nam", font: { size: 11.5, weight: "600" }, color: "#64748b" },
               grid: { color: "#f1f5f9" },
-              ticks: { color: "#64748b", font: { size: 10.5 } }
+              ticks: { color: "#64748b", font: { size: 11 } }
             }
           }
         }
@@ -1031,9 +1075,9 @@
                 color: ctx => ctx.tick && ctx.tick.value === 0 ? "#94a3b8" : "#f1f5f9",
                 lineWidth: ctx => ctx.tick && ctx.tick.value === 0 ? 1.4 : 1
               },
-              ticks: { color: "#64748b", font: { size: 10.5 } }
+              ticks: { color: "#64748b", font: { size: 11 } }
             },
-            y: { grid: { display: false }, ticks: { color: "#1e293b", font: { size: 11, weight: "500" } } }
+            y: { grid: { display: false }, ticks: { color: "#1e293b", font: { size: 11.5, weight: "500" } } }
           }
         }
       });
@@ -1177,6 +1221,26 @@
         e.currentTarget.classList.toggle("active", isOpen);
         setTimeout(sendHeight, 40);
       });
+
+      const fsBtn = document.getElementById("fs-btn");
+      if (fsBtn) {
+        fsBtn.addEventListener("click", () => {
+          if (document.fullscreenElement) {
+            document.exitFullscreen();
+            return;
+          }
+          const el = document.documentElement;
+          if (el.requestFullscreen) {
+            el.requestFullscreen().catch(() => {
+              window.open(window.location.href, "_blank", "noopener");
+            });
+          } else {
+            window.open(window.location.href, "_blank", "noopener");
+          }
+        });
+      }
+      document.addEventListener("fullscreenchange", syncFullMode);
+
       document.getElementById("sort-select").addEventListener("change", e => {
         sortMode = e.target.value;
         renderTable();
@@ -1224,6 +1288,7 @@
     }
 
     async function init() {
+      syncFullMode();
       bindEvents();
       try {
         const res = await fetch("./vietnam_mood.json?t=" + Date.now());
