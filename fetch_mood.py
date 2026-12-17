@@ -18,7 +18,7 @@ MAX_FEED_ITEMS = 150
 MAX_FULLTEXT_FETCH = 240
 MAX_HTML_BYTES = 260_000
 MAX_BODY_CHARS = 3_600
-MAX_EVIDENCE_PER_SECTOR_REGION = 24
+MAX_EVIDENCE_PER_SECTOR_REGION = 18
 
 RSS_WORKERS = 6
 ARTICLE_WORKERS = 12
@@ -49,6 +49,7 @@ BOILERPLATE_MARKERS = (
     "gửi tòa soạn", "email liên hệ", "liên hệ quảng cáo", "giấy phép hoạt động",
 )
 
+# 12 nhóm ngành chuẩn đã tách rõ ranh giới từ khóa chống giẫm chân
 SECTORS = [
     {
         "id": "ai_data",
@@ -56,15 +57,16 @@ SECTORS = [
         "vi_query": '(AI OR "trí tuệ nhân tạo" OR "dữ liệu" OR "data analyst" OR "data engineer") (tuyển OR "nhân lực" OR "việc làm" OR "sa thải" OR "lương") when:30d',
         "en_query": '("artificial intelligence" OR "AI" OR "data science" OR "data engineer" OR "machine learning") (hiring OR jobs OR layoffs OR "talent shortage" OR demand) when:30d',
         "vi_kw": [
-            "trí tuệ nhân tạo", "dữ liệu", "khoa học dữ liệu", "phân tích dữ liệu",
-            "học máy", "chatgpt", "openai", "gemini", "claude", "data analyst",
-            "data engineer", "ai engineer", "big data", "mô hình ngôn ngữ",
+            "trí tuệ nhân tạo", "khoa học dữ liệu", "phân tích dữ liệu", "kỹ sư dữ liệu",
+            "học máy", "mô hình ngôn ngữ", "chatgpt", "openai", "gemini", "claude",
+            "data analyst", "data engineer", "data scientist", "ai engineer", "big data",
+            "dữ liệu lớn", "tác nhân ai",
         ],
         "en_kw": [
             "artificial intelligence", "machine learning", "data science",
-            "data scientist", "data engineer", "data analyst", "analytics",
+            "data scientist", "data engineer", "data analyst", "data analytics",
             "llm", "genai", "generative ai", "openai", "anthropic", "chatgpt",
-            "deepmind", "ai agent", "ai model", "ai talent",
+            "deepmind", "ai agent", "ai model", "ai talent", "ai engineer",
         ],
         "abbr": ["AI", "ML", "BI", "LLM"],
     },
@@ -75,33 +77,36 @@ SECTORS = [
         "en_query": '("software engineer" OR "tech jobs" OR cybersecurity OR cloud OR developer) (hiring OR layoffs OR jobs OR recruiting OR cuts) when:30d',
         "vi_kw": [
             "công nghệ thông tin", "phần mềm", "lập trình", "lập trình viên",
-            "an ninh mạng", "điện toán đám mây", "kỹ sư phần mềm", "chuyển đổi số",
+            "an ninh mạng", "điện toán đám mây", "kỹ sư phần mềm", "hạ tầng số",
             "developer", "devops", "cybersecurity", "cloud", "startup công nghệ",
-            "fpt software", "kỹ sư it", "gia công phần mềm",
+            "fpt software", "kỹ sư it", "gia công phần mềm", "kiểm thử phần mềm",
         ],
         "en_kw": [
-            "software", "developer", "programmer", "coding", "software engineer",
+            "software", "software engineer", "developer", "programmer", "coding",
             "cybersecurity", "cloud computing", "aws", "azure", "devops", "saas",
             "big tech", "tech worker", "tech workers", "tech industry", "it jobs",
-            "tech layoffs", "tech hiring", "microsoft", "google", "amazon", "meta",
+            "tech layoffs", "tech hiring", "web developer", "it department",
         ],
         "abbr": ["IT", "SaaS", "CTO", "QA"],
     },
     {
         "id": "semiconductor_mfg",
         "name": "Bán dẫn & Sản xuất CNC",
-        "vi_query": '("bán dẫn" OR "vi mạch" OR "chip" OR "điện tử" OR "xe điện" OR "robot" OR "nhà máy") (tuyển OR "nhân lực" OR "việc làm" OR "mở rộng" OR "cắt giảm") when:30d',
-        "en_query": '(semiconductor OR chipmaker OR "EV" OR robotics OR manufacturing OR factory) (hiring OR jobs OR layoffs OR plant OR workforce OR shortage) when:30d',
+        "vi_query": '("bán dẫn" OR "vi mạch" OR "chip" OR "điện tử" OR "xe điện" OR "robot") (tuyển OR "nhân lực" OR "việc làm" OR "mở rộng" OR "cắt giảm") when:30d',
+        "en_query": '(semiconductor OR chipmaker OR "EV" OR robotics OR "auto plant" OR "advanced manufacturing") (hiring OR jobs OR layoffs OR workforce OR shortage) when:30d',
         "vi_kw": [
-            "bán dẫn", "vi mạch", "chip", "sản xuất", "nhà máy",
-            "công nghiệp công nghệ cao", "điện tử", "xe điện", "tự động hóa",
-            "robot", "vinfast", "samsung", "foxconn", "intel", "nvidia", "khu công nghiệp",
+            "bán dẫn", "vi mạch", "chip", "sản xuất công nghệ cao", "sản xuất điện tử",
+            "sản xuất chip", "sản xuất xe điện", "nhà máy bán dẫn", "nhà máy chip",
+            "nhà máy điện tử", "nhà máy ô tô", "công nghiệp công nghệ cao",
+            "linh kiện điện tử", "xe điện", "tự động hóa", "robot", "vinfast",
+            "samsung", "foxconn", "intel", "nvidia", "cơ khí chính xác",
         ],
         "en_kw": [
             "semiconductor", "chip", "chipmaker", "tsmc", "nvidia", "intel", "amd",
-            "micron", "factory", "manufacturing", "plant", "robotics", "robot",
-            "automation", "electric vehicle", "tesla", "industrial", "hardware",
-            "electronics", "foundry", "fab",
+            "micron", "chip factory", "semiconductor plant", "auto plant", "ev plant",
+            "smart factory", "advanced manufacturing", "electronics manufacturing",
+            "robotics", "robot", "automation", "electric vehicle", "tesla",
+            "hardware engineer", "foundry", "fab", "industrial automation",
         ],
         "abbr": ["EV", "IC", "OEM"],
     },
@@ -109,53 +114,57 @@ SECTORS = [
         "id": "finance_banking",
         "name": "Tài chính – Ngân hàng",
         "vi_query": '("ngân hàng" OR "tài chính" OR "fintech" OR "kế toán" OR "kiểm toán" OR "chứng khoán") (tuyển OR "nhân sự" OR "sa thải" OR "thưởng" OR "lương") when:30d',
-        "en_query": '(banking OR finance OR fintech OR accounting OR "Wall Street" OR "Goldman" OR JPMorgan) (hiring OR layoffs OR jobs OR bonus OR cuts) when:30d',
+        "en_query": '(banking OR finance OR fintech OR accounting OR "Wall Street" OR Goldman OR JPMorgan) (hiring OR layoffs OR jobs OR bonus OR cuts) when:30d',
         "vi_kw": [
             "ngân hàng", "tài chính", "fintech", "kế toán", "kiểm toán",
             "chứng khoán", "bảo hiểm", "quỹ đầu tư", "tín dụng", "ngân hàng số",
-            "thẩm định", "tư vấn tài chính",
+            "thẩm định giá", "tư vấn tài chính", "quản lý tài sản",
         ],
         "en_kw": [
             "bank", "banking", "finance", "financial", "fintech", "accounting",
             "accountant", "audit", "wall street", "goldman", "jpmorgan", "citigroup",
             "hsbc", "hedge fund", "insurance", "wealth management", "asset management",
-            "investment bank", "banker",
+            "investment bank", "banker", "private equity",
         ],
         "abbr": ["CFO", "CPA", "VC"],
     },
     {
         "id": "marketing_ecom",
         "name": "Marketing & TMĐT",
-        "vi_query": '(marketing OR "thương mại điện tử" OR "bán lẻ" OR "sales" OR "shopee" OR "tiktok shop") (tuyển OR "việc làm" OR "nhân sự" OR "sa thải" OR "tăng trưởng") when:30d',
+        "vi_query": '(marketing OR "thương mại điện tử" OR "bán lẻ" OR "shopee" OR "tiktok shop" OR "quảng cáo") (tuyển OR "việc làm" OR "nhân sự" OR "sa thải" OR "tăng trưởng") when:30d',
         "en_query": '(marketing OR "e-commerce" OR ecommerce OR retail OR advertising OR agency) (hiring OR layoffs OR jobs OR cuts OR workforce) when:30d',
         "vi_kw": [
             "marketing", "thương mại điện tử", "tmđt", "bán lẻ", "truyền thông",
-            "quảng cáo", "shopee", "tiktok", "lazada", "sales", "livestream",
-            "sáng tạo nội dung", "brand", "tiếp thị", "nhân viên bán hàng",
+            "quảng cáo", "shopee", "tiktok shop", "lazada", "livestream bán hàng",
+            "sáng tạo nội dung", "tiếp thị", "nhân viên bán hàng", "phòng kinh doanh",
+            "thương hiệu", "cửa hàng bán lẻ",
         ],
         "en_kw": [
             "marketing", "advertising", "ad agency", "ecommerce", "e-commerce",
-            "retail", "retailer", "retail jobs", "sales team", "media", "creator",
-            "content creator", "brand", "shopify", "tiktok shop",
+            "retail", "retailer", "retail jobs", "sales team", "sales manager",
+            "media agency", "content creator", "digital marketing", "shopify",
+            "tiktok shop",
         ],
         "abbr": ["PR", "SEO", "KOL", "FMCG"],
     },
     {
         "id": "logistics",
         "name": "Logistics & Chuỗi cung ứng",
-        "vi_query": '(logistics OR "chuỗi cung ứng" OR "xuất nhập khẩu" OR "cảng biển" OR "hàng không" OR "giao nhận") (tuyển OR "nhân lực" OR "việc làm" OR "mở rộng" OR "cắt giảm") when:30d',
-        "en_query": '(logistics OR "supply chain" OR shipping OR freight OR aviation OR airline OR warehouse) (hiring OR layoffs OR jobs OR workers OR expansion) when:30d',
+        "vi_query": '(logistics OR "chuỗi cung ứng" OR "xuất nhập khẩu" OR "cảng biển" OR "kho bãi" OR "giao nhận") (tuyển OR "nhân lực" OR "việc làm" OR "mở rộng" OR "cắt giảm") when:30d',
+        "en_query": '(logistics OR "supply chain" OR shipping OR freight OR "air cargo" OR warehouse) (hiring OR layoffs OR jobs OR workers OR expansion) when:30d',
         "vi_kw": [
-            "logistics", "chuỗi cung ứng", "xuất nhập khẩu", "cảng biển", "vận tải",
-            "kho bãi", "giao nhận", "hàng không", "chuyển phát", "shipper",
-            "tài xế", "container", "sân bay",
+            "logistics", "chuỗi cung ứng", "xuất nhập khẩu", "cảng biển",
+            "vận tải hàng hóa", "vận tải biển", "vận tải hàng không", "kho bãi",
+            "giao nhận", "chuyển phát", "shipper", "tài xế container", "tài xế xe tải",
+            "container", "thông quan", "hải quan",
         ],
         "en_kw": [
             "logistics", "supply chain", "shipping", "freight", "warehouse",
-            "delivery", "airline", "aviation", "airport", "cargo", "port",
-            "ups", "fedex", "dhl", "maersk", "trucking", "driver",
+            "air cargo", "cargo", "port worker", "port workers", "seaport",
+            "ups", "fedex", "dhl", "maersk", "trucking", "truck driver",
+            "last-mile delivery", "distribution center",
         ],
-        "abbr": ["XNK"],
+        "abbr": ["XNK", "3PL"],
     },
     {
         "id": "green_energy",
@@ -163,15 +172,16 @@ SECTORS = [
         "vi_query": '("năng lượng xanh" OR "năng lượng tái tạo" OR "điện gió" OR "điện mặt trời" OR "ESG" OR "carbon") (tuyển OR "nhân lực" OR "việc làm" OR "đầu tư" OR "dự án") when:30d',
         "en_query": '("clean energy" OR renewable OR solar OR "wind power" OR "green jobs" OR ESG OR sustainability) (hiring OR jobs OR layoffs OR investment OR boom) when:30d',
         "vi_kw": [
-            "năng lượng xanh", "năng lượng tái tạo", "điện gió", "điện mặt trời",
-            "điện hạt nhân", "tín chỉ carbon", "chuyển dịch xanh", "phát triển bền vững",
-            "pin lưu trữ", "hydrogen", "net zero", "kiểm kê khí nhà kính",
+            "năng lượng xanh", "năng lượng tái tạo", "năng lượng sạch", "điện gió",
+            "điện mặt trời", "điện hạt nhân", "tín chỉ carbon", "chuyển dịch xanh",
+            "phát triển bền vững", "pin lưu trữ", "hydrogen", "net zero",
+            "kiểm kê khí nhà kính", "việc làm xanh",
         ],
         "en_kw": [
             "clean energy", "renewable", "solar", "wind power", "green energy",
             "green jobs", "sustainability", "decarbonization", "battery plant",
             "hydrogen", "carbon credit", "climate tech", "nuclear energy",
-            "power grid", "net zero",
+            "power grid", "net zero", "energy transition",
         ],
         "abbr": ["ESG", "LNG"],
     },
@@ -183,11 +193,11 @@ SECTORS = [
         "vi_kw": [
             "y tế", "bệnh viện", "bác sĩ", "điều dưỡng", "dược phẩm", "dược sĩ",
             "công nghệ sinh học", "y khoa", "chăm sóc sức khỏe", "nha khoa",
-            "xét nghiệm", "phòng khám", "y tá",
+            "kỹ thuật viên xét nghiệm", "phòng khám", "y tá", "trình dược viên",
         ],
         "en_kw": [
             "healthcare", "hospital", "doctor", "nurse", "nursing", "medical",
-            "pharma", "pharmaceutical", "biotech", "biotechnology", "clinical",
+            "pharma", "pharmaceutical", "biotech", "biotechnology", "clinical trial",
             "health worker", "therapist", "radiologist", "life sciences",
         ],
         "abbr": [],
@@ -196,18 +206,79 @@ SECTORS = [
         "id": "tourism_hospitality",
         "name": "Du lịch, Khách sạn & F&B",
         "vi_query": '("du lịch" OR "khách sạn" OR "resort" OR "lữ hành" OR "nhà hàng" OR "F&B") (tuyển OR "nhân lực" OR "việc làm" OR "sa thải" OR "lương") when:30d',
-        "en_query": '(tourism OR hospitality OR hotel OR resort OR restaurant OR "travel industry") (hiring OR jobs OR layoffs OR shortage OR workers) when:30d',
+        "en_query": '(tourism OR hospitality OR hotel OR resort OR restaurant OR airline) (hiring OR jobs OR layoffs OR shortage OR workers) when:30d',
         "vi_kw": [
-            "du lịch", "du khách", "khách sạn", "resort", "lữ hành", "tour",
-            "hướng dẫn viên", "nhà hàng", "f&b", "pha chế", "đầu bếp",
-            "lưu trú", "dịch vụ ăn uống", "quán cà phê", "tiếp viên",
+            "du lịch", "du khách", "khách sạn", "resort", "lữ hành", "hướng dẫn viên",
+            "nhà hàng", "f&b", "pha chế", "đầu bếp", "lưu trú", "dịch vụ ăn uống",
+            "quán cà phê", "chuỗi cà phê", "tiếp viên hàng không", "hãng bay",
+            "bếp trưởng", "lễ tân",
         ],
         "en_kw": [
             "tourism", "tourist", "hospitality", "hotel", "hotels", "resort",
             "travel industry", "restaurant", "restaurants", "chef", "waiter",
-            "barista", "food service", "cruise", "booking", "lodging",
+            "barista", "food service", "cruise", "lodging", "airline", "airlines",
+            "flight attendant", "cabin crew", "tour operator",
         ],
         "abbr": ["F&B", "OTA"],
+    },
+    {
+        "id": "real_estate_construction",
+        "name": "Bất động sản & Xây dựng",
+        "vi_query": '("bất động sản" OR "xây dựng" OR "nhà thầu" OR "môi giới" OR "kiến trúc sư" OR "kỹ sư xây dựng") (tuyển OR "nhân sự" OR "việc làm" OR "sa thải" OR "lương") when:30d',
+        "en_query": '("real estate" OR construction OR "homebuilder" OR architect OR "civil engineer") (hiring OR jobs OR layoffs OR shortage OR workers) when:30d',
+        "vi_kw": [
+            "bất động sản", "địa ốc", "xây dựng", "kỹ sư xây dựng", "kiến trúc sư",
+            "nhà thầu", "công trình", "công trường", "môi giới bất động sản",
+            "môi giới nhà đất", "dự án nhà ở", "chung cư", "vật liệu xây dựng",
+            "xi măng", "đầu tư công", "khu công nghiệp", "hạ tầng giao thông",
+            "thiết kế nội thất", "khu đô thị",
+        ],
+        "en_kw": [
+            "real estate", "construction", "construction worker", "construction workers",
+            "property market", "housing market", "homebuilder", "builder", "architect",
+            "civil engineer", "contractor", "infrastructure project", "commercial property",
+            "realtor", "realty", "building site", "mortgage broker",
+        ],
+        "abbr": ["BĐS", "REIT"],
+    },
+    {
+        "id": "education_training",
+        "name": "Giáo dục & Đào tạo",
+        "vi_query": '("giáo viên" OR "giảng viên" OR "trường học" OR "đại học" OR "edtech" OR "đào tạo nghề") (tuyển OR "nhân lực" OR "việc làm" OR "thiếu" OR "lương") when:30d',
+        "en_query": '(teacher OR teachers OR professor OR "higher education" OR "education sector" OR edtech) (hiring OR jobs OR layoffs OR shortage OR salary) when:30d',
+        "vi_kw": [
+            "giáo viên", "giảng viên", "trường học", "đại học", "mầm non",
+            "trung học", "phổ thông", "sư phạm", "gia sư", "trung tâm ngoại ngữ",
+            "đào tạo nghề", "dạy nghề", "edtech", "nhân lực giáo dục",
+            "nhà giáo", "tiền lương giáo viên",
+        ],
+        "en_kw": [
+            "teacher", "teachers", "professor", "faculty", "school district",
+            "higher education", "education sector", "university hiring",
+            "university layoffs", "college faculty", "edtech", "tutoring",
+            "k-12", "educator", "educators", "academic jobs", "vocational training",
+        ],
+        "abbr": [],
+    },
+    {
+        "id": "textile_agri",
+        "name": "Dệt may, Da giày & Nông nghiệp",
+        "vi_query": '("dệt may" OR "da giày" OR "nông nghiệp" OR "thủy sản" OR "chế biến gỗ" OR "nông sản") (tuyển OR "công nhân" OR "nhân lực" OR "việc làm" OR "cắt giảm") when:30d',
+        "en_query": '(textile OR garment OR apparel OR footwear OR agriculture OR farming OR "food processing") (hiring OR jobs OR layoffs OR workers OR shortage) when:30d',
+        "vi_kw": [
+            "dệt may", "may mặc", "công nhân may", "nhà máy may", "nhà máy dệt",
+            "da giày", "giày da", "nông nghiệp", "nông sản", "nông nghiệp công nghệ cao",
+            "thủy sản", "chế biến thủy sản", "lâm nghiệp", "chế biến gỗ", "chăn nuôi",
+            "trồng trọt", "xuất khẩu gạo", "xuất khẩu cà phê", "trồng cà phê",
+            "ngành cà phê", "cao su", "chế biến thực phẩm", "đơn hàng dệt may",
+        ],
+        "en_kw": [
+            "textile", "textiles", "garment", "garments", "apparel", "footwear",
+            "agriculture", "agritech", "farming", "farmworker", "farm workers",
+            "food processing", "seafood", "fisheries", "forestry", "livestock",
+            "dairy", "rice export", "coffee export", "agricultural worker",
+        ],
+        "abbr": [],
     },
 ]
 
@@ -300,17 +371,20 @@ CORE_POS = {
     "tuyển dụng ồ ạt": 3.0, "thiếu hụt nhân lực": 3.0, "khát nhân lực": 3.0,
     "cơn khát nhân lực": 3.0, "bùng nổ tuyển dụng": 3.0, "mở rộng tuyển dụng": 3.0,
     "tuyển hàng nghìn": 3.0, "tuyển hàng trăm": 3.0, "săn đón nhân tài": 3.0,
-    "tăng lương": 2.5, "tăng thưởng": 2.5, "thưởng tết cao": 2.5, "lương nghìn đô": 2.5,
-    "tuyển dụng": 2.0, "tuyển thêm": 2.0, "tuyển nhân sự": 2.0, "tuyển kỹ sư": 2.0,
-    "tạo việc làm": 2.0, "việc làm mới": 2.0, "cơ hội việc làm": 2.0,
-    "nhu cầu tuyển dụng": 2.5, "nhu cầu nhân lực": 2.0, "thiếu nhân lực": 2.5,
-    "nhân lực chất lượng cao": 2.0, "thu nhập hấp dẫn": 2.0, "thu nhập cao": 2.0,
-    "đãi ngộ tốt": 2.0, "hút nhân tài": 2.0, "mở rộng sản xuất": 2.0,
+    "tuyển công nhân": 2.5, "thiếu lao động": 2.5, "thiếu công nhân": 2.5,
+    "thiếu giáo viên": 2.5, "thiếu bác sĩ": 2.5, "thiếu điều dưỡng": 2.5,
+    "thiếu thợ": 2.0, "tăng lương": 2.5, "tăng thưởng": 2.5, "thưởng tết cao": 2.5,
+    "lương nghìn đô": 2.5, "tuyển dụng": 2.0, "tuyển thêm": 2.0, "tuyển nhân sự": 2.0,
+    "tuyển kỹ sư": 2.0, "tuyển giáo viên": 2.2, "tạo việc làm": 2.0, "việc làm mới": 2.0,
+    "cơ hội việc làm": 2.0, "nhu cầu tuyển dụng": 2.5, "nhu cầu nhân lực": 2.0,
+    "thiếu nhân lực": 2.5, "nhân lực chất lượng cao": 2.0, "thu nhập hấp dẫn": 2.0,
+    "thu nhập cao": 2.0, "đãi ngộ tốt": 2.0, "hút nhân tài": 2.0, "mở rộng sản xuất": 2.0,
     "mở nhà máy": 2.0, "xây nhà máy": 2.0, "mở rộng quy mô": 2.0,
     "lương tăng": 2.5, "tuyển gấp": 2.0, "được săn đón": 2.0,
 
     "talent shortage": 3.0, "skills shortage": 3.0, "worker shortage": 3.0,
-    "labor shortage": 3.0, "hiring surge": 3.0, "hiring spree": 3.0,
+    "labor shortage": 3.0, "teacher shortage": 2.5, "nurse shortage": 2.5,
+    "nursing shortage": 2.5, "hiring surge": 3.0, "hiring spree": 3.0,
     "hiring boom": 3.0, "mass hiring": 3.0, "record hiring": 3.0,
     "thousands of jobs": 3.0, "job boom": 3.0, "salary hike": 3.0,
     "pay raise": 2.5, "raises pay": 2.5, "record bonus": 2.5, "big bonus": 2.5,
@@ -330,9 +404,9 @@ CORE_NEG = {
     "mất việc làm": 3.0, "nguy cơ mất việc": 2.5, "đóng cửa nhà máy": 3.0,
     "thất nghiệp tăng": 3.0, "nghỉ việc hàng loạt": 3.0, "tinh giản biên chế": 2.5,
     "thay thế con người": 2.5, "nợ lương": 2.5, "phá sản": 2.5, "giải thể": 2.5,
-    "sa thải": 2.2, "cắt giảm": 1.8, "mất việc": 2.5, "thất nghiệp": 2.2,
-    "chấm dứt hợp đồng": 2.5, "giảm lương": 2.5, "lương giảm": 2.5,
-    "cắt thưởng": 2.5, "chậm lương": 2.0, "khó xin việc": 2.5,
+    "thiếu đơn hàng": 2.5, "cắt giảm giờ làm": 2.5, "sa thải": 2.2, "cắt giảm": 1.8,
+    "mất việc": 2.5, "thất nghiệp": 2.2, "chấm dứt hợp đồng": 2.5, "giảm lương": 2.5,
+    "lương giảm": 2.5, "cắt thưởng": 2.5, "chậm lương": 2.0, "khó xin việc": 2.5,
     "thu hẹp sản xuất": 2.5, "dư thừa nhân lực": 2.0, "cắt giảm chi phí nhân sự": 2.5,
 
     "mass layoffs": 3.0, "massive layoffs": 3.0, "lay off": 2.5, "lays off": 2.5,
@@ -846,7 +920,7 @@ def quadrant_label(global_score, vn_score):
 
 def main():
     t0 = time.time()
-    print(f"1. Đang quét song song {len(FEED_CONFIGS)} nguồn RSS (khung {WINDOW_DAYS} ngày)...")
+    print(f"1. Đang quét song song {len(FEED_CONFIGS)} nguồn RSS cho {len(SECTORS)} ngành (khung {WINDOW_DAYS} ngày)...")
 
     raw_items = []
     ok_feeds = 0
@@ -877,7 +951,7 @@ def main():
     articles.sort(key=lambda x: x.get("sort_ts", ""), reverse=True)
     print(f"   OK: {ok_feeds}/{len(FEED_CONFIGS)} nguồn | {len(articles)} bài duy nhất trong {WINDOW_DAYS} ngày.")
 
-    # Đọc nội dung bài trực tiếp để chấm điểm chuẩn hơn (không hiển thị ra giao diện)
+    # Đọc nội dung bài trực tiếp để chấm điểm chuẩn hơn (không hiển thị ra báo cáo)
     candidates = []
     for a in articles:
         sid = classify_sector_with_content(a["title"], a["rss_summary"], a["region"], a["sector_hint"])
@@ -907,7 +981,6 @@ def main():
                 except Exception:
                     pass
 
-    # Phân loại & chấm điểm
     bucket = {s["id"]: {"vn": Counter(), "global": Counter()} for s in SECTORS}
     evidence_pool = {s["id"]: {"vn": [], "global": []} for s in SECTORS}
     vn_sec_vol = Counter()
@@ -1038,6 +1111,7 @@ def main():
     output = {
         "updated_at": datetime.now(timezone.utc).strftime("%Y-%m-%d %H:%M UTC"),
         "window_days": WINDOW_DAYS,
+        "sectors_count": len(SECTORS),
         "feeds_total": len(FEED_CONFIGS),
         "feeds_ok": ok_feeds,
         "feeds_failed": failed_feeds,
@@ -1070,7 +1144,7 @@ def main():
 
     print(
         f"HOÀN TẤT sau {output['runtime_sec']}s! Quét {len(articles)} bài trong {WINDOW_DAYS} ngày "
-        f"(VN: {len(vn_all)} | Thế giới: {len(gl_all)}) | "
+        f"(VN: {len(vn_all)} | Thế giới: {len(gl_all)}) | {len(SECTORS)} ngành | "
         f"Top ngành: {sectors_summary[0]['name'] if sectors_summary else '--'}"
     )
 
