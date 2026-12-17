@@ -32,6 +32,8 @@
     * { box-sizing: border-box; }
     html, body {
       width: 100%;
+      max-width: 100%;
+      overflow-x: hidden;
       margin: 0;
       padding: 0;
       background: var(--bg);
@@ -44,30 +46,28 @@
     .widget {
       width: 100%;
       max-width: none;
+      overflow-x: hidden;
       margin: 0;
       background: #ffffff;
       border: none;
       border-radius: 0;
-      padding: 18px clamp(14px, 2.4vw, 32px) 16px;
+      padding: 16px clamp(12px, 2.2vw, 28px) 16px;
     }
 
-    /* Chế độ kéo giãn full chiều cao khi mở trực tiếp hoặc bật fullscreen */
+    /* Kéo giãn chiều cao khi mở trực tiếp hoặc bật fullscreen */
     html.is-full body,
     html.is-full .widget {
       min-height: 100vh;
     }
-    html.is-full .widget,
-    html.is-full .panel.active,
-    html.is-full .box {
+    html.is-full .widget {
       display: flex;
       flex-direction: column;
     }
-    html.is-full .panel.active { flex: 1; }
-    html.is-full .charts-grid { flex: 1; min-height: 420px; }
-    html.is-full .chart-wrap {
+    html.is-full .panel.active {
+      display: flex;
+      flex-direction: column;
       flex: 1;
-      height: clamp(420px, 58vh, 720px);
-      min-height: 400px;
+      min-width: 0;
     }
     html.is-full .foot { margin-top: auto; }
 
@@ -76,32 +76,26 @@
       display: flex;
       justify-content: space-between;
       align-items: center;
-      gap: 12px;
+      gap: 10px 12px;
       flex-wrap: wrap;
-      padding-bottom: 14px;
+      padding-bottom: 12px;
       border-bottom: 1px solid #f1f5f9;
     }
-    .brand-title {
-      display: flex;
-      align-items: center;
-      gap: 9px;
-      flex-wrap: wrap;
-    }
     .brand-title h1 {
-      font-size: 18px;
+      font-size: clamp(16px, 2vw, 18px);
       font-weight: 800;
       margin: 0;
       letter-spacing: -0.015em;
     }
     .meta-inline {
-      font-size: 11.8px;
+      font-size: 11.5px;
       color: var(--muted);
       margin-top: 2px;
     }
     .top-actions {
       display: flex;
       align-items: center;
-      gap: 8px;
+      gap: 6px;
       flex-wrap: wrap;
     }
     .tabs {
@@ -116,9 +110,9 @@
       background: transparent;
       color: #475569;
       font-family: inherit;
-      font-size: 12.2px;
+      font-size: 12px;
       font-weight: 600;
-      padding: 6px 12px;
+      padding: 6px 11px;
       border-radius: 8px;
       cursor: pointer;
       white-space: nowrap;
@@ -135,7 +129,7 @@
       background: #fff;
       color: #334155;
       font-family: inherit;
-      font-size: 12px;
+      font-size: 11.8px;
       font-weight: 600;
       padding: 6px 10px;
       border-radius: 9px;
@@ -158,7 +152,7 @@
       vertical-align: middle;
     }
 
-    /* Collapsible Compact Guide */
+    /* Collapsible Guide */
     .guide-drawer {
       display: none;
       margin-top: 12px;
@@ -173,11 +167,11 @@
     .guide-drawer.open { display: block; }
     .guide-row {
       display: grid;
-      grid-template-columns: 1fr 1.15fr 1.35fr;
+      grid-template-columns: minmax(0, 1fr) minmax(0, 1.15fr) minmax(0, 1.35fr);
       gap: 14px;
       align-items: start;
     }
-    @media (max-width: 820px) { .guide-row { grid-template-columns: 1fr; gap: 10px; } }
+    @media (max-width: 820px) { .guide-row { grid-template-columns: minmax(0, 1fr); gap: 10px; } }
     .guide-col-title {
       font-size: 11px;
       font-weight: 700;
@@ -239,23 +233,23 @@
     .qm-neg { background: var(--neg-bg); border-color: #fecdd3; color: #9f1239; }
 
     /* Tab Panels */
-    .panel { display: none; margin-top: 14px; }
+    .panel { display: none; margin-top: 14px; min-width: 0; }
     .panel.active { display: block; }
 
     /* KPI Strip */
     .kpi-grid {
       display: grid;
-      grid-template-columns: repeat(4, 1fr);
-      gap: 12px;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: 10px;
     }
-    @media (max-width: 780px) { .kpi-grid { grid-template-columns: repeat(2, 1fr); } }
-    @media (max-width: 440px) { .kpi-grid { grid-template-columns: 1fr; } }
+    @media (max-width: 780px) { .kpi-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+    @media (max-width: 420px) { .kpi-grid { grid-template-columns: minmax(0, 1fr); } }
     .kpi {
       min-width: 0;
       background: var(--soft);
       border: 1px solid #eef2f7;
       border-radius: 12px;
-      padding: 13px 16px;
+      padding: 12px 14px;
     }
     .kpi-label {
       font-size: 10.5px;
@@ -266,7 +260,7 @@
       margin-bottom: 4px;
     }
     .kpi-val {
-      font-size: 24px;
+      font-size: 22px;
       font-weight: 800;
       letter-spacing: -0.02em;
       line-height: 1.2;
@@ -274,9 +268,9 @@
       overflow: hidden;
       text-overflow: ellipsis;
     }
-    .kpi-val.sm-text { font-size: 17px; padding-top: 5px; }
+    .kpi-val.sm-text { font-size: 16px; padding-top: 4px; }
     .kpi-sub {
-      font-size: 11.4px;
+      font-size: 11.2px;
       color: var(--muted);
       margin-top: 4px;
       white-space: nowrap;
@@ -287,18 +281,18 @@
     .c-neg { color: var(--neg); }
     .c-gl { color: var(--global); }
 
-    /* Compact Insight Chip Bar */
+    /* Signal Chip Bar */
     .signal-strip {
       display: flex;
       flex-wrap: wrap;
       align-items: center;
-      gap: 8px 18px;
+      gap: 8px 16px;
       margin-top: 12px;
-      padding: 10px 14px;
+      padding: 9px 12px;
       border-radius: 10px;
       border: 1px solid #eef2f7;
       background: #fcfdff;
-      font-size: 12px;
+      font-size: 11.8px;
     }
     .sig-group {
       display: flex;
@@ -317,7 +311,7 @@
     .sig-chip {
       border: none;
       font-family: inherit;
-      font-size: 11.3px;
+      font-size: 11.2px;
       font-weight: 600;
       padding: 3px 9px;
       border-radius: 999px;
@@ -328,26 +322,28 @@
     .sig-chip.neg { background: var(--neg-bg); color: var(--neg); }
     .sig-chip.local { background: var(--local-bg); color: var(--local); }
 
-    /* Charts */
+    /* Charts Grid — dùng minmax(0, ...) để chống tràn ngang khi co màn hình */
     .charts-grid {
       display: grid;
-      grid-template-columns: 1.15fr 1fr;
+      grid-template-columns: minmax(0, 1.12fr) minmax(0, 1fr);
       gap: 14px;
       margin-top: 12px;
+      width: 100%;
     }
-    @media (max-width: 840px) { .charts-grid { grid-template-columns: 1fr; } }
     .box {
       min-width: 0;
+      max-width: 100%;
+      overflow: hidden;
       border: 1px solid var(--border);
       border-radius: 12px;
-      padding: 14px 16px 12px;
+      padding: 14px 14px 12px;
       background: #fff;
     }
     .box-head {
       display: flex;
       justify-content: space-between;
       align-items: baseline;
-      gap: 8px;
+      gap: 6px 10px;
       margin-bottom: 10px;
       flex-wrap: wrap;
     }
@@ -357,16 +353,53 @@
       margin: 0;
     }
     .box-note {
-      font-size: 11.2px;
+      font-size: 11px;
       color: var(--muted);
     }
-    .chart-wrap { position: relative; height: 430px; width: 100%; }
-    @media (max-width: 840px) {
-      .chart-wrap,
-      html.is-full .chart-wrap {
-        flex: none;
-        height: 360px;
-        min-height: 340px;
+
+    .chart-wrap {
+      position: relative;
+      width: 100%;
+      max-width: 100%;
+      min-width: 0;
+      overflow: hidden;
+    }
+    .chart-wrap canvas {
+      display: block;
+      max-width: 100%;
+    }
+    .matrix-wrap,
+    .bar-wrap {
+      height: 430px;
+    }
+    html.is-full .matrix-wrap,
+    html.is-full .bar-wrap {
+      height: clamp(420px, 56vh, 650px);
+    }
+
+    /* Chuyển sang 1 cột sớm hơn để mỗi biểu đồ luôn đủ rộng */
+    @media (max-width: 1024px) {
+      .charts-grid {
+        grid-template-columns: minmax(0, 1fr);
+      }
+      .matrix-wrap,
+      html.is-full .matrix-wrap {
+        height: 380px;
+      }
+      .bar-wrap,
+      html.is-full .bar-wrap {
+        height: 450px;
+      }
+    }
+    @media (max-width: 540px) {
+      .box { padding: 12px 10px 10px; }
+      .matrix-wrap,
+      html.is-full .matrix-wrap {
+        height: 340px;
+      }
+      .bar-wrap,
+      html.is-full .bar-wrap {
+        height: 470px;
       }
     }
 
@@ -383,15 +416,16 @@
       overflow-x: auto;
       border: 1px solid var(--border);
       border-radius: 12px;
+      -webkit-overflow-scrolling: touch;
     }
     table {
       width: 100%;
       border-collapse: collapse;
-      font-size: 12.8px;
+      font-size: 12.6px;
     }
     th {
       text-align: left;
-      padding: 11px 12px;
+      padding: 11px 11px;
       background: var(--soft);
       color: #475569;
       font-size: 10.8px;
@@ -402,7 +436,7 @@
       white-space: nowrap;
     }
     td {
-      padding: 11px 12px;
+      padding: 10px 11px;
       border-bottom: 1px solid #f1f5f9;
       vertical-align: middle;
       white-space: nowrap;
@@ -437,12 +471,12 @@
     .q-local_strength { background: var(--local-bg); color: var(--local); }
     .q-caution { background: var(--neg-bg); color: var(--neg); }
 
-    .pot-cell { display: flex; align-items: center; gap: 8px; min-width: 120px; }
+    .pot-cell { display: flex; align-items: center; gap: 8px; min-width: 118px; }
     .pot-track { flex: 1; height: 6px; background: #e2e8f0; border-radius: 999px; overflow: hidden; }
     .pot-fill { height: 100%; background: linear-gradient(90deg, #2563eb, #10b981); border-radius: 999px; }
 
     .score-mini { display: flex; align-items: center; gap: 8px; }
-    .s-bar { width: 54px; height: 5px; border-radius: 999px; background: #e2e8f0; overflow: hidden; display: flex; }
+    .s-bar { width: 52px; height: 5px; border-radius: 999px; background: #e2e8f0; overflow: hidden; display: flex; }
     .s-bar .p { background: #10b981; }
     .s-bar .n { background: #e2e8f0; }
     .s-bar .d { background: #f43f5e; }
@@ -499,10 +533,10 @@
 
     .news-cols {
       display: grid;
-      grid-template-columns: 1fr 1fr;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
       gap: 14px;
     }
-    @media (max-width: 760px) { .news-cols { grid-template-columns: 1fr; } }
+    @media (max-width: 760px) { .news-cols { grid-template-columns: minmax(0, 1fr); } }
     .news-box {
       min-width: 0;
       border: 1px solid var(--border);
@@ -541,6 +575,7 @@
       font-size: 13px;
       font-weight: 600;
       line-height: 1.44;
+      overflow-wrap: break-word;
     }
     .news-link:hover { color: var(--global); text-decoration: underline; }
     .news-meta {
@@ -583,6 +618,7 @@
       font-size: 11.8px;
       line-height: 1.48;
       color: #475569;
+      overflow-wrap: break-word;
     }
     .snip-body.open { display: block; }
     .kw-row { display: flex; flex-wrap: wrap; gap: 4px; margin-top: 5px; }
@@ -603,7 +639,7 @@
     .more-btn:hover { background: #e2e8f0; }
     .empty { padding: 20px 12px; text-align: center; font-size: 12.5px; color: var(--muted); }
 
-    /* Compact Footer */
+    /* Footer */
     .foot {
       margin-top: 14px;
       padding-top: 10px;
@@ -620,7 +656,7 @@
 </head>
 <body>
   <div class="widget" id="widget-root">
-    <!-- Compact Header & Tabs -->
+    <!-- Header & Tabs -->
     <header class="topbar">
       <div>
         <div class="brand-title">
@@ -716,14 +752,14 @@
             <h2>Ma trận Tiềm năng</h2>
             <span class="box-note">Kích thước = lượng tin • Bấm bóng xem bài</span>
           </div>
-          <div class="chart-wrap"><canvas id="matrixChart"></canvas></div>
+          <div class="chart-wrap matrix-wrap" id="matrix-wrap"><canvas id="matrixChart"></canvas></div>
         </div>
         <div class="box">
           <div class="box-head">
             <h2>So sánh TG vs VN</h2>
             <span class="box-note">Điểm làm mượt (−100 → +100)</span>
           </div>
-          <div class="chart-wrap"><canvas id="compareBarChart"></canvas></div>
+          <div class="chart-wrap bar-wrap" id="bar-wrap"><canvas id="compareBarChart"></canvas></div>
         </div>
       </div>
     </section>
@@ -804,6 +840,10 @@
 
     let sectorsData = [];
     let evidenceData = [];
+    let matrixChartInst = null;
+    let barChartInst = null;
+    let resizeTimer = null;
+
     let currentTab = "overview";
     let selectedSector = "all";
     let selectedSent = "all";
@@ -826,6 +866,22 @@
       education_training: "Giáo dục",
       textile_agri: "Dệt may & Nông"
     };
+
+    const TINY_NAMES = {
+      ai_data: "AI & Data",
+      software_it: "CNTT",
+      semiconductor_mfg: "Bán dẫn",
+      finance_banking: "Tài chính",
+      marketing_ecom: "MKT/TMĐT",
+      logistics: "Logistics",
+      green_energy: "NL xanh",
+      healthcare: "Y tế",
+      tourism_hospitality: "Du lịch",
+      real_estate_construction: "BĐS & XD",
+      education_training: "Giáo dục",
+      textile_agri: "Dệt may"
+    };
+
     const SHORT_QUAD = {
       aligned_growth: "Đồng pha",
       wave_coming: "Sóng về VN",
@@ -865,6 +921,62 @@
       } catch (_) {}
     }
 
+    function labelFor(sec, isTiny) {
+      const map = isTiny ? TINY_NAMES : SHORT_NAMES;
+      return map[sec.id] || sec.name.split(" & ")[0].split(" – ")[0];
+    }
+
+    function bubbleRadius(total, wrapWidth) {
+      const scale = wrapWidth < 430 ? 0.72 : (wrapWidth < 560 ? 0.88 : 1.0);
+      return Math.max(5.5, Math.min(18, Math.sqrt(Math.max(0, total)) * 1.1 * scale));
+    }
+
+    function syncChartsResponsive() {
+      if (currentTab !== "overview") return;
+
+      const mWrap = document.getElementById("matrix-wrap");
+      const bWrap = document.getElementById("bar-wrap");
+      const mw = mWrap ? mWrap.clientWidth : 0;
+      const bw = bWrap ? bWrap.clientWidth : 0;
+
+      if (matrixChartInst && mw > 0) {
+        const mCompact = mw < 430;
+        const ds = matrixChartInst.data.datasets[0].data;
+        ds.forEach(p => {
+          p.r = bubbleRadius(p.total, mw);
+          p.drawName = labelFor({ id: p.sectorId, name: p.name }, mCompact);
+        });
+        matrixChartInst.options.scales.x.ticks.maxTicksLimit = mCompact ? 5 : 7;
+        matrixChartInst.options.scales.x.ticks.font.size = mCompact ? 10 : 11;
+        matrixChartInst.options.scales.y.ticks.maxTicksLimit = mCompact ? 5 : 7;
+        matrixChartInst.options.scales.y.ticks.font.size = mCompact ? 10 : 11;
+        matrixChartInst.options.scales.x.title.font.size = mCompact ? 10.5 : 11.5;
+        matrixChartInst.options.scales.y.title.font.size = mCompact ? 10.5 : 11.5;
+        matrixChartInst.resize();
+        matrixChartInst.update("none");
+      }
+
+      if (barChartInst && bw > 0) {
+        const bCompact = bw < 500;
+        barChartInst.data.labels = sectorsData.map(s => labelFor(s, bCompact));
+        barChartInst.options.scales.y.ticks.font.size = bCompact ? 10.5 : 11.5;
+        barChartInst.options.scales.y.ticks.padding = bCompact ? 4 : 6;
+        barChartInst.options.scales.x.ticks.font.size = bCompact ? 10 : 11;
+        barChartInst.options.scales.x.ticks.maxTicksLimit = bCompact ? 5 : 9;
+        barChartInst.options.scales.x.ticks.stepSize = bCompact ? 40 : 20;
+        barChartInst.options.plugins.legend.labels.font.size = bCompact ? 11 : 11.5;
+        barChartInst.resize();
+        barChartInst.update("none");
+      }
+
+      setTimeout(sendHeight, 50);
+    }
+
+    function scheduleChartSync() {
+      clearTimeout(resizeTimer);
+      resizeTimer = setTimeout(syncChartsResponsive, 70);
+    }
+
     function syncFullMode() {
       let isTop = false;
       try { isTop = (window.self === window.top); } catch (_) { isTop = false; }
@@ -872,7 +984,7 @@
       document.documentElement.classList.toggle("is-full", isFull);
       const fsBtn = document.getElementById("fs-btn");
       if (fsBtn) fsBtn.textContent = document.fullscreenElement ? "✕ Thu nhỏ" : "⛶ Xem full";
-      setTimeout(() => { window.dispatchEvent(new Event("resize")); }, 100);
+      scheduleChartSync();
     }
 
     function switchTab(tab) {
@@ -883,7 +995,10 @@
       document.querySelectorAll(".panel").forEach(p => {
         p.classList.toggle("active", p.id === "panel-" + tab);
       });
-      setTimeout(sendHeight, 40);
+      if (tab === "overview") {
+        requestAnimationFrame(syncChartsResponsive);
+      }
+      setTimeout(sendHeight, 50);
     }
 
     function openSectorArticles(sid) {
@@ -902,6 +1017,7 @@
         const { ctx, chartArea: { left, right, top, bottom }, scales: { x, y } } = chart;
         const cx = Math.min(right, Math.max(left, x.getPixelForValue(10)));
         const cy = Math.min(bottom, Math.max(top, y.getPixelForValue(10)));
+        const compact = (right - left) < 320;
 
         ctx.save();
         ctx.fillStyle = "rgba(16, 185, 129, 0.055)";
@@ -922,61 +1038,101 @@
         ctx.stroke();
         ctx.setLineDash([]);
 
-        ctx.font = '700 10.5px "Be Vietnam Pro", system-ui, sans-serif';
+        ctx.font = `700 ${compact ? 9 : 10.5}px "Be Vietnam Pro", system-ui, sans-serif`;
         ctx.textAlign = "right";
         ctx.fillStyle = "#047857";
-        ctx.fillText("Đồng pha ↗", right - 8, top + 15);
+        ctx.fillText(compact ? "Đồng pha ↗" : "Đồng pha ↗", right - 6, top + 13);
         ctx.fillStyle = "#6d28d9";
-        ctx.fillText("Sóng về VN ↘", right - 8, bottom - 7);
+        ctx.fillText(compact ? "Sóng VN ↘" : "Sóng về VN ↘", right - 6, bottom - 6);
         ctx.textAlign = "left";
         ctx.fillStyle = "#b45309";
-        ctx.fillText("↖ Bản địa VN", left + 8, top + 15);
+        ctx.fillText(compact ? "↖ Bản địa" : "↖ Bản địa VN", left + 6, top + 13);
         ctx.fillStyle = "#be123c";
-        ctx.fillText("↙ Cẩn trọng", left + 8, bottom - 7);
+        ctx.fillText("↙ Cẩn trọng", left + 6, bottom - 6);
         ctx.restore();
       },
       afterDatasetsDraw(chart) {
-        const { ctx, chartArea: { top, bottom } } = chart;
+        const { ctx, chartArea: { left, right, top, bottom } } = chart;
         const meta = chart.getDatasetMeta(0);
         const dataset = chart.data.datasets[0].data;
+        const cw = right - left;
+        const fontSize = cw < 290 ? 8.5 : (cw < 400 ? 9.2 : 10);
         const placed = [];
 
         ctx.save();
-        ctx.font = '600 10px "Be Vietnam Pro", system-ui, sans-serif';
+        ctx.font = `600 ${fontSize}px "Be Vietnam Pro", system-ui, sans-serif`;
         ctx.textAlign = "center";
+        ctx.textBaseline = "alphabetic";
+
         meta.data.forEach((pt, i) => {
           const item = dataset[i];
           if (!item) return;
-          let ly = pt.y - (item.r + 5);
-          if (ly < top + 14) ly = pt.y + item.r + 12;
-          for (let step = 0; step < 3; step++) {
-            if (!placed.some(p => Math.abs(p.x - pt.x) < 60 && Math.abs(p.y - ly) < 12)) break;
-            ly = step % 2 === 0
-              ? Math.min(bottom - 6, pt.y + item.r + 12 + step * 5)
-              : Math.max(top + 14, pt.y - item.r - 14 - step * 4);
+          const text = item.drawName || item.shortName;
+          const tw = ctx.measureText(text).width;
+
+          const candidates = [
+            { x: pt.x, y: pt.y - item.r - 4 },
+            { x: pt.x, y: pt.y + item.r + fontSize + 2 },
+            { x: pt.x + item.r + tw / 2 + 4, y: pt.y + fontSize / 3 },
+            { x: pt.x - item.r - tw / 2 - 4, y: pt.y + fontSize / 3 },
+            { x: pt.x, y: pt.y - item.r - fontSize - 7 },
+            { x: pt.x, y: pt.y + item.r + fontSize * 2 + 4 }
+          ];
+
+          let bestX = pt.x;
+          let bestY = pt.y - item.r - 4;
+          let picked = false;
+
+          for (const cand of candidates) {
+            const cx = Math.max(left + tw / 2 + 3, Math.min(right - tw / 2 - 3, cand.x));
+            const cy = Math.max(top + fontSize + 15, Math.min(bottom - 16, cand.y));
+            const box = { x1: cx - tw / 2 - 2, y1: cy - fontSize, x2: cx + tw / 2 + 2, y2: cy + 2 };
+            const collides = placed.some(b => !(box.x2 < b.x1 || box.x1 > b.x2 || box.y2 < b.y1 || box.y1 > b.y2));
+            if (!collides) {
+              bestX = cx;
+              bestY = cy;
+              placed.push(box);
+              picked = true;
+              break;
+            }
           }
-          placed.push({ x: pt.x, y: ly });
+
+          if (!picked) {
+            bestX = Math.max(left + tw / 2 + 3, Math.min(right - tw / 2 - 3, candidates[0].x));
+            bestY = Math.max(top + fontSize + 15, Math.min(bottom - 16, candidates[0].y));
+            placed.push({ x1: bestX - tw / 2 - 2, y1: bestY - fontSize, x2: bestX + tw / 2 + 2, y2: bestY + 2 });
+          }
+
           ctx.lineWidth = 3;
           ctx.strokeStyle = "rgba(255,255,255,0.95)";
-          ctx.strokeText(item.shortName, pt.x, ly);
+          ctx.strokeText(text, bestX, bestY);
           ctx.fillStyle = "#0f172a";
-          ctx.fillText(item.shortName, pt.x, ly);
+          ctx.fillText(text, bestX, bestY);
         });
+
         ctx.restore();
       }
     };
 
     function drawCharts(sectors) {
       if (!sectors.length) return;
+      if (matrixChartInst) { matrixChartInst.destroy(); matrixChartInst = null; }
+      if (barChartInst) { barChartInst.destroy(); barChartInst = null; }
+
+      const mw = document.getElementById("matrix-wrap").clientWidth || 500;
+      const bw = document.getElementById("bar-wrap").clientWidth || 500;
+      const mCompact = mw < 430;
+      const bCompact = bw < 500;
 
       const points = sectors.map(s => {
         const total = (s.global_total || 0) + (s.vn_total || 0);
         return {
           x: s.global_score,
           y: s.vn_score,
-          r: Math.max(7.5, Math.min(20, Math.sqrt(total) * 1.15)),
+          r: bubbleRadius(total, mw),
           name: s.name,
-          shortName: SHORT_NAMES[s.id] || s.name.split(" & ")[0].split(" – ")[0],
+          shortName: labelFor(s, false),
+          drawName: labelFor(s, mCompact),
           quad: SHORT_QUAD[s.quadrant_code] || s.quadrant_label,
           quadCode: s.quadrant_code,
           total,
@@ -986,7 +1142,12 @@
 
       const xs = [...points.map(p => p.x), 10];
       const ys = [...points.map(p => p.y), 10];
-      new Chart(document.getElementById("matrixChart"), {
+      const spanX = Math.max(40, Math.max(...xs) - Math.min(...xs));
+      const spanY = Math.max(40, Math.max(...ys) - Math.min(...ys));
+      const padX = Math.max(15, Math.ceil((spanX * 0.16) / 10) * 10);
+      const padY = Math.max(15, Math.ceil((spanY * 0.16) / 10) * 10);
+
+      matrixChartInst = new Chart(document.getElementById("matrixChart"), {
         type: "bubble",
         plugins: [quadrantPlugin],
         data: {
@@ -1001,6 +1162,7 @@
         options: {
           responsive: true,
           maintainAspectRatio: false,
+          layout: { padding: { top: 8, right: 12, bottom: 4, left: 2 } },
           onClick(_, els) { if (els.length) openSectorArticles(points[els[0].index].sectorId); },
           onHover(ev, els) { ev.native.target.style.cursor = els.length ? "pointer" : "default"; },
           plugins: {
@@ -1020,43 +1182,57 @@
           },
           scales: {
             x: {
-              min: Math.min(-25, Math.floor((Math.min(...xs) - 16) / 10) * 10),
-              max: Math.max(55, Math.ceil((Math.max(...xs) + 16) / 10) * 10),
-              title: { display: true, text: "Thế giới", font: { size: 11.5, weight: "600" }, color: "#64748b" },
+              min: Math.max(-105, Math.floor((Math.min(...xs) - padX) / 10) * 10),
+              max: Math.min(105, Math.ceil((Math.max(...xs) + padX) / 10) * 10),
+              title: { display: true, text: "Thế giới", font: { size: mCompact ? 10.5 : 11.5, weight: "600" }, color: "#64748b" },
               grid: { color: "#f1f5f9" },
-              ticks: { color: "#64748b", font: { size: 11 } }
+              ticks: { color: "#64748b", maxTicksLimit: mCompact ? 5 : 7, maxRotation: 0, autoSkip: true, font: { size: mCompact ? 10 : 11 } }
             },
             y: {
-              min: Math.min(-25, Math.floor((Math.min(...ys) - 16) / 10) * 10),
-              max: Math.max(55, Math.ceil((Math.max(...ys) + 16) / 10) * 10),
-              title: { display: true, text: "Việt Nam", font: { size: 11.5, weight: "600" }, color: "#64748b" },
+              min: Math.max(-105, Math.floor((Math.min(...ys) - padY) / 10) * 10),
+              max: Math.min(105, Math.ceil((Math.max(...ys) + padY) / 10) * 10),
+              title: { display: true, text: "Việt Nam", font: { size: mCompact ? 10.5 : 11.5, weight: "600" }, color: "#64748b" },
               grid: { color: "#f1f5f9" },
-              ticks: { color: "#64748b", font: { size: 11 } }
+              ticks: { color: "#64748b", maxTicksLimit: mCompact ? 5 : 7, font: { size: mCompact ? 10 : 11 } }
             }
           }
         }
       });
 
-      new Chart(document.getElementById("compareBarChart"), {
+      const allBarVals = sectors.flatMap(s => [Number(s.global_score || 0), Number(s.vn_score || 0)]);
+      const minBar = Math.max(-100, Math.floor((Math.min(...allBarVals, -20) - 8) / 20) * 20);
+      const maxBar = Math.min(100, Math.ceil((Math.max(...allBarVals, 20) + 8) / 20) * 20);
+
+      barChartInst = new Chart(document.getElementById("compareBarChart"), {
         type: "bar",
         data: {
-          labels: sectors.map(s => SHORT_NAMES[s.id] || s.name),
+          labels: sectors.map(s => labelFor(s, bCompact)),
           datasets: [
-            { label: "Thế giới", data: sectors.map(s => s.global_score), backgroundColor: "#2563eb", borderRadius: 4, barPercentage: 0.78 },
-            { label: "Việt Nam", data: sectors.map(s => s.vn_score), backgroundColor: "#dc2626", borderRadius: 4, barPercentage: 0.78 }
+            { label: "Thế giới", data: sectors.map(s => s.global_score), backgroundColor: "#2563eb", borderRadius: 4, barPercentage: 0.82, categoryPercentage: 0.78 },
+            { label: "Việt Nam", data: sectors.map(s => s.vn_score), backgroundColor: "#dc2626", borderRadius: 4, barPercentage: 0.82, categoryPercentage: 0.78 }
           ]
         },
         options: {
           indexAxis: "y",
           responsive: true,
           maintainAspectRatio: false,
+          layout: { padding: { top: 2, right: 14, bottom: 4, left: 0 } },
           onClick(_, els) { if (els.length) openSectorArticles(sectors[els[0].index].id); },
           onHover(ev, els) { ev.native.target.style.cursor = els.length ? "pointer" : "default"; },
           plugins: {
             legend: {
               position: "top",
               align: "start",
-              labels: { usePointStyle: true, boxWidth: 8, padding: 12, font: { size: 11.5, weight: "600" }, color: "#334155" }
+              labels: {
+                usePointStyle: true,
+                pointStyle: "circle",
+                boxWidth: 7,
+                boxHeight: 7,
+                pointStyleWidth: 12,
+                padding: 16,
+                font: { size: bCompact ? 11 : 11.5, weight: "600" },
+                color: "#334155"
+              }
             },
             tooltip: {
               backgroundColor: "rgba(15, 23, 42, 0.94)",
@@ -1069,15 +1245,30 @@
           },
           scales: {
             x: {
-              suggestedMin: -25,
-              suggestedMax: 65,
+              min: minBar,
+              max: maxBar,
               grid: {
                 color: ctx => ctx.tick && ctx.tick.value === 0 ? "#94a3b8" : "#f1f5f9",
                 lineWidth: ctx => ctx.tick && ctx.tick.value === 0 ? 1.4 : 1
               },
-              ticks: { color: "#64748b", font: { size: 11 } }
+              ticks: {
+                color: "#64748b",
+                maxRotation: 0,
+                autoSkip: true,
+                maxTicksLimit: bCompact ? 5 : 9,
+                stepSize: bCompact ? 40 : 20,
+                font: { size: bCompact ? 10 : 11 }
+              }
             },
-            y: { grid: { display: false }, ticks: { color: "#1e293b", font: { size: 11.5, weight: "500" } } }
+            y: {
+              grid: { display: false },
+              ticks: {
+                autoSkip: false,
+                padding: bCompact ? 4 : 6,
+                color: "#1e293b",
+                font: { size: bCompact ? 10.5 : 11.5, weight: "500" }
+              }
+            }
           }
         }
       });
@@ -1281,9 +1472,19 @@
         });
       });
 
-      window.addEventListener("resize", sendHeight);
+      window.addEventListener("resize", () => {
+        scheduleChartSync();
+        sendHeight();
+      });
+
       if (window.ResizeObserver) {
-        new ResizeObserver(sendHeight).observe(document.getElementById("widget-root"));
+        const ro = new ResizeObserver(() => {
+          scheduleChartSync();
+          sendHeight();
+        });
+        ro.observe(document.getElementById("widget-root"));
+        ro.observe(document.getElementById("matrix-wrap"));
+        ro.observe(document.getElementById("bar-wrap"));
       }
     }
 
@@ -1336,8 +1537,8 @@
         drawCharts(sectorsData);
         renderTable();
         renderArticles();
-        setTimeout(sendHeight, 300);
-        setTimeout(sendHeight, 1200);
+        setTimeout(syncChartsResponsive, 250);
+        setTimeout(sendHeight, 900);
       } catch (err) {
         document.getElementById("header-meta").textContent = "Lỗi tải dữ liệu: " + err.message;
       }
