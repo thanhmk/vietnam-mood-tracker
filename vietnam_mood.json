@@ -1,52 +1,53 @@
 {
-  "updated_at": "2026-12-20 03:40 UTC",
+  "updated_at": "2026-12-21 03:57 UTC",
   "window_days": 30,
   "sectors_count": 12,
   "feeds_total": 46,
-  "feeds_ok": 43,
+  "feeds_ok": 42,
   "feeds_failed": [
     "The Guardian Business",
     "The Guardian Tech",
-    "VnExpress Kinh doanh"
+    "VnExpress KHCN",
+    "VnExpress Mới nhất"
   ],
-  "runtime_sec": 37.4,
-  "total_scanned": 2948,
-  "vn_scanned": 1544,
-  "global_scanned": 1404,
-  "vn_overall_pos": 155,
+  "runtime_sec": 38.3,
+  "total_scanned": 2977,
+  "vn_scanned": 1565,
+  "global_scanned": 1412,
+  "vn_overall_pos": 163,
   "vn_overall_neg": 72,
-  "vn_overall_neu": 1317,
-  "vn_job_relevant": 232,
-  "vn_overall_score": 36.1,
+  "vn_overall_neu": 1330,
+  "vn_job_relevant": 237,
+  "vn_overall_score": 38.2,
   "global_overall_pos": 109,
-  "global_overall_neg": 184,
-  "global_overall_neu": 1111,
-  "global_job_relevant": 296,
-  "global_overall_score": -25.3,
+  "global_overall_neg": 185,
+  "global_overall_neu": 1118,
+  "global_job_relevant": 297,
+  "global_overall_score": -25.6,
   "top_potential_sector": {
     "id": "education_training",
     "name": "Giáo dục & Đào tạo",
-    "global_total": 87,
-    "global_pos": 22,
-    "global_neg": 11,
-    "global_neu": 54,
-    "global_job_relevant": 33,
-    "global_score": 30.6,
+    "global_total": 92,
+    "global_pos": 23,
+    "global_neg": 12,
+    "global_neu": 57,
+    "global_job_relevant": 35,
+    "global_score": 28.9,
     "vn_total": 142,
-    "vn_pos": 28,
+    "vn_pos": 32,
     "vn_neg": 2,
-    "vn_neu": 112,
-    "vn_job_relevant": 30,
-    "vn_score": 78.8,
-    "gap_global_minus_vn": -48.2,
-    "potential_index": 72.3,
+    "vn_neu": 108,
+    "vn_job_relevant": 34,
+    "vn_score": 81.1,
+    "gap_global_minus_vn": -52.2,
+    "potential_index": 72.6,
     "potential_tier_code": "very_high",
     "potential_tier_label": "Rất tiềm năng",
     "potential_breakdown": {
-      "gl_sentiment_pts": 22.9,
-      "vn_sentiment_pts": 26.8,
-      "gl_volume_pts": 8.7,
-      "vn_volume_pts": 13.9
+      "gl_sentiment_pts": 22.6,
+      "vn_sentiment_pts": 27.2,
+      "gl_volume_pts": 9.4,
+      "vn_volume_pts": 13.5
     },
     "quadrant_code": "aligned_growth",
     "quadrant_label": "Tăng trưởng đồng pha",
@@ -57,27 +58,27 @@
     {
       "id": "education_training",
       "name": "Giáo dục & Đào tạo",
-      "global_total": 87,
-      "global_pos": 22,
-      "global_neg": 11,
-      "global_neu": 54,
-      "global_job_relevant": 33,
-      "global_score": 30.6,
+      "global_total": 92,
+      "global_pos": 23,
+      "global_neg": 12,
+      "global_neu": 57,
+      "global_job_relevant": 35,
+      "global_score": 28.9,
       "vn_total": 142,
-      "vn_pos": 28,
+      "vn_pos": 32,
       "vn_neg": 2,
-      "vn_neu": 112,
-      "vn_job_relevant": 30,
-      "vn_score": 78.8,
-      "gap_global_minus_vn": -48.2,
-      "potential_index": 72.3,
+      "vn_neu": 108,
+      "vn_job_relevant": 34,
+      "vn_score": 81.1,
+      "gap_global_minus_vn": -52.2,
+      "potential_index": 72.6,
       "potential_tier_code": "very_high",
       "potential_tier_label": "Rất tiềm năng",
       "potential_breakdown": {
-        "gl_sentiment_pts": 22.9,
-        "vn_sentiment_pts": 26.8,
-        "gl_volume_pts": 8.7,
-        "vn_volume_pts": 13.9
+        "gl_sentiment_pts": 22.6,
+        "vn_sentiment_pts": 27.2,
+        "gl_volume_pts": 9.4,
+        "vn_volume_pts": 13.5
       },
       "quadrant_code": "aligned_growth",
       "quadrant_label": "Tăng trưởng đồng pha",
@@ -86,27 +87,27 @@
     {
       "id": "tourism_hospitality",
       "name": "Du lịch, Khách sạn & F&B",
-      "global_total": 88,
-      "global_pos": 8,
-      "global_neg": 2,
+      "global_total": 89,
+      "global_pos": 10,
+      "global_neg": 1,
       "global_neu": 78,
-      "global_job_relevant": 10,
-      "global_score": 46.2,
-      "vn_total": 80,
+      "global_job_relevant": 11,
+      "global_score": 64.3,
+      "vn_total": 77,
       "vn_pos": 10,
       "vn_neg": 0,
-      "vn_neu": 70,
+      "vn_neu": 67,
       "vn_job_relevant": 10,
       "vn_score": 76.9,
-      "gap_global_minus_vn": -30.7,
-      "potential_index": 68.8,
-      "potential_tier_code": "high",
-      "potential_tier_label": "Khả quan",
+      "gap_global_minus_vn": -12.6,
+      "potential_index": 71.7,
+      "potential_tier_code": "very_high",
+      "potential_tier_label": "Rất tiềm năng",
       "potential_breakdown": {
-        "gl_sentiment_pts": 25.6,
+        "gl_sentiment_pts": 28.8,
         "vn_sentiment_pts": 26.5,
-        "gl_volume_pts": 8.8,
-        "vn_volume_pts": 7.8
+        "gl_volume_pts": 9.1,
+        "vn_volume_pts": 7.3
       },
       "quadrant_code": "aligned_growth",
       "quadrant_label": "Tăng trưởng đồng pha",
@@ -115,27 +116,56 @@
     {
       "id": "healthcare",
       "name": "Y tế, Dược & Sinh học",
-      "global_total": 97,
-      "global_pos": 16,
-      "global_neg": 11,
-      "global_neu": 70,
-      "global_job_relevant": 27,
-      "global_score": 16.7,
-      "vn_total": 106,
-      "vn_pos": 15,
+      "global_total": 99,
+      "global_pos": 12,
+      "global_neg": 10,
+      "global_neu": 77,
+      "global_job_relevant": 22,
+      "global_score": 8.0,
+      "vn_total": 107,
+      "vn_pos": 13,
       "vn_neg": 0,
-      "vn_neu": 91,
-      "vn_job_relevant": 15,
-      "vn_score": 83.3,
-      "gap_global_minus_vn": -66.6,
-      "potential_index": 68.0,
+      "vn_neu": 94,
+      "vn_job_relevant": 13,
+      "vn_score": 81.2,
+      "gap_global_minus_vn": -73.2,
+      "potential_index": 66.4,
       "potential_tier_code": "high",
       "potential_tier_label": "Khả quan",
       "potential_breakdown": {
-        "gl_sentiment_pts": 20.4,
-        "vn_sentiment_pts": 27.5,
-        "gl_volume_pts": 9.7,
-        "vn_volume_pts": 10.4
+        "gl_sentiment_pts": 18.9,
+        "vn_sentiment_pts": 27.2,
+        "gl_volume_pts": 10.2,
+        "vn_volume_pts": 10.2
+      },
+      "quadrant_code": "local_strength",
+      "quadrant_label": "Lợi thế bản địa VN",
+      "advice": "Quốc tế chững nhưng thị trường Việt Nam vẫn hút nhân lực nhờ đầu tư & nhu cầu nội địa."
+    },
+    {
+      "id": "semiconductor_mfg",
+      "name": "Bán dẫn & Sản xuất CNC",
+      "global_total": 120,
+      "global_pos": 11,
+      "global_neg": 4,
+      "global_neu": 105,
+      "global_job_relevant": 15,
+      "global_score": 38.9,
+      "vn_total": 73,
+      "vn_pos": 8,
+      "vn_neg": 2,
+      "vn_neu": 63,
+      "vn_job_relevant": 10,
+      "vn_score": 46.2,
+      "gap_global_minus_vn": -7.3,
+      "potential_index": 65.5,
+      "potential_tier_code": "high",
+      "potential_tier_label": "Khả quan",
+      "potential_breakdown": {
+        "gl_sentiment_pts": 24.3,
+        "vn_sentiment_pts": 21.9,
+        "gl_volume_pts": 12.3,
+        "vn_volume_pts": 6.9
       },
       "quadrant_code": "aligned_growth",
       "quadrant_label": "Tăng trưởng đồng pha",
@@ -144,56 +174,27 @@
     {
       "id": "real_estate_construction",
       "name": "Bất động sản & Xây dựng",
-      "global_total": 77,
-      "global_pos": 7,
+      "global_total": 74,
+      "global_pos": 6,
       "global_neg": 3,
-      "global_neu": 67,
-      "global_job_relevant": 10,
-      "global_score": 30.8,
-      "vn_total": 92,
-      "vn_pos": 15,
-      "vn_neg": 1,
-      "vn_neu": 76,
-      "vn_job_relevant": 16,
-      "vn_score": 73.7,
-      "gap_global_minus_vn": -42.9,
-      "potential_index": 65.7,
+      "global_neu": 65,
+      "global_job_relevant": 9,
+      "global_score": 25.0,
+      "vn_total": 98,
+      "vn_pos": 16,
+      "vn_neg": 2,
+      "vn_neu": 80,
+      "vn_job_relevant": 18,
+      "vn_score": 66.7,
+      "gap_global_minus_vn": -41.7,
+      "potential_index": 63.8,
       "potential_tier_code": "high",
       "potential_tier_label": "Khả quan",
       "potential_breakdown": {
-        "gl_sentiment_pts": 22.9,
-        "vn_sentiment_pts": 26.1,
-        "gl_volume_pts": 7.7,
-        "vn_volume_pts": 9.0
-      },
-      "quadrant_code": "aligned_growth",
-      "quadrant_label": "Tăng trưởng đồng pha",
-      "advice": "Cả Thế giới & Việt Nam đều mở rộng tuyển dụng — giàu cơ hội hiện tại lẫn trung hạn."
-    },
-    {
-      "id": "semiconductor_mfg",
-      "name": "Bán dẫn & Sản xuất CNC",
-      "global_total": 115,
-      "global_pos": 10,
-      "global_neg": 4,
-      "global_neu": 101,
-      "global_job_relevant": 14,
-      "global_score": 35.3,
-      "vn_total": 72,
-      "vn_pos": 7,
-      "vn_neg": 1,
-      "vn_neu": 64,
-      "vn_job_relevant": 8,
-      "vn_score": 54.5,
-      "gap_global_minus_vn": -19.2,
-      "potential_index": 65.4,
-      "potential_tier_code": "high",
-      "potential_tier_label": "Khả quan",
-      "potential_breakdown": {
-        "gl_sentiment_pts": 23.7,
-        "vn_sentiment_pts": 23.2,
-        "gl_volume_pts": 11.5,
-        "vn_volume_pts": 7.1
+        "gl_sentiment_pts": 21.9,
+        "vn_sentiment_pts": 25.0,
+        "gl_volume_pts": 7.6,
+        "vn_volume_pts": 9.3
       },
       "quadrant_code": "aligned_growth",
       "quadrant_label": "Tăng trưởng đồng pha",
@@ -202,25 +203,25 @@
     {
       "id": "ai_data",
       "name": "AI & Dữ liệu",
-      "global_total": 200,
-      "global_pos": 18,
-      "global_neg": 32,
-      "global_neu": 150,
-      "global_job_relevant": 52,
-      "global_score": -26.4,
-      "vn_total": 153,
-      "vn_pos": 11,
-      "vn_neg": 11,
-      "vn_neu": 131,
-      "vn_job_relevant": 22,
-      "vn_score": 0.0,
-      "gap_global_minus_vn": -26.4,
-      "potential_index": 62.9,
+      "global_total": 195,
+      "global_pos": 17,
+      "global_neg": 31,
+      "global_neu": 147,
+      "global_job_relevant": 50,
+      "global_score": -27.5,
+      "vn_total": 158,
+      "vn_pos": 13,
+      "vn_neg": 12,
+      "vn_neu": 133,
+      "vn_job_relevant": 25,
+      "vn_score": 3.6,
+      "gap_global_minus_vn": -31.1,
+      "potential_index": 63.2,
       "potential_tier_code": "high",
       "potential_tier_label": "Khả quan",
       "potential_breakdown": {
-        "gl_sentiment_pts": 12.9,
-        "vn_sentiment_pts": 15.0,
+        "gl_sentiment_pts": 12.7,
+        "vn_sentiment_pts": 15.5,
         "gl_volume_pts": 20.0,
         "vn_volume_pts": 15.0
       },
@@ -231,10 +232,10 @@
     {
       "id": "green_energy",
       "name": "Năng lượng xanh & ESG",
-      "global_total": 93,
+      "global_total": 95,
       "global_pos": 2,
       "global_neg": 1,
-      "global_neu": 90,
+      "global_neu": 92,
       "global_job_relevant": 3,
       "global_score": 16.7,
       "vn_total": 101,
@@ -244,14 +245,14 @@
       "vn_job_relevant": 1,
       "vn_score": 25.0,
       "gap_global_minus_vn": -8.3,
-      "potential_index": 58.4,
+      "potential_index": 58.5,
       "potential_tier_code": "high",
       "potential_tier_label": "Khả quan",
       "potential_breakdown": {
         "gl_sentiment_pts": 20.4,
         "vn_sentiment_pts": 18.8,
-        "gl_volume_pts": 9.3,
-        "vn_volume_pts": 9.9
+        "gl_volume_pts": 9.7,
+        "vn_volume_pts": 9.6
       },
       "quadrant_code": "aligned_growth",
       "quadrant_label": "Tăng trưởng đồng pha",
@@ -260,56 +261,27 @@
     {
       "id": "marketing_ecom",
       "name": "Marketing & TMĐT",
-      "global_total": 84,
-      "global_pos": 5,
-      "global_neg": 11,
-      "global_neu": 68,
-      "global_job_relevant": 16,
-      "global_score": -31.6,
-      "vn_total": 86,
+      "global_total": 87,
+      "global_pos": 9,
+      "global_neg": 12,
+      "global_neu": 66,
+      "global_job_relevant": 21,
+      "global_score": -12.5,
+      "vn_total": 80,
       "vn_pos": 5,
       "vn_neg": 0,
-      "vn_neu": 81,
+      "vn_neu": 75,
       "vn_job_relevant": 5,
       "vn_score": 62.5,
-      "gap_global_minus_vn": -94.1,
-      "potential_index": 53.2,
-      "potential_tier_code": "mixed",
-      "potential_tier_label": "Phân hóa",
+      "gap_global_minus_vn": -75.0,
+      "potential_index": 56.2,
+      "potential_tier_code": "high",
+      "potential_tier_label": "Khả quan",
       "potential_breakdown": {
-        "gl_sentiment_pts": 12.0,
+        "gl_sentiment_pts": 15.3,
         "vn_sentiment_pts": 24.4,
-        "gl_volume_pts": 8.4,
-        "vn_volume_pts": 8.4
-      },
-      "quadrant_code": "local_strength",
-      "quadrant_label": "Lợi thế bản địa VN",
-      "advice": "Quốc tế chững nhưng thị trường Việt Nam vẫn hút nhân lực nhờ đầu tư & nhu cầu nội địa."
-    },
-    {
-      "id": "textile_agri",
-      "name": "Dệt may, Da giày & Nông nghiệp",
-      "global_total": 90,
-      "global_pos": 1,
-      "global_neg": 3,
-      "global_neu": 86,
-      "global_job_relevant": 4,
-      "global_score": -28.6,
-      "vn_total": 57,
-      "vn_pos": 8,
-      "vn_neg": 3,
-      "vn_neu": 46,
-      "vn_job_relevant": 11,
-      "vn_score": 35.7,
-      "gap_global_minus_vn": -64.3,
-      "potential_index": 47.4,
-      "potential_tier_code": "mixed",
-      "potential_tier_label": "Phân hóa",
-      "potential_breakdown": {
-        "gl_sentiment_pts": 12.5,
-        "vn_sentiment_pts": 20.4,
-        "gl_volume_pts": 9.0,
-        "vn_volume_pts": 5.6
+        "gl_volume_pts": 8.9,
+        "vn_volume_pts": 7.6
       },
       "quadrant_code": "local_strength",
       "quadrant_label": "Lợi thế bản địa VN",
@@ -318,56 +290,85 @@
     {
       "id": "finance_banking",
       "name": "Tài chính – Ngân hàng",
-      "global_total": 89,
-      "global_pos": 7,
-      "global_neg": 10,
-      "global_neu": 72,
-      "global_job_relevant": 17,
-      "global_score": -15.0,
-      "vn_total": 107,
-      "vn_pos": 7,
-      "vn_neg": 16,
-      "vn_neu": 84,
-      "vn_job_relevant": 25,
-      "vn_score": -34.6,
-      "gap_global_minus_vn": 19.6,
-      "potential_index": 44.1,
+      "global_total": 88,
+      "global_pos": 8,
+      "global_neg": 11,
+      "global_neu": 69,
+      "global_job_relevant": 19,
+      "global_score": -13.6,
+      "vn_total": 122,
+      "vn_pos": 8,
+      "vn_neg": 15,
+      "vn_neu": 99,
+      "vn_job_relevant": 24,
+      "vn_score": -26.9,
+      "gap_global_minus_vn": 13.3,
+      "potential_index": 46.7,
       "potential_tier_code": "mixed",
       "potential_tier_label": "Phân hóa",
       "potential_breakdown": {
-        "gl_sentiment_pts": 14.9,
-        "vn_sentiment_pts": 9.8,
-        "gl_volume_pts": 8.9,
-        "vn_volume_pts": 10.5
+        "gl_sentiment_pts": 15.1,
+        "vn_sentiment_pts": 11.0,
+        "gl_volume_pts": 9.0,
+        "vn_volume_pts": 11.6
       },
       "quadrant_code": "caution",
       "quadrant_label": "Cẩn trọng / Sàng lọc cao",
       "advice": "Nhiều tín hiệu thắt chặt — cần chuyên môn sâu, kinh nghiệm thật hoặc kỹ năng AI."
     },
     {
+      "id": "textile_agri",
+      "name": "Dệt may, Da giày & Nông nghiệp",
+      "global_total": 91,
+      "global_pos": 1,
+      "global_neg": 4,
+      "global_neu": 86,
+      "global_job_relevant": 5,
+      "global_score": -37.5,
+      "vn_total": 58,
+      "vn_pos": 8,
+      "vn_neg": 3,
+      "vn_neu": 47,
+      "vn_job_relevant": 11,
+      "vn_score": 35.7,
+      "gap_global_minus_vn": -73.2,
+      "potential_index": 46.1,
+      "potential_tier_code": "mixed",
+      "potential_tier_label": "Phân hóa",
+      "potential_breakdown": {
+        "gl_sentiment_pts": 10.9,
+        "vn_sentiment_pts": 20.4,
+        "gl_volume_pts": 9.3,
+        "vn_volume_pts": 5.5
+      },
+      "quadrant_code": "local_strength",
+      "quadrant_label": "Lợi thế bản địa VN",
+      "advice": "Quốc tế chững nhưng thị trường Việt Nam vẫn hút nhân lực nhờ đầu tư & nhu cầu nội địa."
+    },
+    {
       "id": "logistics",
       "name": "Logistics & Chuỗi cung ứng",
-      "global_total": 88,
+      "global_total": 91,
       "global_pos": 2,
-      "global_neg": 7,
-      "global_neu": 79,
-      "global_job_relevant": 9,
-      "global_score": -41.7,
+      "global_neg": 5,
+      "global_neu": 84,
+      "global_job_relevant": 7,
+      "global_score": -30.0,
       "vn_total": 75,
-      "vn_pos": 1,
+      "vn_pos": 0,
       "vn_neg": 3,
-      "vn_neu": 71,
-      "vn_job_relevant": 5,
-      "vn_score": -28.6,
-      "gap_global_minus_vn": -13.1,
-      "potential_index": 37.1,
+      "vn_neu": 72,
+      "vn_job_relevant": 3,
+      "vn_score": -50.0,
+      "gap_global_minus_vn": 20.0,
+      "potential_index": 36.2,
       "potential_tier_code": "low",
       "potential_tier_label": "Cần thận trọng",
       "potential_breakdown": {
-        "gl_sentiment_pts": 10.2,
-        "vn_sentiment_pts": 10.7,
-        "gl_volume_pts": 8.8,
-        "vn_volume_pts": 7.4
+        "gl_sentiment_pts": 12.2,
+        "vn_sentiment_pts": 7.5,
+        "gl_volume_pts": 9.3,
+        "vn_volume_pts": 7.1
       },
       "quadrant_code": "caution",
       "quadrant_label": "Cẩn trọng / Sàng lọc cao",
@@ -377,26 +378,26 @@
       "id": "software_it",
       "name": "Phần mềm & CNTT",
       "global_total": 89,
-      "global_pos": 8,
+      "global_pos": 7,
       "global_neg": 23,
-      "global_neu": 58,
-      "global_job_relevant": 31,
-      "global_score": -44.1,
-      "vn_total": 36,
-      "vn_pos": 1,
-      "vn_neg": 15,
-      "vn_neu": 20,
-      "vn_job_relevant": 16,
-      "vn_score": -73.7,
-      "gap_global_minus_vn": 29.6,
-      "potential_index": 26.2,
+      "global_neu": 59,
+      "global_job_relevant": 30,
+      "global_score": -48.5,
+      "vn_total": 31,
+      "vn_pos": 2,
+      "vn_neg": 11,
+      "vn_neu": 18,
+      "vn_job_relevant": 13,
+      "vn_score": -56.2,
+      "gap_global_minus_vn": 7.7,
+      "potential_index": 27.7,
       "potential_tier_code": "low",
       "potential_tier_label": "Cần thận trọng",
       "potential_breakdown": {
-        "gl_sentiment_pts": 9.8,
-        "vn_sentiment_pts": 3.9,
-        "gl_volume_pts": 8.9,
-        "vn_volume_pts": 3.5
+        "gl_sentiment_pts": 9.0,
+        "vn_sentiment_pts": 6.6,
+        "gl_volume_pts": 9.1,
+        "vn_volume_pts": 2.9
       },
       "quadrant_code": "caution",
       "quadrant_label": "Cẩn trọng / Sàng lọc cao",
@@ -407,7 +408,7 @@
     {
       "title": "Nỗi sợ AI không còn dừng ở chuyện mất việc làm",
       "url": "https://vnexpress.net/noi-so-ai-khong-con-dung-o-chuyen-mat-viec-lam-5156970.html",
-      "source": "VnExpress KHCN",
+      "source": "VnExpress Số hóa",
       "date": "17/12",
       "region": "vn",
       "sector_id": "ai_data",
@@ -421,10 +422,28 @@
       ]
     },
     {
+      "title": "Nỗi lo AI cướp việc của người trẻ dần thành hiện thực",
+      "url": "https://vnexpress.net/noi-lo-ai-cuop-viec-cua-nguoi-tre-dan-thanh-hien-thuc-5158142.html",
+      "source": "VnExpress Số hóa",
+      "date": "20/12",
+      "region": "vn",
+      "sector_id": "ai_data",
+      "sector_name": "AI & Dữ liệu",
+      "sentiment": "positive",
+      "score": 25.0,
+      "snippet": "Ngày càng có nhiều bằng chứng cho thấy AI đang thu hẹp cơ hội việc làm của người trẻ, khiến lo ngại về tương lai nghề nghiệp của họ trở nên có cơ sở, theo Reuters.",
+      "pos_hits": [
+        "cơ hội việc làm"
+      ],
+      "neg_hits": [
+        "thu hẹp"
+      ]
+    },
+    {
       "title": "Nhà sáng lập Infosys cảnh báo: Ngừng tuyển sinh viên mới ra trường vì AI là tự sát doanh nghiệp",
-      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNeFFnS012Njk3N0RjQ2poaUZEZHN3cWxpbk55R3dGN0c2MkF5b3F2VXNvbzFXN05NSDFGWjJMdERpTC1GNExtVlVYVkgxbERCQjkyWGtVM0NDR1ZUMUlLelA5ZDNiR0piUEVFc01HR19HTGlxNGNGczZsem51azJrTjIyMmppQXJNWlNMeFR0RUZWSVRUcXFHRjdmTjBTT1BNQnBmSmJfb1FtVU90QzNwQlhjc0ZzaEtzZjR0X2Y5U3hSbU5nN25ORHV5aGxjVkU?oc=5",
-      "source": "CafeF",
-      "date": "09/12",
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNNV92anJPWF93aE1KWFBBOWMzbnBKYmVTR0JXWGxtblkyWkowTFBvSmdLWmtHTnFsbW1Xc1RSWnlPQTA2SGdIODlxTHlnbmFlakNGSFg3a3VGNnQ0QU91LUtvSHR5VFpMd3V6b3ZQRm5qc1c5ZVRvLUFPMHhteV9VdC03X0hiM2l1OFlJT2todExJTmlyS1pPZ0tHcTR0Wnp2TDBJcmpYWDYzWXZXWmFJZ1ZyeUlSMkF3clpGY3c3MVBrQVdiS0Z6MHJKbmhCUlk1cGc?oc=5",
+      "source": "CafeBiz",
+      "date": "11/12",
       "region": "vn",
       "sector_id": "ai_data",
       "sector_name": "AI & Dữ liệu",
@@ -436,6 +455,22 @@
         "ngừng tuyển",
         "cảnh báo"
       ]
+    },
+    {
+      "title": "12 nghề ở Việt Nam khó bị AI \"xóa sổ” trong những năm tới, luôn khát nhân lực với mức lương hậu hĩnh",
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPM3RqX2k4bGJHS2JHV2FHTWJUMDF5UUxKc0lGdlM4Zlp5eTVGd1pSWk9UR2dfaXhrWi12aFJ6bDd4ZnIxSGhDa0NyRmpKbno2R1RzQ3dQTkFNUjM2c2Mtai01cm9lOTFQYktGaGRvNGZFUjdzanJIOFpkTXlrUTg1SWJiQllJQUo3YTdSQUZBdmlsNWZWSGNCNUZ2ZkgtMG1PN0h2eF9fQlpka3hEczFCTzRPQkN6YXRTWDhsTlJUVk5yWVJiNTlSZWRyOVdreVptQ1E?oc=5",
+      "source": "Eva.vn",
+      "date": "08/12",
+      "region": "vn",
+      "sector_id": "ai_data",
+      "sector_name": "AI & Dữ liệu",
+      "sentiment": "positive",
+      "score": 71.4,
+      "snippet": "",
+      "pos_hits": [
+        "khát nhân lực"
+      ],
+      "neg_hits": []
     },
     {
       "title": "AI Luật giải đáp Công ty nợ lương 2 tháng, người lao động có được nghỉ việc ngay không?",
@@ -550,10 +585,10 @@
       ]
     },
     {
-      "title": "Xuân Ái: Trên 370 lao động có việc làm mới trong năm 2026",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOLV9vdk05V0tpOXJTZXNabFk1T3l5NUxvc3l5ZHgyeE5SUHMwNE1hZjFjOUQzVG8wQ0hkR1ZKTzdBWFJHeUExRS1qNFJsS2NBUk91MzYwUDVvajUyOWxad3M3UGtqSkNXbUFUT1JCa1JCc2MyQVhqUW5RQkhiQ0dHVlRUZ3BLQ1ZRNzZ6NmVtanVNdmNTOFl3eg?oc=5",
-      "source": "Báo Lào Cai điện tử",
-      "date": "20/12",
+      "title": "AI làm thay đổi cơ hội việc làm của người trẻ",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNeGdINUlkRjBJRVJxZktXN1g3SHBMbzZINGRYUzZiSE43cjZvRUMtNDEyTlo3MmxZMGNtSU9VV3YwS1FvbDdQSEtrMy1oSFN6WEVDeDdJVmpxOFB5UlBFU2R4QV9VM0pGUWtlRFdxRENTODVOZGtIVzNmaEptOXlWRTlsd3A4d3p6cHZr?oc=5",
+      "source": "VTV.vn",
+      "date": "21/12",
       "region": "vn",
       "sector_id": "ai_data",
       "sector_name": "AI & Dữ liệu",
@@ -561,7 +596,7 @@
       "score": 62.5,
       "snippet": "",
       "pos_hits": [
-        "việc làm mới"
+        "cơ hội việc làm"
       ],
       "neg_hits": []
     },
@@ -617,7 +652,7 @@
       "title": "Thanh niên châu Phi lo ngại tác động của AI đối với cơ hội việc làm",
       "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPRFBPMXlMTFpzT3l3QWNNelBzdVpTRWNsUGNRSVBwdmJ0aTBGODU3Vm90Z3g0aEN2azVsSmpBeUVHMVpId1pMUEFwdm9CVnhDN294TDcyNEw0aXVOcHVkWlBRcEhmYTE5Y2ItTFRFMFRWdVVVX1dkMGU1el96MDloeFB2M0x1OFJLc0drNDhnUnRwNkM0YVpTaGVMOHZxVDNXMGJVcDI0WEZxSUJCcHln?oc=5",
       "source": "Vietnam+ (VietnamPlus)",
-      "date": "12/12",
+      "date": "11/12",
       "region": "vn",
       "sector_id": "ai_data",
       "sector_name": "AI & Dữ liệu",
@@ -660,38 +695,6 @@
         "tuyển dụng"
       ],
       "neg_hits": []
-    },
-    {
-      "title": "Google ra mắt Gemini Helium, cắt giảm tới 30% chi phí lập trình",
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNd084aWEtNWNUSGlSdVNNSG5rcUtkYkFlR3hoTExCcV9FT09hVUpoT3VVQm0xdWJQUllNUUdHWm5MRlpvU0FmRS1IOHVXbVNZX2txem9VQm5WUjVqRXZjMWtMWnlrRy1KT1B4QnhfZDZiTXVWeUNNdV9XaVhwQ1ZyUXBnT3dERkY2YmhOSUFNajdwdWVPTkM0akx3MjRmTVkwMmJzT2dxUmZzdnByWFpvWFFTZFprb1RrRXhBR3AwdGs?oc=5",
-      "source": "TradingKey",
-      "date": "18/12",
-      "region": "vn",
-      "sector_id": "ai_data",
-      "sector_name": "AI & Dữ liệu",
-      "sentiment": "negative",
-      "score": -60.0,
-      "snippet": "",
-      "pos_hits": [],
-      "neg_hits": [
-        "cắt giảm"
-      ]
-    },
-    {
-      "title": "Spotify cắt giảm 5% nhân sự toàn cầu, tái cấu trúc bộ máy lãnh đạo và mảng quảng cáo giữa làn sóng AI",
-      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNanoySXdubmxESU1aMnl4UGJvWkVQR2ZSVEZGM0dBUUNXbXBjOHgzUVo2VWFzeU5Na0JVeVBpY0VUWDJsdTB6ZUVGdm1GRVgxZVJyc0J6RkZGYXc2dTRtNWFQQXNDZVQ1ajg2X2ZxSTJIQ3BzT0w0dnBhRlZ5YUNoU1A2eXBfRW40dEVLR1BYVFhTV0UtUEJMVUprVjNjemdiczE3N3hHclRRTzUxLWFHRFpscHJsdlYwaHVtR1lvUDBtc2lzN3lucHdpU0VGNGxmemdMWA?oc=5",
-      "source": "Advertising Vietnam",
-      "date": "10/12",
-      "region": "vn",
-      "sector_id": "ai_data",
-      "sector_name": "AI & Dữ liệu",
-      "sentiment": "negative",
-      "score": -60.0,
-      "snippet": "",
-      "pos_hits": [],
-      "neg_hits": [
-        "cắt giảm"
-      ]
     },
     {
       "title": "The Real AI Job Destroyer Isn’t Mass Layoffs, but a Silent Hiring Freeze",
@@ -873,22 +876,6 @@
       ]
     },
     {
-      "title": "California Will Require Employers to Disclose AI-Driven Layoffs",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPNWF3NmNpOW0tMWQ2UXNOQzMxNFZnWGQ1VGROOTdDdnpET1pKUjk2aVZMbHdCVllXS1B3ZWtqLTFBRDVMSWtSQTRSalQzaHg5SHdrVzYzVkVwTjAtU0hBVjV0RlB1aVpJQXdnZ1NBRi0yMkk0TE8xUHF3aWVjS2dtZ2lMd01iVWxpRHUtWmFiTVpiZ0p6ekJQbEJkWW1CRkpUQUtWcWxOdURqbTVyMHFDQzE2dw?oc=5",
-      "source": "Governing",
-      "date": "15/12",
-      "region": "global",
-      "sector_id": "ai_data",
-      "sector_name": "AI & Dữ liệu",
-      "sentiment": "negative",
-      "score": -64.7,
-      "snippet": "",
-      "pos_hits": [],
-      "neg_hits": [
-        "layoffs"
-      ]
-    },
-    {
       "title": "Tech layoffs 2026 and the AI job market: the year in review",
       "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1hTWgzelVfN28tMXRfNWtMclh5bzVzQkczcUJta2dSdkVMcVUxSXJXaHdkM1cwYVhVZjVBMmUzNHRDSmdCMmlTZHkyZ1lrM2pmeE9PN3Y2R0VKTC1LQUZUNnhnSUhGdmg1S2pWSXNUZTZVTGpKd183MXhMVXVmWU0?oc=5",
       "source": "Revelio Labs",
@@ -985,6 +972,22 @@
       ]
     },
     {
+      "title": "Goldman Sachs: 208,000 layoffs blamed on AI, 319,000 data-center construction jobs",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQWnh4NGl0a3N3RWNqcVpmVHhCUm0xWmo5T2ZubFd6d2U4MzVGN2U1MnMzNXB3LTA5dUJtcVNFNVFYS2x1YUJ2Qmh4T3B5NEw4ZzllYXVqUVhDNC0zSDNpRmxBV0pXa21MWU5HT2w5R1FOWmNkbEFtZks4eFdVend1WV9KTGt0UlllYlNDcjhtZENsNU15ejExampHRHZobVdUbUxib1RB?oc=5",
+      "source": "Fortune",
+      "date": "04/12",
+      "region": "global",
+      "sector_id": "ai_data",
+      "sector_name": "AI & Dữ liệu",
+      "sentiment": "negative",
+      "score": -64.7,
+      "snippet": "",
+      "pos_hits": [],
+      "neg_hits": [
+        "layoffs"
+      ]
+    },
+    {
       "title": "7 nghề dễ bị cắt giảm việc làm nhất 5 năm tới, có cả lập trình viên web",
       "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQYk5ubU9yVHZlOEJNMEFZUnZrVmUtVGpHV3ZqejJHZTc5M2JZc2tqSjlwenZWMlZpaC1TOFRrUVBCaF9ZR1JORm1wOHZaYTJoS2V5aDZVbTFHWW1fV1BBcWtuWTZFZU5mQUduU0U4UkwydVQyUnFGOUlZdHBEUW5BTlZCMldMUzFQNElzRUxyYWFIclRUc0hzTE5kdzAzX2ZzSXNRZVYzWVRMQlhmcHFN?oc=5",
       "source": "CafeF",
@@ -1001,10 +1004,26 @@
       ]
     },
     {
-      "title": "Việc ít, lương giảm, sinh viên mới ra trường ngày càng khó tìm việc",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPbmVYZnRENFpZNXhSRXBfajc2LTRLQzM1TzRweWZpOUhVa052VmpKMDY2LTdmYVF1RmlWR0ZWLTA5c0xTT0xabkVJNC1vLWpxS2N6SWhTR2lDb19GNFpvUWxkTi0xYTJHVmNRTnFKSnNQWXUtTmdFSlFrajRhNlBCNVVkbHpUdnFrWmxzSl9jNkVCdw?oc=5",
-      "source": "Vietnam.vn",
-      "date": "18/12",
+      "title": "Nhu cầu tuyển dụng nhân sự IT mới ra trường giảm 26%, lương khởi điểm cũng đi xuống",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNSDUxTXdNdDYzWllMSm5Uc3p5SXdodDNYb1M3TVdhM3MwOFcxUFFPZ0std1RkcFh0Y1dZN29ud1FlYkprUzM2aklQaTktcEhfdThkNGNVSnV2N0JFMDJKakw4am1SX3FzQjFORDVaZVF1c3E5cnhOd1V0YzZJcHh0eDZHYk9GMkRYY2J6di1BcXBhcXpEVHNjNW1JZ1U2NlpLZEI2WlZNSjhPUTEyU01UY3hYZ2NOcmxiMjRqQ2dnOG4zbjDSAcgBQVVfeXFMTnNwU1JoX0hGdmpnR2lVRWprbTVNa1VidkNWZllZaUM0dERfWGRVSXB4R3pBVENwT2JSMlNQeUJ1Tk1VaGFleVhubWFmb05BUXNyam1zYk5zeGdvRlA2WUpJZWRrbnQtVnc1cVVzZWUyMldxbW1IU05TU1VwbkVHTk9odkZSY29LZkpocGNid2FhTldlTXRSNjZQN3dLUVlCUGhyZk5PdDRsUjAwbUI1WEJmbDg1UkJRVmZMdnJCdzNGWWtweVUzRk4?oc=5",
+      "source": "Báo Đời sống và Pháp luật",
+      "date": "20/12",
+      "region": "vn",
+      "sector_id": "software_it",
+      "sector_name": "Phần mềm & CNTT",
+      "sentiment": "positive",
+      "score": 67.6,
+      "snippet": "",
+      "pos_hits": [
+        "nhu cầu tuyển dụng"
+      ],
+      "neg_hits": []
+    },
+    {
+      "title": "Việc ít, lương giảm, sinh viên mới ra trường chật vật tìm việc",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNZmZTYUhabmVjSTB2MlprVUZWcUVVUmhkY0t2TGZWTjRRd0dSd2FrWDlwVjZoNnhZVXNQMVEwZXdYcVFOTTZONktPWDRySFdvcFdHMXp1NVFCbjU0M21NLWF2Z0U1bW1mZmpFbmFqeVdBeEw1bzZJZGttMWREQzFUM0QwYjJvYmFFUXJWRDNBMHZKN2RzZHRTT0ljbmtUY1JQR0Q5NA?oc=5",
+      "source": "Sinh viên Việt Nam",
+      "date": "20/12",
       "region": "vn",
       "sector_id": "software_it",
       "sector_name": "Phần mềm & CNTT",
@@ -1145,70 +1164,6 @@
       ]
     },
     {
-      "title": "Nhà Trắng sa thải Giám đốc An ninh mạng sau loạt sự cố công nghệ",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPdGQ5WnBtMk5ZcTNUNm1LQnE2T2xJZEp0TGdJcUlESXJGeDM0Q1VDZE93UllmRmQwcGhXSm1BeHBHcW9aN3ljV2JKLWF3MG52VUlfQWJ3ekdWajBCeVR2OFJjNWs1R1dxaWVKX2xaU2ZSYmJieHlGNC1mdzVudlUxSEc3b3R2SE80S1Z2SkRDSU5NZU84WURKdE9ZYUkzdmFCbHV1OFp6UQ?oc=5",
-      "source": "Laodong.vn",
-      "date": "20/11",
-      "region": "vn",
-      "sector_id": "software_it",
-      "sector_name": "Phần mềm & CNTT",
-      "sentiment": "negative",
-      "score": -64.7,
-      "snippet": "",
-      "pos_hits": [],
-      "neg_hits": [
-        "sa thải"
-      ]
-    },
-    {
-      "title": "Vì sao Giám đốc An ninh mạng quốc gia Mỹ bị sa thải?",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPMUNzcDhJZXprSGQzN0tDWjZDT2RHa1poQlNDQ3J6di1wSlhYd1ljOGRocHdfNWJjTGpOekRrUlNIZjMzcXFXeGVRc1o5ZlBKT2NhYi1wTnFIX3BIOHVaWGNlV0szWG5FOEtncHdEZ1NJVDV6bDdwaS1Sa0FPSEU3a1F0VGpVZTYxT2pJdDhDVktxRjFtUFFRYg?oc=5",
-      "source": "Báo Tuổi Trẻ",
-      "date": "20/11",
-      "region": "vn",
-      "sector_id": "software_it",
-      "sector_name": "Phần mềm & CNTT",
-      "sentiment": "negative",
-      "score": -64.7,
-      "snippet": "",
-      "pos_hits": [],
-      "neg_hits": [
-        "sa thải"
-      ]
-    },
-    {
-      "title": "Lãnh đạo an ninh mạng Mỹ 'bị sa thải'",
-      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5CREdzZmYzeUo1SERGV284dWg3dFc4Y2lkcWlCTjFTTVNUSVYyZVAwc09nZFpSVFVRdDViWkduUzRIbVpKWmZmQ1RBSkF2c3VuZXlFOUJ6cmQ4RWIwR1dSTnBDU2RsMkd1ZUJHMGprTHhkNl9xNDlTLXhB?oc=5",
-      "source": "VnExpress",
-      "date": "20/11",
-      "region": "vn",
-      "sector_id": "software_it",
-      "sector_name": "Phần mềm & CNTT",
-      "sentiment": "negative",
-      "score": -64.7,
-      "snippet": "",
-      "pos_hits": [],
-      "neg_hits": [
-        "sa thải"
-      ]
-    },
-    {
-      "title": "Ông Trump bất ngờ sa thải giám đốc an ninh mạng quốc gia",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPU0dwVDg0RHo4ZDZkNUNJQklnZmMybTU0bHBRWU51YmJlY0pwTmdPTy01c3I5d0YxMDlTV2NZQWlMTjBwMHJTZlZRaFVWdkVXdUF2cGZteUEyY19UbW54QTVkczhYSWhLUEZiSHo1VlY4eEtxZnluZzMyMlFhTXZzX01ockduYXdtZmlwS1F2ZEhVcU1Penc?oc=5",
-      "source": "VnReview",
-      "date": "20/11",
-      "region": "vn",
-      "sector_id": "software_it",
-      "sector_name": "Phần mềm & CNTT",
-      "sentiment": "negative",
-      "score": -64.7,
-      "snippet": "",
-      "pos_hits": [],
-      "neg_hits": [
-        "sa thải"
-      ]
-    },
-    {
       "title": "Ngành Kỹ thuật, Công nghệ thông tin: Lựa chọn đón đầu cơ hội việc làm",
       "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPQVdwdjk2ZWFvX292ODdzQUtfdnNZM08tc1Nya2VDMVFNdGE1VmtmQXAzQm1DNkJsLW9WZ1BIMGJQQmdFN2g4SGg3dzJfWmdmajFsVTd0VHpFeTRCc1g0cEFaRUJHLXRZRS03bmhKR3ZVNXNIcDBiY2VZbUdpdkRJVmpLNXlMbUhkdUtNMHZUa3pDRUM4NDRHMmRHVmx1OFJ4cDA2Yg?oc=5",
       "source": "Báo Nghệ An",
@@ -1241,20 +1196,6 @@
       ]
     },
     {
-      "title": "Giáo dục 24h: Thêm trường đào tạo ngành Kỹ thuật phần mềm công bố thông tin tuyển sinh dự kiến 2027",
-      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQYkZLZzE5ZUdTa2xESWFtWXJJY1VFOTBMQnQ2MWlMb3A2UFdsc1R3UE9KVmlJVnB1aHYtVkJLSDlGRUdBNFFKVzNxMl9FY3Jidi1jY1VncDQ2RXZPeTlZTWp3YUdPQUlITUxmbmU0a2pEdGRENG5uUzVoMElqSGljdUswdmVXWFlrRVhSRWdwYm1yZUFXOGNmSjFVZXdOaXdoY3VXRlhjRnhqSG5LSWFKU2JjalZhUThlMWYtX2xBdWVueHlXQVlMRlA5MXE5OUlpZTh0YmE5dXR1Z9IB3wFBVV95cUxPTXZyQ1hGR2VBRWhZQVZFSE1tUmNvdUo5MGl5czh1UlZiMUc2TW5fRkRodGlUcEtVTFZVc0hBdk5Ndm41dTBQMzNmTlZ4bTkyQUxpdmVnVlR1YUx1dWxOUEdQczhLM2paY1BlTHd2bDZQM1A4QkdkUThVSGR3eklDWjNuNjJ3eGIzb2R2QnVkaHVOZlRqY0Z3OWV4emc1azZhdkU4eXdIMldxaUIzb2JLVWN1VmJyNUNibU94SHNXVHRjMFZpamI1d2VWX0Fhbjd0MkxYSEk5MUZxdkNjUFRZ?oc=5",
-      "source": "Báo Đời sống và Pháp luật",
-      "date": "20/11",
-      "region": "vn",
-      "sector_id": "software_it",
-      "sector_name": "Phần mềm & CNTT",
-      "sentiment": "neutral",
-      "score": 57.1,
-      "snippet": "",
-      "pos_hits": [],
-      "neg_hits": []
-    },
-    {
       "title": "Hà Tĩnh sử dụng VNEID để tuyển sinh đầu cấp – giảm giấy tờ, thủ tục hành chính",
       "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOVTdia2UwQ05pT3VXNzlvTFJWREs0c29GQm1QZkpxcnBhZGxoOHlrbE5BcjI3Mm04blFLOEx6WjBoZEktS2xhZDBEOEVCMWx5SDEyUmp2aDVxSVFfU0VWT3hXTlNBZ3JIVFBja1Q0bHVaSzFvckJEVUM2NnVlQ19PS3lTNUowVjV3VkJIc3B4anEwaTFvSmUxWFZ5Q3o5c1FTYUhr?oc=5",
       "source": "Cổng thông tin điện tử tỉnh Hà Tĩnh",
@@ -1264,6 +1205,62 @@
       "sector_name": "Phần mềm & CNTT",
       "sentiment": "neutral",
       "score": 40.0,
+      "snippet": "",
+      "pos_hits": [],
+      "neg_hits": []
+    },
+    {
+      "title": "Cậu bé gốc Việt sinh năm 2009, làm CEO phát triển phần mềm giúp vệ tinh tự né va chạm, lọt vào chương trình có tỷ lệ tuyển chọn 0,1%",
+      "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxPcEExUGw2bkhMcnh4UmhQdFU5OC1OUmQ1cmNXZnVsa01tdXNTWHNxbmZ0ZGdEQUVhN3BUM2ZtaVBxdFhuM09SUTh5NHY5UlNpMkd0NTRzdFVxNElTcXNfejJWWTVfSTJ0eVlOb0ZXanBSc2UzaVJGSkJqRVBQd2xhWnk5RGUzUjYtVjdIOFV2OE1IVjFIWVdpeWhqNDcyYnpSS25yLUZYdE0zVDhaSS1MNF9lNjY1ZUxSb1hFWDdjSGdTUTNXcDlmTmpXSUI0U0tIV2N4VWdjNHdReGJVMk00SEs1dHpQTjhuX1ppSlZlMVM3WUhQbVo1Vg?oc=5",
+      "source": "Người Quan Sát",
+      "date": "08/12",
+      "region": "vn",
+      "sector_id": "software_it",
+      "sector_name": "Phần mềm & CNTT",
+      "sentiment": "neutral",
+      "score": 40.0,
+      "snippet": "",
+      "pos_hits": [],
+      "neg_hits": []
+    },
+    {
+      "title": "Tọa độ việc làm - Tập 18: Lập trình viên trong kỷ nguyên A.I – Làm chủ công nghệ hay bị thay thế?",
+      "url": "https://news.google.com/rss/articles/CBMiQEFVX3lxTFAtQVFhSWQwcmZsRUZYd1RWVFpFSVAtRGVabWE1cVl2UXNfMkV6TGpLWGVyVThndkNoRWNwZmwtSUg?oc=5",
+      "source": "VTVgo",
+      "date": "20/12",
+      "region": "vn",
+      "sector_id": "software_it",
+      "sector_name": "Phần mềm & CNTT",
+      "sentiment": "neutral",
+      "score": 0.0,
+      "snippet": "",
+      "pos_hits": [],
+      "neg_hits": []
+    },
+    {
+      "title": "Lương khởi điểm của sinh viên mới ra trường phổ biến từ 8 - 12 triệu đồng",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNc3lWQ1daRXZRU0VEYmZIR1lZVEZ6dE5heWx0MW5LRFViNjhPSDBWazZjSnh2Wk82T3NDQzh3dVVYV0RNTXpHWjRHZW0zNS1EZ3pxcVVUSHRaVnVEQ0Z4UnZUaExhS3dOaXVMWlZTamxkX0pwTGNYS3lCQ3IyZVcxSjdLeUpKT25lWkFQX1k4LU5rc2pYVV9XdERMZ0lNSWNFa2dsc1NYNTNIX3p4WmsxZQ?oc=5",
+      "source": "VOH",
+      "date": "18/12",
+      "region": "vn",
+      "sector_id": "software_it",
+      "sector_name": "Phần mềm & CNTT",
+      "sentiment": "neutral",
+      "score": 0.0,
+      "snippet": "",
+      "pos_hits": [],
+      "neg_hits": []
+    },
+    {
+      "title": "Mức lương của nhà phát triển AI cao gấp 1,6 lần kỹ sư phần mềm",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQTTl2YVRobEtOd2FvdjdYQTlYYnlMYURwekh3bEpNRGtOa3NlUGRUS19JM1BGQnpWalRaaTI5d3J2ZEVHV192d1paYzBiTzQ5SHBXR0FIUnV5OEIyQ195bWdMYThPVHY2UUJDSkZXM1B6elJ0ejU1UzdEeGtXZVh3bGI1dzE1U3RhbmxlYk5vTQ?oc=5",
+      "source": "VnEconomy",
+      "date": "18/12",
+      "region": "vn",
+      "sector_id": "software_it",
+      "sector_name": "Phần mềm & CNTT",
+      "sentiment": "neutral",
+      "score": 0.0,
       "snippet": "",
       "pos_hits": [],
       "neg_hits": []
@@ -1285,10 +1282,27 @@
       ]
     },
     {
+      "title": "Bay Area tech industry job cuts top 1,000 in recent weeks amid latest downsizing efforts",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQb2pkeExPMExBN21jNVRPRWxuMXVRaEZoRDBNVmFzalhoRWpxS1BPVFdVMFFFeG9zaUZ1bTZ3dDM1Q3dmNGNMWjB2REduNl9Ka1dEaEhaZDB2RzNKRDVYd3doeGRuY294b0xhNWs4RkR4VF9TTDh1Yk5IRFBHMUMxei1FV002eDg2WnI2ZWVtcnhXb1hnTV96ODg0RjBMT2JrS3B2Ujd6SkotUFc1c3c?oc=5",
+      "source": "The Mercury News",
+      "date": "09/12",
+      "region": "global",
+      "sector_id": "software_it",
+      "sector_name": "Phần mềm & CNTT",
+      "sentiment": "negative",
+      "score": -82.1,
+      "snippet": "",
+      "pos_hits": [],
+      "neg_hits": [
+        "downsizing",
+        "job cuts"
+      ]
+    },
+    {
       "title": "Tech layoffs 2026: Tracking all the job losses across Spotify, Amazon, Intel, Disney, Apple, Meta and others",
       "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxPVXNQT0NlVHdybUxuTURyN1puQ1NCRklrdjVfVzFZQVhNbnZaVDdGdllfZVc3N1Q1bmRuYlN6REw1ZG9ad0FnUlJQakNwQkd4Vm81RW9VdTlkODZEUFc2Yk4yRWYwQ3RsLXJxd19wZTVNdjRtMWFOR2NBYWR1Y1haclRXOWpzQWpOYXF4YXkwd1hZaXhucWdkOFRXM25XX2lLT0hUN1JsOVN0YkZHaGZBeFFiemFMemdKVTZoWl8zT21ScUJ0WV9yd01qdjFtNDBBc0ZCSFBEMFA5UjRESWFnR3Ntc1Jtbkl1cXdlNFl0TzR3dndSLXlJZWlndmtxcVU?oc=5",
       "source": "Yahoo Tech",
-      "date": "19/12",
+      "date": "18/12",
       "region": "global",
       "sector_id": "software_it",
       "sector_name": "Phần mềm & CNTT",
@@ -1298,6 +1312,23 @@
       "pos_hits": [],
       "neg_hits": [
         "job losses",
+        "layoffs"
+      ]
+    },
+    {
+      "title": "Amazon's Job Cuts Continue. Fresh Layoffs Hit Kindle, Books And Other Business Units as its Stock Rises.",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPUS12OWlGbFhxSjJ1WFNMZ09lbkp6dE5Rb283VXpJVUUxc25yV1VLWFJaN2o0U1EzbXJiUW5WVmEtUUJJNThMM1N0YTctZzVTVUI1NUY4S2FOTDJTRzZsTVNFVU1tdnMwcjBSX2dDaUJsTFBKXzRQazlnTGNIeDhpSmR5bURWXzg?oc=5",
+      "source": "Yahoo Finance Singapore",
+      "date": "01/12",
+      "region": "global",
+      "sector_id": "software_it",
+      "sector_name": "Phần mềm & CNTT",
+      "sentiment": "negative",
+      "score": -81.2,
+      "snippet": "",
+      "pos_hits": [],
+      "neg_hits": [
+        "job cuts",
         "layoffs"
       ]
     },
@@ -1372,7 +1403,7 @@
       "title": "Weekly Recap: Cloud growth and potential 10,000 job cuts",
       "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPNnBVSTVkdnNKRkEzaFg2bGFXYTVXZnQwd09JamswUk1hUW9SNmdDbURyS0F6Y1hkM19RT1FZWnJwbDZfUVZWTW54WGZTUWJlTU1WX05YUENYQm5zN2k2ZjM1NFhldGpTOHV4dDEtdkR3aG5BX1J4RWlKTGhNNUFxUEtwTmx0SUVUZDFqV0JOcE9UUWZod2RZNFJsNWltUUlYVG9kOVRTdWY0dzhWbUpoQ212d2JYcU1I?oc=5",
       "source": "TradingView",
-      "date": "29/11",
+      "date": "30/11",
       "region": "global",
       "sector_id": "software_it",
       "sector_name": "Phần mềm & CNTT",
@@ -1481,38 +1512,6 @@
       ]
     },
     {
-      "title": "Spotify Cuts 400 Jobs, Meta 8,000: Tech Layoffs Tracker",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOQUhsc0x5bEh3QlFjS2pGdWVyRGdnbTZld0hEWnFteHJrekNmV0wwb1pmc0ZFWTBCeXViTGluLUlSenhPMFRiVVNLRFhRdWZydlJ0SDVlRzZPbE9PZW1PR29vUUY5WGgzYTVUb2p2WTVqRGVkbjlWaXYwaFl3ZzJaMTRSbTRabU5wZ0JVa1lqMlFVbk54dUo2NlA5cXk4UQ?oc=5",
-      "source": "shattered.io",
-      "date": "19/12",
-      "region": "global",
-      "sector_id": "software_it",
-      "sector_name": "Phần mềm & CNTT",
-      "sentiment": "negative",
-      "score": -64.7,
-      "snippet": "",
-      "pos_hits": [],
-      "neg_hits": [
-        "layoffs"
-      ]
-    },
-    {
-      "title": "Video Game Layoffs Condensed Into One Short Video",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOc29GTGllYmptM1pMbHZPdnNOcE95RmpYUnJoU0pxc3MtZXFlMVFHX0ZLYk1oLUkzNnpJS1VaWk1aMk9RcGdBeC05TGR6RGF5cWdYbjFnV1FUZzdIeWR2bVlTckwxZXNzZ0MxblQwN2F2NWZQaVd2aWxHUjRVMzJXTFNnVG1vbENjOEVCVzFRcGFDTDBIOUE?oc=5",
-      "source": "destroy all fanboys!",
-      "date": "15/12",
-      "region": "global",
-      "sector_id": "software_it",
-      "sector_name": "Phần mềm & CNTT",
-      "sentiment": "negative",
-      "score": -64.7,
-      "snippet": "",
-      "pos_hits": [],
-      "neg_hits": [
-        "layoffs"
-      ]
-    },
-    {
       "title": "Cybersecurity workforce holds steady amid tech layoffs",
       "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQd21NZml0MURQakxGRGNUX1RQZVVIWDJDa1dnZndzOXIwUmE5WUxyQkY1dE1ieWJjSzc5RnRXX0lSWU1JdmpqS25kQl9OSENSOGpLbVRuZkhqZ1dzcWZnclBwT1hRY3hyTUg2cUllZUxSVkd0VkRTZzhvZnRGSERMQXJZYjZKdElZNVh0V0otek9ONmlueVg2cDg3WQ?oc=5",
       "source": "Channel Dive",
@@ -1610,6 +1609,22 @@
       "neg_hits": []
     },
     {
+      "title": "Apple ký thỏa thuận trị giá 8,5 tỷ USD với Micron, mở rộng sản xuất chip tại Mỹ",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQR1BLT3JhWEZvcWpKX1laNVg4QWVndzdZdkVTLWVMV3doWHpNMkZ4SjBKU2E0SEUyRlJOeVJ0UXdGSmdkMldoZi1PZ0hKRzhQUXNqVHJpVVM1cXhEZ1dWclFCRmR1eE9kMV8tLTN0dXJGUFFHR0YxYlpJa0RWRDBRWnN1S3phU0xfa294R01FNlFWT0dUYVdTYVlkbzZOU0hGZnJUblZlbl9obmNIemhQSUNrdXV5R2xDUEJ5UA?oc=5",
+      "source": "Vietnam+ (VietnamPlus)",
+      "date": "17/12",
+      "region": "vn",
+      "sector_id": "semiconductor_mfg",
+      "sector_name": "Bán dẫn & Sản xuất CNC",
+      "sentiment": "positive",
+      "score": 62.5,
+      "snippet": "",
+      "pos_hits": [
+        "mở rộng sản xuất"
+      ],
+      "neg_hits": []
+    },
+    {
       "title": "Xu hướng việc làm mới ở Trung Quốc: Dạy robot nhảy múa, thu nhập tiền tỷ",
       "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPQVJjUmtnZVR2ZS1Zb3dKSk9RQi1SdUR3NjNyMXZjQ3ZVNjhBQ0toQzZlUVBzZWFMTktKb1ljbUFMTUIwQW4yNC0wMGhxc05NUGFtUlI3ZjJLVGYzTWg4Y09lcHNmNWQ3V3B1WUhGdjEwbGpRcWl6VE9JVHNDQ0tCX20xcHNZVVBEbHZtTTdPRGlHUUctUnVEOXc3QmNPZTdsNldZS0lkZmJhaTYwWFdhQVVB?oc=5",
       "source": "afamily",
@@ -1690,6 +1705,22 @@
       "neg_hits": []
     },
     {
+      "title": "Podcast chuyên đề cuối tuần: Các hãng xe chuyển từ \"cắt giảm giá niêm yết\" sang \"tối ưu dòng tiền lăn bánh\"",
+      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQQ0xKN3o3X3FacHNQRDJCaFdaSFA4WkcyRnEwZHkyX2t4TTVMRUlOd3ZBTTNvNlRBTUNEd1d6OE5STE55Y2ZuaTV5OV9WbUpxRW1aaFM5ZmxRaW5zdHl5dExLZWZtQm1qelpyS1Uwdi1uX3QtYTZic2lYRkxzckpNWXp0eWJZSHhfWVNQS0htblVKVHU4TWFZaG04TkZjOFlsRllDYkhfQ1ZxMGxrbEo5QWowVThzeVdCbG4wRHZxUVpLWVZXQjBpS1lnSGtWWVZHS0xSMg?oc=5",
+      "source": "VnEconomy",
+      "date": "28/11",
+      "region": "vn",
+      "sector_id": "semiconductor_mfg",
+      "sector_name": "Bán dẫn & Sản xuất CNC",
+      "sentiment": "negative",
+      "score": -60.0,
+      "snippet": "",
+      "pos_hits": [],
+      "neg_hits": [
+        "cắt giảm"
+      ]
+    },
+    {
       "title": "Chi nhánh Megaspeed ở Indonesia nghi tuồn chip Nvidia giá hàng tỉ USD sang Trung Quốc",
       "url": "https://tuoitre.vn/chi-nhanh-megaspeed-o-indonesia-nghi-tuon-chip-nvidia-gia-hang-ti-usd-sang-trung-quoc-100261219105951562.htm",
       "source": "Tuổi Trẻ Kinh doanh",
@@ -1704,65 +1735,65 @@
       "neg_hits": []
     },
     {
-      "title": "Ông Trump hòa giải hai bộ trưởng sau màn đấu tố vụ chip Nvidia",
-      "url": "https://vnexpress.net/ong-trump-hoa-giai-hai-bo-truong-sau-man-dau-to-vu-chip-nvidia-5157797.html",
-      "source": "VnExpress Mới nhất",
-      "date": "19/12",
-      "region": "vn",
-      "sector_id": "semiconductor_mfg",
-      "sector_name": "Bán dẫn & Sản xuất CNC",
-      "sentiment": "neutral",
-      "score": 0.0,
-      "snippet": "Ông Trump đã họp kín với ông Lutnick và ông Bessent để hòa giải mâu thuẫn liên quan đến Nvidia, sau đó tuyên bố nội các đã \"đoàn kết\" Ông Trump đã họp kín với ông Lutnick và ông Bessent để hòa giải mâu thuẫn liên quan đế…",
-      "pos_hits": [],
-      "neg_hits": []
-    },
-    {
-      "title": "Sự thật về chiếc VinFast VF 8 bị \"bỏ quên\" nhiều tuần tại Lâm Đồng",
-      "url": "https://dantri.com.vn/o-to-xe-may/su-that-ve-chiec-vinfast-vf-8-bi-bo-quen-nhieu-tuan-tai-lam-dong-20261220081717742.htm",
+      "title": "Robot phẫu thuật vượt 6.348km, mở cơ hội mới cho người bệnh",
+      "url": "https://dantri.com.vn/suc-khoe/robot-phau-thuat-vuot-6348km-mo-co-hoi-moi-cho-nguoi-benh-20261221092749605.htm",
       "source": "Dân trí Trang chủ",
-      "date": "20/12",
+      "date": "21/12",
       "region": "vn",
       "sector_id": "semiconductor_mfg",
       "sector_name": "Bán dẫn & Sản xuất CNC",
       "sentiment": "neutral",
-      "score": 0.0,
-      "snippet": "(Dân trí) - Chiếc VinFast VF 8 phủ kín bụi trên quốc lộ 28 thực chất là xe cho thuê tự lái, bị đơn vị khai thác khóa chức năng sạc từ xa do phát sinh vướng mắc thanh toán với khách hàng.",
+      "score": 23.1,
+      "snippet": "(Dân trí) - Sau ca thực nghiệm phẫu thuật robot từ xa xuyên biên giới với đối tác Trung Quốc, Bệnh viện Trung ương Huế hướng tới làm chủ công nghệ, mở rộng cơ hội tiếp cận kỹ thuật cao cho người bệnh.",
       "pos_hits": [],
       "neg_hits": []
     },
     {
-      "title": "Robot hình người Trung Quốc gây kinh ngạc với cú lộn ba vòng không cần lấy đà",
-      "url": "https://thanhnien.vn/robot-hinh-nguoi-trung-quoc-gay-kinh-ngac-voi-cu-lon-ba-vong-khong-can-lay-da-185261220002310885.htm",
+      "title": "VinFast ký hợp tác với 41 đối tác quốc tế",
+      "url": "https://vnexpress.net/vinfast-ky-hop-tac-voi-41-doi-tac-quoc-te-5157124.html",
+      "source": "VnExpress Kinh doanh",
+      "date": "18/12",
+      "region": "vn",
+      "sector_id": "semiconductor_mfg",
+      "sector_name": "Bán dẫn & Sản xuất CNC",
+      "sentiment": "neutral",
+      "score": 23.1,
+      "snippet": "VinFast ký biên bản ghi nhớ với 41 đối tác từ 15 quốc gia, nhằm mở rộng mạng lưới kinh doanh, nâng cao năng lực và chất lượng dịch vụ hậu mãi trên toàn cầu.",
+      "pos_hits": [],
+      "neg_hits": []
+    },
+    {
+      "title": "Nhìn lại năm 2026 đầy biến động của Nvidia qua các con số",
+      "url": "https://thanhnien.vn/nhin-lai-nam-2026-day-bien-dong-cua-nvidia-qua-cac-con-so-185261221103907523.htm",
       "source": "Thanh Niên Trang chủ",
-      "date": "20/12",
+      "date": "21/12",
       "region": "vn",
       "sector_id": "semiconductor_mfg",
       "sector_name": "Bán dẫn & Sản xuất CNC",
       "sentiment": "neutral",
       "score": 0.0,
-      "snippet": "Màn nhào lộn của robot T800 gây chú ý, nhưng công ty EngineAI vẫn chưa tiết lộ công nghệ điều khiển phía sau.",
+      "snippet": "Từ biểu tượng của cơn sốt AI, Nvidia đã có một năm đầy sóng gió và đang bước sang năm 2027 trong hình hài sa sút khi gần 2.500 tỉ USD giá trị thị trường bị bốc hơi.",
       "pos_hits": [],
       "neg_hits": []
     },
     {
-      "title": "VinFast VF 9 mới liên tục lộ diện trên đường phố Việt Nam",
-      "url": "https://dantri.com.vn/o-to-xe-may/vinfast-vf-9-moi-lien-tuc-lo-dien-tren-duong-pho-viet-nam-20261219182917962.htm",
-      "source": "Dân trí Trang chủ",
-      "date": "19/12",
+      "title": "11 thiết bị Samsung Galaxy sắp nhận bản cập nhật One UI 9.5 Beta",
+      "url": "https://thanhnien.vn/11-thiet-bi-samsung-galaxy-sap-nhan-ban-cap-nhat-one-ui-95-beta-185261221091704422.htm",
+      "source": "Thanh Niên Trang chủ",
+      "date": "21/12",
       "region": "vn",
       "sector_id": "semiconductor_mfg",
       "sector_name": "Bán dẫn & Sản xuất CNC",
       "sentiment": "neutral",
       "score": 0.0,
-      "snippet": "(Dân trí) - Việc liên tục xuất hiện công khai trên đường phố Việt Nam cho thấy ngày ra mắt của VinFast VF 9 mới không còn xa.",
+      "snippet": "Không chỉ dừng ở dòng Galaxy S, chương trình thử nghiệm One UI 9.5 dự kiến còn phủ tới loạt máy gập sắp ra mắt và hai mẫu Galaxy A giá rẻ, tầm trung.",
       "pos_hits": [],
       "neg_hits": []
     },
     {
       "title": "Samsung ra mắt tủ lạnh 4 cánh có ngăn chỉnh nhiệt độ linh hoạt",
       "url": "https://vnexpress.net/samsung-ra-mat-tu-lanh-4-canh-co-ngan-chinh-nhiet-do-linh-hoat-5157699.html",
-      "source": "VnExpress KHCN",
+      "source": "VnExpress Số hóa",
       "date": "18/12",
       "region": "vn",
       "sector_id": "semiconductor_mfg",
@@ -1774,9 +1805,23 @@
       "neg_hits": []
     },
     {
+      "title": "Huế có nhà máy pin xe điện 130 triệu USD",
+      "url": "https://vnexpress.net/hue-co-nha-may-pin-xe-dien-130-trieu-usd-5157282.html",
+      "source": "VnExpress Kinh doanh",
+      "date": "17/12",
+      "region": "vn",
+      "sector_id": "semiconductor_mfg",
+      "sector_name": "Bán dẫn & Sản xuất CNC",
+      "sentiment": "neutral",
+      "score": 0.0,
+      "snippet": "Nhà máy pin xe điện với vốn đầu tư 130 triệu USD được đưa vào vận hành tại Huế sau 11 tháng thi công, công suất giai đoạn đầu 3 GWh mỗi năm.",
+      "pos_hits": [],
+      "neg_hits": []
+    },
+    {
       "title": "Samsung ra mắt máy giặt, máy sấy công nghiệp tại Đông Nam Á",
       "url": "https://vnexpress.net/samsung-ra-mat-may-giat-may-say-cong-nghiep-tai-dong-nam-a-5157158.html",
-      "source": "VnExpress KHCN",
+      "source": "VnExpress Số hóa",
       "date": "17/12",
       "region": "vn",
       "sector_id": "semiconductor_mfg",
@@ -1784,48 +1829,6 @@
       "sentiment": "neutral",
       "score": 0.0,
       "snippet": "Samsung giới thiệu hai mẫu máy giặt và máy sấy công nghiệp dung tích lớn, hướng đến cửa hàng giặt sấy tự phục vụ, khách sạn, cơ sở y tế và doanh nghiệp.",
-      "pos_hits": [],
-      "neg_hits": []
-    },
-    {
-      "title": "Apple chi 8,5 tỷ USD mua chip nhớ sản xuất tại Mỹ",
-      "url": "https://vnexpress.net/apple-chi-8-5-ty-usd-mua-chip-nho-san-xuat-tai-my-5157015.html",
-      "source": "VnExpress KHCN",
-      "date": "17/12",
-      "region": "vn",
-      "sector_id": "semiconductor_mfg",
-      "sector_name": "Bán dẫn & Sản xuất CNC",
-      "sentiment": "neutral",
-      "score": 0.0,
-      "snippet": "Apple ký thỏa thuận trị giá 8,5 tỷ USD với Micron nhằm đảm bảo nguồn cung chip sản xuất tại Mỹ giữa cơn khát bộ nhớ toàn cầu.",
-      "pos_hits": [],
-      "neg_hits": []
-    },
-    {
-      "title": "Nvidia hướng dẫn cách đọc tên công ty",
-      "url": "https://vnexpress.net/nvidia-huong-dan-cach-doc-ten-cong-ty-5156525.html",
-      "source": "VnExpress KHCN",
-      "date": "16/12",
-      "region": "vn",
-      "sector_id": "semiconductor_mfg",
-      "sector_name": "Bán dẫn & Sản xuất CNC",
-      "sentiment": "neutral",
-      "score": 0.0,
-      "snippet": "Hãng chip lớn nhất thế giới Nvidia cho biết tên công ty phải được phát âm là \"en-VID-ee-uh\" thay vì \"nuh-VID-ee-uh\".",
-      "pos_hits": [],
-      "neg_hits": []
-    },
-    {
-      "title": "Phòng thí nghiệm đóng gói vi mạch tiên tiến bắt đầu vận hành",
-      "url": "https://vnexpress.net/phong-thi-nghiem-dong-goi-vi-mach-tien-tien-bat-dau-van-hanh-5156325.html",
-      "source": "VnExpress KHCN",
-      "date": "15/12",
-      "region": "vn",
-      "sector_id": "semiconductor_mfg",
-      "sector_name": "Bán dẫn & Sản xuất CNC",
-      "sentiment": "neutral",
-      "score": 0.0,
-      "snippet": "Dự án VSAP Lab giai đoạn 1, với công suất 3 triệu sản phẩm mỗi năm, đi vào vận hành, hỗ trợ các nhóm thiết kế chip chế tạo mẫu và kiểm thử tại Việt Nam thay vì gửi ra nước ngoài.",
       "pos_hits": [],
       "neg_hits": []
     },
@@ -2029,7 +2032,7 @@
     },
     {
       "title": "Orange EV is hiring for skilled jobs in KC",
-      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOMEdOMnk2X3FqekpJOWNEbS1RZ3ZqZGdEanpyZ0NERjlTanViN0ZYajFncmwyU3M0SVdZc0tKN0NUU3NrNlRwMzNXS2FDdDNfeHFPV2pkMmxtdkE5ZUxRZmVLM19kdnlSTmNwcDZaSG45S3B6UkFibEdNUnRoYlU3Mg?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5fZmhBRmo4alNOZ21yTi1GR3BJSkhQdHh5Um1PTW9WalM1ZUdQMThmRlVlc1g1QTlQY2d1cnBodkxMYmRfelpseDJERGtZdlplamc2ZW93cWpvbl9mVnI0Z2Z2SUdYQmozTnFfMlhfS1pBV0tYX3RHM9IBjAFBVV95cUxQb1g0VzMzZnl3ZmVmcjd4Q1dPY3NGaE1OZmhkV1hJU1RQQzRNZGRSOUMzbHpiQUpsRHhzaExKdlhSYkI3RDh0SGN1R2R6aEJ6c0ZmcWVQeC1ON181VWQ5R1hVRTBFSTduek1Fd29qZHVBMzRrcUZDcU5RZHY5QUVJYUdmSk9lV09YVDllag?oc=5",
       "source": "KCTV",
       "date": "14/12",
       "region": "global",
@@ -2060,16 +2063,32 @@
       "neg_hits": []
     },
     {
-      "title": "Tesla Cybercab crash in Texas comes amid robotaxi expansion",
-      "url": "https://techcrunch.com/2026/12/17/tesla-cybercab-crash-in-texas-comes-amid-robotaxi-expansion/",
+      "title": "Government targets 45,000 annual manufacturing apprenticeships in new jobs plan",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQZnhfdXBrdk9KRkR0dXZIbFJfalozRDhaV2o1UjVELWhqekRacy1tdVJXMFVMdGswNHo3M1NBWkY1NkJHamppT3VrMXdrX2xYSjJQb05pMk1jRTlUeEhpT2NHM1FUY1ZPeklNZGlUci1zcWhyYTB3RHpsSU9jVW9xMk1JWlNrZ05xUlVnTk0yaUtmVUxHb2tUbUpOUDlKcEJmSjhmRHRSRmpMajN0MWJvRHpkcHJHVTBuaXgwdw?oc=5",
+      "source": "The Manufacturer",
+      "date": "07/12",
+      "region": "global",
+      "sector_id": "semiconductor_mfg",
+      "sector_name": "Bán dẫn & Sản xuất CNC",
+      "sentiment": "positive",
+      "score": 62.5,
+      "snippet": "",
+      "pos_hits": [
+        "new jobs"
+      ],
+      "neg_hits": []
+    },
+    {
+      "title": "US Senate passes new chip export controls",
+      "url": "https://techcrunch.com/2026/12/20/us-senate-passes-new-chip-export-controls/",
       "source": "TechCrunch",
-      "date": "17/12",
+      "date": "20/12",
       "region": "global",
       "sector_id": "semiconductor_mfg",
       "sector_name": "Bán dẫn & Sản xuất CNC",
       "sentiment": "neutral",
-      "score": 46.4,
-      "snippet": "The single-vehicle crash, which did not result in any injuries, occurred in a recently expanded service area.",
+      "score": 0.0,
+      "snippet": "As China’s access to advanced AI chips comes under new scrutiny thanks to Nvidia’s Jensen Huang scandal, the U.S.",
       "pos_hits": [],
       "neg_hits": []
     },
@@ -2102,17 +2121,19 @@
       "neg_hits": []
     },
     {
-      "title": "Will the Nvidia scandal help rival chip makers?",
-      "url": "https://www.bbc.co.uk/news/articles/cr8682j969d2o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Business",
-      "date": "15/12",
-      "region": "global",
-      "sector_id": "semiconductor_mfg",
-      "sector_name": "Bán dẫn & Sản xuất CNC",
-      "sentiment": "neutral",
-      "score": 0.0,
-      "snippet": "With Nvidia's CEO caught in a scandal, can rival chip makers take a bite from its market share?",
-      "pos_hits": [],
+      "title": "Bà Đoàn Thị Đẹp chi gần trăm tỉ mua cổ phiếu Chứng khoán Bảo Minh",
+      "url": "https://tuoitre.vn/ba-doan-thi-dep-chi-gan-tram-ti-mua-co-phieu-chung-khoan-bao-minh-100261220171648587.htm",
+      "source": "Tuổi Trẻ Kinh doanh",
+      "date": "",
+      "region": "vn",
+      "sector_id": "finance_banking",
+      "sector_name": "Tài chính – Ngân hàng",
+      "sentiment": "positive",
+      "score": 40.0,
+      "snippet": "Cùng với việc mở rộng quy mô tài sản, nợ phải trả của công ty cũng tăng mạnh từ gần 364 tỉ đồng lên gần 828 tỉ đồng.",
+      "pos_hits": [
+        "mở rộng quy mô"
+      ],
       "neg_hits": []
     },
     {
@@ -2199,6 +2220,38 @@
       "neg_hits": []
     },
     {
+      "title": "Từ năm 2027, chi trả bảo hiểm xã hội, bảo hiểm thất nghiệp qua VNeID",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPZmZVYmpiZU9Jb0xOMzlBdk9tdjZEUm1GaU5TaXRkNk1hdFQ2Ylo5LW84U1JaQndFUlAwWGU4MEUxSTc3THk4TVQzUmxHVDJMNWNuUFdzMlNZUjJGcEpSUWhRTl95UmdwWXI5NnBSSFdvRWJlYlVmZ2c5amIwTkZTREZoYnhxOW13UjV1NzdnTVB6X2ppY0pteU54ak1QbldDdWc?oc=5",
+      "source": "Báo Thanh Hóa",
+      "date": "21/12",
+      "region": "vn",
+      "sector_id": "finance_banking",
+      "sector_name": "Tài chính – Ngân hàng",
+      "sentiment": "negative",
+      "score": -64.7,
+      "snippet": "",
+      "pos_hits": [],
+      "neg_hits": [
+        "thất nghiệp"
+      ]
+    },
+    {
+      "title": "Phát huy vai trò bảo hiểm thất nghiệp trong nâng cao năng lực thích ứng của người lao động",
+      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOVDg2VzdCenpxVklzUFZjOGxiRE9EdlFKdXBfT0dvZ0lZYWN4bS14YTNsRERIbW1hWGRMY2I4Tkx2cDZ4amR1MVVJUTJWUExPMXpRTHFZVUFlNWdPV3M0ZkFzRGluSkxWQVV2c3NTVUY0WkhRSWVEb1JzN1p4Mk9tbW9ydWNRZnNlb3VLb29FMk9CejlyMWlQQkVobkVvdlRuV3RudndWNWF5cGN0UXd1d1pMQklhNmVmSkVVYldwa3p4Tlpqc0t3ZHZrd3JVcE1WbGFQaXY1NHo?oc=5",
+      "source": "Tạp chí Kinh tế - Tài chính Online",
+      "date": "20/12",
+      "region": "vn",
+      "sector_id": "finance_banking",
+      "sector_name": "Tài chính – Ngân hàng",
+      "sentiment": "negative",
+      "score": -64.7,
+      "snippet": "",
+      "pos_hits": [],
+      "neg_hits": [
+        "thất nghiệp"
+      ]
+    },
+    {
       "title": "Đóng bảo hiểm thất nghiệp nhiều năm, vì sao nghỉ việc không được trợ cấp?",
       "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQbUhjcG00TW95SGZ0ZGtndXFZNHpuX2x0RXZ2T1hpRkFsOU9ia2FjUU1yaDd1MFBVTVNadHh0NDA3ZzNnbUdRN3hOakkyX1JSUHF0ZzJ0d0RJQXhMNFVWYkpBcF9jdjIxUUV6enBtMXJRUE91ampQNEFQaHBBSVl3UFpidDgwOER6eUk5OFFYZ3lMeEhVcG96aVRQWHZNQlMyX01JUVhTU2FCV3duWGFXaGdFRThBQThLRGdKTkNzZkR0aE56YXZEN1RGbkdCQQ?oc=5",
       "source": "Báo Dân trí",
@@ -2219,22 +2272,6 @@
       "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNSFVtMUVVXzhGVExIM2hCeU5MQnVjZXV6dXFHTzBDQkxKZzhuQ1BkaUNKd1QwUjhPdUREY25ZakRBRWltSTc2STBSbWpMcnlVX3VKRlZURnc2SDdiTmc4d3NweVpYNDZ0YkVodG42MWdOTUNqZmozaVM3OXJERUM5NG96cm41NG1IZkVMVlYzZkNFaGJMY3p6VzFWSGhxekpOSlQxdjFiUXFoQ0J3b09vZWNRVWo0V0NJTjRWamJqbTA0UnAzbVpjT0UtNkpEQmc?oc=5",
       "source": "chinhsachcuocsong.vnanet.vn",
       "date": "19/12",
-      "region": "vn",
-      "sector_id": "finance_banking",
-      "sector_name": "Tài chính – Ngân hàng",
-      "sentiment": "negative",
-      "score": -64.7,
-      "snippet": "",
-      "pos_hits": [],
-      "neg_hits": [
-        "thất nghiệp"
-      ]
-    },
-    {
-      "title": "Vai trò chủ động của bảo hiểm thất nghiệp: Giảm nguy cơ thất nghiệp trong thời đại công nghệ mới",
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPUFlIYVIxMmtwTkdNa09qZF9GLTlTM21ZNVNEOTZKS3J3RUdGeFRRNlpLRzFzdkdIMjI4X1ByZVUtS0lRUDRZMkV1WWxtcGg4SENzZ0RiNFpBQ3c2VDJRby04eU1jbnpPRWlfRVdVNlhzZE9rTHJybTRFQ2taMUJ6azQ0dGxqcGZOX3pDNEpDWnAxclZHZ1RTa21iWTB4OGJOeGxIN3I4VHNnZFVLLXc3X0ZoSjhKejgxUzlsMkhQeUM?oc=5",
-      "source": "Báo Pháp Luật Việt Nam",
-      "date": "18/12",
       "region": "vn",
       "sector_id": "finance_banking",
       "sector_name": "Tài chính – Ngân hàng",
@@ -2279,26 +2316,10 @@
       ]
     },
     {
-      "title": "Thực hiện hiệu quả chính sách bảo hiểm thất nghiệp tại tỉnh An Giang",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOQ3U3b0xXZnp4aEdVYWl1V1dtendRaHFaX0FRWHpmbEV6cGp3MWNXVWtVQklic2hSLWhXTEJwU3lOdDV2d3JDUWhvRUNqUFNSeml2akRMRkRlbjdBVUY1ZG92ZXhqMmxGYVBvb1lKTGZvdTNEZ2drNWVubUhSeGppN3RINjRMUE5xTC1najltdi01V1VjU0owV3V1SjZUT0ptOFhCLUJmeWNNQlRycHc?oc=5",
-      "source": "https://tcnnld.vn/",
-      "date": "15/12",
-      "region": "vn",
-      "sector_id": "finance_banking",
-      "sector_name": "Tài chính – Ngân hàng",
-      "sentiment": "negative",
-      "score": -64.7,
-      "snippet": "",
-      "pos_hits": [],
-      "neg_hits": [
-        "thất nghiệp"
-      ]
-    },
-    {
-      "title": "Hơn nửa triệu người tham gia bảo hiểm thất nghiệp ở Phú Thọ",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPN3piMFNuOENHcHdVaTh6RGdaaEEwMTZKZEo3dnRuZ1RPaUpybE12ZnVpb1NKcDdESmJsX3BYZmJZWnFGQ2ZDUkhDMFBEalExWFVIQXFjeGdQMFpKbVhjY3c5VEwzUmw3THpkTEFDc0p4U2RDRHdqX25TNkotc29HUHlQcTZlbF85OENJQ0g3ZzlTUlhpSUtsUFVjNHNoU1pwRUE?oc=5",
-      "source": "Laodong.vn",
-      "date": "13/12",
+      "title": "Chủ động triển khai chính sách bảo hiểm thất nghiệp",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQOG9PNjJlcWttTXRQWG9qcE1VT0NiTkgzSjA5c2wxUnRyeGNHV1RfamxjdDE0V0hqa1llNHllbWFFT1VvSFZmcWpMRXlqUG5sTzBFdUktbHFfakF2T3ZBRDEtR3VyZFZqUDd0T0ZXcC1lZl9ISTJRVXZWV01JbmYwSG90a1UyYzlaNHVHNk9zZmxzZ0pEeGZfNg?oc=5",
+      "source": "Báo Sơn La",
+      "date": "14/12",
       "region": "vn",
       "sector_id": "finance_banking",
       "sector_name": "Tài chính – Ngân hàng",
@@ -2375,22 +2396,6 @@
       ]
     },
     {
-      "title": "'Siết' chế tài để ngăn chặn trục lợi bảo hiểm thất nghiệp",
-      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNZ29VTDcwcHQtMmt1WEFWLVZKcC1Zbl9MRXNrX0VxZ3ZabHV1OXUzZ2ljajhPTEVIQ2lTUzI2eGZxN1hJXzdpcFYxYmFYMnZIcUxkN21jMXpNZjZlU3BmLWk5NDJ6MFFESEVUSEhQZ0pHZjh3Sm9WM0s4Y2RwRjc0dml2QjBkTE1CMjBn?oc=5",
-      "source": "Báo Pháp Luật Việt Nam",
-      "date": "09/12",
-      "region": "vn",
-      "sector_id": "finance_banking",
-      "sector_name": "Tài chính – Ngân hàng",
-      "sentiment": "negative",
-      "score": -64.7,
-      "snippet": "",
-      "pos_hits": [],
-      "neg_hits": [
-        "thất nghiệp"
-      ]
-    },
-    {
       "title": "Phát huy vai trò của chính sách bảo hiểm thất nghiệp ở Lào Cai",
       "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQTUdXM0ltTFhtRjFXY1VKd19VcGhYQmNuYmJXVVdZR2VWalRSZFhYWmZVM1dRc3Iyb094SDB6Z2xsdC1EU1lTMHc3YzY4MmFsZVRGeW9meF9JT2NVb05CRWZfd0ZaZDhlT29GRUxWZUVIOF9taFZaM29pQnN1NTl5dExDVkFBcFJiNmRZVDJzanpNU2ljRXY5MWtQWEw1LXFrTURUZkFR?oc=5",
       "source": "https://tcnnld.vn/",
@@ -2421,6 +2426,22 @@
       "neg_hits": [
         "unemployment",
         "jobless"
+      ]
+    },
+    {
+      "title": "Volkswagen Trims 2026 Sales View, Sees Job Cuts Weighing on Margin",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1neDJPTTFVMGF4aGVqYlRYNW9NZ3FiM0V2LVdjaWxqbUpfVmZYcDI1LVQ5T2VLOTdCd1FoQUF4RHVLeFFmb0gtUDZHQmt6STRpRGU4QWpPSnZqQjdBdGltX092R0h3Yk52cVhkdWJzM2RRZkFOeGdQVw?oc=5",
+      "source": "WSJ",
+      "date": "08/12",
+      "region": "global",
+      "sector_id": "finance_banking",
+      "sector_name": "Tài chính – Ngân hàng",
+      "sentiment": "negative",
+      "score": -71.4,
+      "snippet": "",
+      "pos_hits": [],
+      "neg_hits": [
+        "job cuts"
       ]
     },
     {
@@ -2489,10 +2510,10 @@
       ]
     },
     {
-      "title": "Goldman Sachs Looks to Cut Junior Banker Hiring",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNLUxITHZvY1p5YjhzOC1qMXB2ckFOZGN5bDJGemJIajdsWks5WnAzOFVkQWh6MVRYXzE3QVZRWUhPUlA4RmhuanJpT2oybXFGRW9abDRnVGpfM01abW5nM3RVbHRNR0EyRGZ1UGo1ZDBvN09XbjFDQVc3N3o4TWJTZ0l4VU9NdnFDV3c5VEViRE1nZw?oc=5",
-      "source": "Newser",
-      "date": "14/12",
+      "title": "💰 Colorado Springs Accounting & Finance Jobs – Multiple Roles Hiring",
+      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOZEdWTXk5QjhnN1lwUXZPajlwck1HOGRmZVE1bnp3X3BiYWlfQ1BjZkwyMDllOFoxVDJfdm5wQnJMVnVhXzBlWHVCSDQ4bnQ2Q1QxM1ZiZkpadkxBXzhDZG94bzJVY3praDNVYkxDVExpTnpLSFZvaklSbG1KRWxhVjlxWV9TS2RtTld2cklCTHJkUkdqbWdDOXB3ZXZTaF9iWGFZTmROaXlHaUJNNzhuMGViMGF2NVJETXNCZkotNzduaGVlaXdZM1lrWWhBUVEyNDJsTTY0TUk5WkR6?oc=5",
+      "source": "NewsBreak: Local News & Alerts",
+      "date": "17/12",
       "region": "global",
       "sector_id": "finance_banking",
       "sector_name": "Tài chính – Ngân hàng",
@@ -2505,10 +2526,10 @@
       "neg_hits": []
     },
     {
-      "title": "Goldman Sachs weighs 10% slash to junior banker hiring as AI ‘robots’ speed up deals",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNQXZRdlA5U0podGYzRFpvSWtYTzBkLUZ6MklHVW1fTWJiZ0hmSm9wRHctZUlYZVBsc0hGRVhMUTdnUG93X1BXVHFIQWgzVTkxbVc2SFpVREcwbGplVzBoSlJVQ0hoT19Hazh3MDYxVUp5LW51NDNHNUE1R0RRdzgtaW1Sc0hCTk05MXFPNzlGR1lKODlfOXhtTg?oc=5",
-      "source": "Yahoo Finance",
-      "date": "11/12",
+      "title": "Goldman Sachs Looks to Cut Junior Banker Hiring",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNLUxITHZvY1p5YjhzOC1qMXB2ckFOZGN5bDJGemJIajdsWks5WnAzOFVkQWh6MVRYXzE3QVZRWUhPUlA4RmhuanJpT2oybXFGRW9abDRnVGpfM01abW5nM3RVbHRNR0EyRGZ1UGo1ZDBvN09XbjFDQVc3N3o4TWJTZ0l4VU9NdnFDV3c5VEViRE1nZw?oc=5",
+      "source": "Newser",
+      "date": "14/12",
       "region": "global",
       "sector_id": "finance_banking",
       "sector_name": "Tài chính – Ngân hàng",
@@ -2537,9 +2558,25 @@
       ]
     },
     {
+      "title": "Goldman Sachs weighs 10% slash to junior banker hiring as AI ‘robots’ speed up deals",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNQXZRdlA5U0podGYzRFpvSWtYTzBkLUZ6MklHVW1fTWJiZ0hmSm9wRHctZUlYZVBsc0hGRVhMUTdnUG93X1BXVHFIQWgzVTkxbVc2SFpVREcwbGplVzBoSlJVQ0hoT19Hazh3MDYxVUp5LW51NDNHNUE1R0RRdzgtaW1Sc0hCTk05MXFPNzlGR1lKODlfOXhtTg?oc=5",
+      "source": "Yahoo Finance",
+      "date": "11/12",
+      "region": "global",
+      "sector_id": "finance_banking",
+      "sector_name": "Tài chính – Ngân hàng",
+      "sentiment": "positive",
+      "score": 62.5,
+      "snippet": "",
+      "pos_hits": [
+        "hiring"
+      ],
+      "neg_hits": []
+    },
+    {
       "title": "Goldman Eyes Junior Banker Hiring Cuts as AI Savings Take Hold",
       "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQN3Y2cUJuQlBYYXpqNlZBTE1kOE1LcnpxMzl3bXR1VnViaHhKQVIydlJ0R2puTGVreVNteWl1VDZodGpzTnFuRXR6cGhYTFlyU0JpbGVQVzQyQjdoXzZCb1dfbnU0cy1URGVfQ2lsd1B1d0dKWkpLUS15NTQ2WUpILVdUTVpsUXIyeFFUcGx1SmtFLTN2TFZ2ZDZjQVdodDlqbjNtS1l2dkFfZlVfYUo5WHJ3NA?oc=5",
-      "source": "Bloomberg",
+      "source": "Bloomberg.com",
       "date": "11/12",
       "region": "global",
       "sector_id": "finance_banking",
@@ -2633,6 +2670,22 @@
       "neg_hits": []
     },
     {
+      "title": "Newmark Expands Multifamily Debt & Structured Finance Capabilities in Memphis, Hiring Alex Yates",
+      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNazZKY0Q1bDg2NjItSHZqX2VZYk5Ib0FqZERFRkRoVjhCSUlpbHVRMjdPazRSSUhwS3FwYVBfc2J1TUNvTFBMOTIwZld5Z29xcUlXVVh3N3VuQ0xDY0hSUDlYaTVKMGtnSFJvTkxMWmVoeEtxUEl6X1pZM1FtNXNESFhJSmNPOGp0RzRFdnpFeEtGVWswVFVldDU4YTR3R20xNlFnU3hqY0VZVFFHano0eklOT1lEV3RwUUdqLUJyRDQ4NGF2Wm5iWi1DTmZSRnJZSVBnUg?oc=5",
+      "source": "Newmark",
+      "date": "07/12",
+      "region": "global",
+      "sector_id": "finance_banking",
+      "sector_name": "Tài chính – Ngân hàng",
+      "sentiment": "positive",
+      "score": 62.5,
+      "snippet": "",
+      "pos_hits": [
+        "hiring"
+      ],
+      "neg_hits": []
+    },
+    {
       "title": "Local insurance provider continues hiring push, lands major 2027 partnership",
       "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQaGcwdk92REZQdTNVcDdaSnBXY2QzMXJBckdNOXcxdEdvTnlnTmVLdl8xcGNHNjlJY1JHRkg3cnI3TWZ2MU9Udm5CWkpGX2xZcXBtZ2NxMW9UY1VsaXNhZlNfVEVZTDFCaXNHU1RVdHZiUjZmcHdoQVRkZVphbTNldEFDcWwzUGM2RWNSRzB4SWZHQ1pxcnU3SWFiVGVvYnRZM0NDbVQ5UTg?oc=5",
       "source": "The Business Journals",
@@ -2649,52 +2702,6 @@
       "neg_hits": []
     },
     {
-      "title": "💰 Tupelo finance jobs with multiple bank roles hiring now",
-      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOMC1tWlRIZHFUWHZjbmZMQS16bXMzdlFnR0lpX3d3dkhSbFdMZWNfNzl5UXc3cjJvLVNiWE5CMHIycTliSk9mY1JSV0ZxYVhZb1E4WFNWcWZQTnpsNVdlQzJYdEdXdUYtd2VYeWZqbHg1X25JMzJvWTFQeF9waWF6cEotejVfZ3lmWm1UYmVoMmZOdGFUYTJndWg5eVMyZlkxai10Mzh3WjU4UkJrSXhDM05NWFpKUHg5VmJSVE9fUFB5Smtna0E?oc=5",
-      "source": "NewsBreak: Local News & Alerts",
-      "date": "20/11",
-      "region": "global",
-      "sector_id": "finance_banking",
-      "sector_name": "Tài chính – Ngân hàng",
-      "sentiment": "positive",
-      "score": 62.5,
-      "snippet": "",
-      "pos_hits": [
-        "hiring"
-      ],
-      "neg_hits": []
-    },
-    {
-      "title": "Spotify cuts 5% of workforce amid broad restructuring",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNcDZCTG5QNkNyZnd0ZlRLR3ZYeUpHczVKTC13eTI2VWs2VENoaGJUTkE5Wm5tQjhtR2ZFSEczaHliR1k4MFl1cmRuMUxPVUdnT0FiM0poUGRTWWpfLTZEaEhDN2xvUzQ3Nkkzd3VmMm4yRTFndnVZNXI0eURPSVVKMnpoS3cxZVZmeXU4b2FtbnNqVlJwUVBvZjI0dXhMdnlpdGw1Y2Zadw?oc=5",
-      "source": "Yahoo Finance",
-      "date": "09/12",
-      "region": "global",
-      "sector_id": "finance_banking",
-      "sector_name": "Tài chính – Ngân hàng",
-      "sentiment": "negative",
-      "score": -57.1,
-      "snippet": "",
-      "pos_hits": [],
-      "neg_hits": [
-        "restructuring"
-      ]
-    },
-    {
-      "title": "From market rout to rally: How we navigated Wall Street's wild week in stocks",
-      "url": "https://www.cnbc.com/investingclub/2026/12/19/from-market-rout-to-rally-how-we-navigated-wall-streets-wild-week-in-stocks.html",
-      "source": "CNBC Top News",
-      "date": "19/12",
-      "region": "global",
-      "sector_id": "finance_banking",
-      "sector_name": "Tài chính – Ngân hàng",
-      "sentiment": "neutral",
-      "score": 0.0,
-      "snippet": "Last week's volatility reinforced the value of maintaining ample cash and having the discipline to deploy it when others are selling.",
-      "pos_hits": [],
-      "neg_hits": []
-    },
-    {
       "title": "Quảng cáo sáng tạo góp sức phát triển công nghiệp văn hóa TP.HCM",
       "url": "https://tuoitre.vn/quang-cao-sang-tao-gop-suc-phat-trien-cong-nghiep-van-hoa-tphcm-100261219192452512.htm",
       "source": "Tuổi Trẻ Kinh doanh",
@@ -2708,6 +2715,22 @@
       "pos_hits": [
         "mở rộng quy mô",
         "mở rộng"
+      ],
+      "neg_hits": []
+    },
+    {
+      "title": "Từng bị ngó lơ, thương hiệu nội nay được săn đón ở Trung Quốc",
+      "url": "https://vnexpress.net/tung-bi-ngo-lo-thuong-hieu-noi-nay-duoc-san-don-o-trung-quoc-5157924.html",
+      "source": "VnExpress Kinh doanh",
+      "date": "19/12",
+      "region": "vn",
+      "sector_id": "marketing_ecom",
+      "sector_name": "Marketing & TMĐT",
+      "sentiment": "positive",
+      "score": 62.5,
+      "snippet": "Khi người Trung Quốc thay đổi thói quen chi tiêu, các trung tâm thương mại nước này cũng săn đón thương hiệu nội để thu hút khách mua.",
+      "pos_hits": [
+        "được săn đón"
       ],
       "neg_hits": []
     },
@@ -2760,39 +2783,37 @@
       "neg_hits": []
     },
     {
-      "title": "Ngành bán lẻ tăng tốc tuyển dụng cuối năm: Những vị trí nào đang mở ra cơ hội cho người tìm việc?",
-      "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOWk0tMC1VM2kzX1VPWEh5VWZDUV93dWNSX0ZsanVVREUzOFEzRTJON0ptMEN4MGc4MjdaWlhaTjd4RlhJVi1yYnpUMlZpYWtXWmFOVV9pWE1jTUVReVhSZWcySVd5U3N0dmhCbzVac3YtMlhKbFFBM3ZFY1g0UmVhREIyRjNsR3AwY2ZhNHUxUC1oMGZwdXN2dXpIVC1vVUlqQy13TWpmTmVLUmxCVWZlOHlSNkQ2N2t0R3pfdm9BdElENFQ1dFFudXZ6NmNOaUtjV0NmYnpaZHNJLXM5ZHFKWmpjTQ?oc=5",
-      "source": "Tin tức 24h",
-      "date": "20/11",
-      "region": "vn",
-      "sector_id": "marketing_ecom",
-      "sector_name": "Marketing & TMĐT",
-      "sentiment": "positive",
-      "score": 62.5,
-      "snippet": "",
-      "pos_hits": [
-        "tuyển dụng"
-      ],
-      "neg_hits": []
-    },
-    {
-      "title": "Vinh danh những ý tưởng sáng tạo làm nên dấu ấn quảng cáo Việt",
-      "url": "https://tuoitre.vn/chien-dich-quang-ba-du-lich-tai-15-thanh-pho-cua-grab-nhan-giai-ai-marketing-xuat-sac-nhat-100261218222737712.htm",
-      "source": "Tuổi Trẻ Kinh doanh",
-      "date": "",
+      "title": "Nutifood sở hữu thương hiệu dinh dưỡng Mỹ",
+      "url": "https://vnexpress.net/nutifood-so-huu-thuong-hieu-dinh-duong-my-5158012.html",
+      "source": "VnExpress Kinh doanh",
+      "date": "19/12",
       "region": "vn",
       "sector_id": "marketing_ecom",
       "sector_name": "Marketing & TMĐT",
       "sentiment": "neutral",
-      "score": 16.7,
-      "snippet": "Câu chuyện nâng cao năng lực sáng tạo của ngành quảng cáo được đặt ra trong bối cảnh thị trường trong nước tiếp tục mở rộng, đặc biệt trên các nền tảng số.",
+      "score": 23.1,
+      "snippet": "Nutifood tiếp nhận quyền sở hữu Nourisha - thương hiệu dinh dưỡng cho người trưởng thành Mỹ, hướng đến nâng cao chất lượng sản phẩm và mở rộng thị trường quốc tế.",
+      "pos_hits": [],
+      "neg_hits": []
+    },
+    {
+      "title": "Việt Nam muốn phát triển thêm sàn thương mại điện tử nội địa",
+      "url": "https://vnexpress.net/viet-nam-muon-phat-trien-them-san-thuong-mai-dien-tu-noi-dia-5158202.html",
+      "source": "VnExpress Kinh doanh",
+      "date": "20/12",
+      "region": "vn",
+      "sector_id": "marketing_ecom",
+      "sector_name": "Marketing & TMĐT",
+      "sentiment": "neutral",
+      "score": 0.0,
+      "snippet": "Bộ Công Thương đang làm việc với một số tập đoàn trong nước để phát triển thêm nền tảng thương mại điện tử đủ sức cạnh tranh trong 1-2 năm tới, theo Cục trưởng Thương mại điện tử.",
       "pos_hits": [],
       "neg_hits": []
     },
     {
       "title": "FPT Telecom được vinh danh tại hai giải thưởng Marketing năm 2026",
       "url": "https://vnexpress.net/fpt-telecom-duoc-vinh-danh-tai-hai-giai-thuong-marketing-nam-2026-5157850.html",
-      "source": "VnExpress Mới nhất",
+      "source": "VnExpress Kinh doanh",
       "date": "19/12",
       "region": "vn",
       "sector_id": "marketing_ecom",
@@ -2800,76 +2821,6 @@
       "sentiment": "neutral",
       "score": 0.0,
       "snippet": "FPT Telecom được trao giải tại Vietnam Marketing Awards 2026 và Vạn Xuân Awards 2026, ghi nhận dấu ấn trong các hoạt động tiếp thị, xây dựng thương hiệu và quảng cáo sáng tạo.",
-      "pos_hits": [],
-      "neg_hits": []
-    },
-    {
-      "title": "Acecook Việt Nam liên tiếp nhận giải thưởng uy tín, khẳng định vị thế và niềm tin thương hiệu",
-      "url": "https://thanhnien.vn/acecook-viet-nam-lien-tiep-nhan-giai-thuong-uy-tin-khang-dinh-vi-the-va-niem-tin-thuong-hieu-185261218144005973.htm",
-      "source": "Thanh Niên Kinh tế",
-      "date": "18/12",
-      "region": "vn",
-      "sector_id": "marketing_ecom",
-      "sector_name": "Marketing & TMĐT",
-      "sentiment": "neutral",
-      "score": 0.0,
-      "snippet": "Khép lại năm 2026, Acecook Việt Nam ghi dấu ấn với hai giải thưởng uy tín, ghi nhận những nỗ lực của doanh nghiệp trong phát triển sản xuất kinh doanh và xây dựng niềm tin với người tiêu dùng.",
-      "pos_hits": [],
-      "neg_hits": []
-    },
-    {
-      "title": "Giai phẩm Tuổi Trẻ Xuân 2027, nơi thương hiệu lưu dấu cùng thời gian",
-      "url": "https://tuoitre.vn/giai-pham-tuoi-tre-xuan-2027-noi-thuong-hieu-luu-dau-cung-thoi-gian-100261220090621025.htm",
-      "source": "Tuổi Trẻ Mới nhất",
-      "date": "",
-      "region": "vn",
-      "sector_id": "marketing_ecom",
-      "sector_name": "Marketing & TMĐT",
-      "sentiment": "neutral",
-      "score": 0.0,
-      "snippet": "Có những ấn phẩm đọc xong rồi khép lại, cũng có những ấn phẩm được nâng niu, cất giữ qua nhiều mùa Tết.",
-      "pos_hits": [],
-      "neg_hits": []
-    },
-    {
-      "title": "Ra mắt tổ truyền thông cộng đồng về bình đẳng giới ở Cà Mau",
-      "url": "https://dantri.com.vn/noi-vu/ra-mat-to-truyen-thong-cong-dong-ve-binh-dang-gioi-o-ca-mau-20261219202103905.htm",
-      "source": "Dân trí Trang chủ",
-      "date": "20/12",
-      "region": "vn",
-      "sector_id": "marketing_ecom",
-      "sector_name": "Marketing & TMĐT",
-      "sentiment": "neutral",
-      "score": 0.0,
-      "snippet": "(Dân trí) - Theo kế hoạch, Cà Mau sẽ ra mắt nhiều tổ truyền thông cộng đồng về bình đẳng giới, hướng đến giải quyết những vấn đề cấp thiết với phụ nữ và trẻ em.",
-      "pos_hits": [],
-      "neg_hits": []
-    },
-    {
-      "title": "Nhà máy của Volvo tại châu Âu sẽ sản xuất ô tô thương hiệu khác",
-      "url": "https://dantri.com.vn/o-to-xe-may/nha-may-cua-volvo-tai-chau-au-se-san-xuat-o-to-thuong-hieu-khac-20261219182923799.htm",
-      "source": "Dân trí Trang chủ",
-      "date": "20/12",
-      "region": "vn",
-      "sector_id": "marketing_ecom",
-      "sector_name": "Marketing & TMĐT",
-      "sentiment": "neutral",
-      "score": 0.0,
-      "snippet": "(Dân trí) - Hôm 18/12, Volvo thông báo thành lập liên doanh với Zhejiang Geely Holding Group và Geely Automobile Holdings.",
-      "pos_hits": [],
-      "neg_hits": []
-    },
-    {
-      "title": "Ngành bán lẻ 2027: Dự báo FPT Retail tăng trưởng mạnh nhất, PNJ thoát lỗ",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOQ1YzT0M1aFNtU19qS1FjRHE1eE5IaXQzT0c0eWpMdVE2bUg1eHJ2NU5pSk9LeWR5NDhabXZUTDRLU3duV2Y5eEFwd2I1cnl6QWZIbzRFMTd2Ym5TdThqanYxUVVWTVdIV29wMGU5LUdsTVRWaVMyaHpqd2pnTFJHaEsxM2NLc0FMNXREUW9NSHNwTHhaTWtGN1p2cUdiOE1ub2hfX01iYw?oc=5",
-      "source": "Mekong ASEAN",
-      "date": "16/12",
-      "region": "vn",
-      "sector_id": "marketing_ecom",
-      "sector_name": "Marketing & TMĐT",
-      "sentiment": "neutral",
-      "score": 45.5,
-      "snippet": "",
       "pos_hits": [],
       "neg_hits": []
     },
@@ -2958,10 +2909,114 @@
       "neg_hits": []
     },
     {
+      "title": "Mở rộng cơ hội tiếp cận thương mại điện tử cho mọi địa phương",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPeW96ZjlJSWIyUl9YRExxaUVRRlp4RHlYNlI4ckswbVhjcnhTMm03cXZ1U3BhYmpCT0pnaFZlU2ZkcjVKbWV5dGZNbGVhWDJiN0FKMTgyOUhHSFdPTHE3ajdxZW9OQVhwNUhRaWhOa3lTRW5DaHhjT0pNVlUtMDgwOXZ0RFZTdk1wZVdMT3Z3LU9CRldFQlR3?oc=5",
+      "source": "Việt Báo",
+      "date": "13/12",
+      "region": "vn",
+      "sector_id": "marketing_ecom",
+      "sector_name": "Marketing & TMĐT",
+      "sentiment": "neutral",
+      "score": 33.3,
+      "snippet": "",
+      "pos_hits": [],
+      "neg_hits": []
+    },
+    {
+      "title": "Thương mại điện tử mở rộng cơ hội kinh doanh",
+      "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOWktiOXNhUjJnZ3Z6RnZfT0hnYXRNVmtZNzY4MTRPZndBMEs4M3dQTmRPV0syMENxM2lPTXhqSUs4X2NiRmtWbjg2WHZ1RDFobHdnZmVnS2p3SEVONUpuOFpDWjVMbjAxLUtYRWE5bmJ6bWNrbjQwS0dvQndYX3ROclJabFhQYkp2NlE1YXN4UDBmS2hUNkpZdjZNR0ZtY1hxbm5SazlYTmM3cjk0a0Z0VFQ5SjBHVHBxaW11VGtxWmpnMnBRZFEyX0lHODhUVzlLVnUzM25ubG94LVAwN3p2U2pRZw?oc=5",
+      "source": "Báo Sơn La",
+      "date": "12/12",
+      "region": "vn",
+      "sector_id": "marketing_ecom",
+      "sector_name": "Marketing & TMĐT",
+      "sentiment": "neutral",
+      "score": 33.3,
+      "snippet": "",
+      "pos_hits": [],
+      "neg_hits": []
+    },
+    {
+      "title": "Thương mại điện tử mở rộng thị trường cho sản phẩm địa phương",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPbHBhRjU0M2NScklsdUxIMmJDellGblI1VUlUa0tva2ZDSWN3VmQyVXA3Q2ZtYUltcWR5cUt4WlZTNlc1T1FZZGpkYnFYUDJvc2dZN3JzYmRGMlBicTlwMGkyeGUtU01oSjhvRHd3aXhDbmxYYllnUVVUeS1wbmZZQmVsY0tfcXloYzM5MzkzeWdoQy1zenB5ajhDWWhQNXNzdnc4SA?oc=5",
+      "source": "Báo Công Thương",
+      "date": "12/12",
+      "region": "vn",
+      "sector_id": "marketing_ecom",
+      "sector_name": "Marketing & TMĐT",
+      "sentiment": "neutral",
+      "score": 33.3,
+      "snippet": "",
+      "pos_hits": [],
+      "neg_hits": []
+    },
+    {
+      "title": "Mở rộng thị trường hàng Việt qua thương mại điện tử",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNR0JRQy1fcThvTVFEWGo2b3pISVRHbzlZaXZsQVJmVkp4THBQbEZBa0oxbE5PRkFEekgwRW5PMWgxaTE2dXpRQk9TQXdFbUd2VjhmV3Q2eW9Zd19IZzJwcDZKWFJ6NU5hbG10aEtCemIyQ1lCQTRRLVNVblc0RWVtRGhlMy1taFoyaW15MHNtNTA0ZzQ?oc=5",
+      "source": "VTV.vn",
+      "date": "12/12",
+      "region": "vn",
+      "sector_id": "marketing_ecom",
+      "sector_name": "Marketing & TMĐT",
+      "sentiment": "neutral",
+      "score": 33.3,
+      "snippet": "",
+      "pos_hits": [],
+      "neg_hits": []
+    },
+    {
+      "title": "Kroger’s hiring spree doesn’t change its plan to send American jobs to India",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPMmVvVHlSbGdmakVpZVhiNE1BYnVoVUp2T3g3Tlo4RmlPNWhrNDE0WnU5TzJzNS1Da19OWUtMdER4OVpoT0ZlTDJBYi13OUV2Szh3dE84Q2JabHhHeFd4N2RGZ0xiMHJ3VFZNUHBackZLbDRHdnpOaW1KWk5zREZ1blBaQ18tVmJseTdzR01pR1d1cTQ?oc=5",
+      "source": "TheStreet",
+      "date": "21/12",
+      "region": "global",
+      "sector_id": "marketing_ecom",
+      "sector_name": "Marketing & TMĐT",
+      "sentiment": "positive",
+      "score": 71.4,
+      "snippet": "",
+      "pos_hits": [
+        "hiring spree"
+      ],
+      "neg_hits": []
+    },
+    {
+      "title": "Retail sales in China’s tech hubs contract as workers fear job cuts",
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPMlBNOEEzZXpUU3prMzZhY1AxRU9oQ1ZPWlpoVkJhNGM3LWJlc1lsVms4aUZoMEtaT3paSGlYc1J4TG5qbmVuWGpST1V0YkdIZjZ1c0xiTk9qUmpDNmhpNXV3YW4zUjNyR2UtWk1FVlFqcHdVblVzODY3NFJxdmtlaDc0UEtSMXJUWVMwSUptcWFiakcwaTlkbWVVUWQ3WkdHN0RqMDhUbHhoZENWYVJHc3EyTV9jdFBRaTlTaHpEeDZ4Q0FXSWNVdVlvTmVUXzVucGfSAdIBQVVfeXFMUEZpWVpHZ0Rod3luZWVLalJXUlVzWHhaaGdqUkVsUTBNRDJvS1lPV3FPaU1iMTEyaGJ5RUd3RHIyczI4Y0NfY1hDdmVwLUx1R3ZycVlHamFncjRSQzlnUGdRTE5IRmV6c3p6aTVzcDNIclM1Z0ZMcV9GazA4ZVVqU24yeEg3MDNuM25ILUtoTVFOcHd3UmtvQ2tKSXpQVE5NWTd6TXREelpSYklxMXBFRTZHdmJVZjdZVi1QY20zV0pxWnhya1l0czB3dmxneW1vaS1n?oc=5",
+      "source": "South China Morning Post",
+      "date": "21/12",
+      "region": "global",
+      "sector_id": "marketing_ecom",
+      "sector_name": "Marketing & TMĐT",
+      "sentiment": "negative",
+      "score": -71.4,
+      "snippet": "",
+      "pos_hits": [],
+      "neg_hits": [
+        "job cuts"
+      ]
+    },
+    {
       "title": "Shasta Supervisors approve ACP Site, weighs health agency job cuts",
       "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOVHJDcGo0ZzlDNkxGNFNXV2t6aEFyNzJOc1BmUHh2TUVUeEJndEF1NHVOTmhRZVM1QU4tNUhacFprX0ZaemRzXzNoQThOSFdYUFJJa3RDUFB5ZnVHakZHTERhM19NVGNEQ3pWeHhNbmRodVFpenZZSVdKeGlkbnVta3EyZkhsRllhbUVybWFfX1M1OHJLUndxbjM0OA?oc=5",
       "source": "KRCR",
       "date": "16/12",
+      "region": "global",
+      "sector_id": "marketing_ecom",
+      "sector_name": "Marketing & TMĐT",
+      "sentiment": "negative",
+      "score": -71.4,
+      "snippet": "",
+      "pos_hits": [],
+      "neg_hits": [
+        "job cuts"
+      ]
+    },
+    {
+      "title": "Amazon retail division sees job cuts, again",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNc09CeGg4RGFVTF9LRDlaY0htZ0xnb254WWNFS3Q0cmZtaHM5MHNpRU14OEc0N2lmZTZIMnBWZmx5eENlc3JjNGZpenNPVkRXVEI0VGJyZ1pTUGdhMkVGZ3VxM0lUZEtpNDMzNHpKS3FlNGk3Q2swM2FGNTZEQmN1N29ocFlheEVwTEhyMXVWWmJoNTFmRFB5UG4yWVM?oc=5",
+      "source": "Yahoo Finance",
+      "date": "04/12",
       "region": "global",
       "sector_id": "marketing_ecom",
       "sector_name": "Marketing & TMĐT",
@@ -3006,35 +3061,19 @@
       ]
     },
     {
-      "title": "Spotify Lays Off 5%, Including Advertising Workforce",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOWkZwWDdFR2lFMDZhMjF0dU1UUjRrR3ZBQkV3RkZzY3RuVFY2aExBbDBsZmN0MXM2MkFlaV9FRXNzOHc2U2lNOGhvTmEwR1FhMXMtblE4V19DTnpOa1R2NnBfcVVRa1FhYURzVEt4NVhfZFdMdU9pcS1OVnRTVG9OVmdOVGltb3p5b0djTXVQSjlkQTVHS3ItTTViaVU?oc=5",
-      "source": "Yahoo Finance",
-      "date": "09/12",
+      "title": "Federal Government Agrees to Settlement After Legal Challenge to Mass Federal Worker Layoffs and Agency Reorganizations",
+      "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxPT0hQOVNpWUVpZGVJakoxYlp2bFJHbDZmT0FtRHF2OVpfYnVPOFhBOC1KNVUyM18tTjU0Tzk2ZjFmN2s4REV6ZEdGa3NTeDY5ODYxOXZVb2dhTjZlazI2Y2k5TFdvdlVnUHpUeUU3YUlOeDItS2JrbDF0VTVuaFZQT2ZrR29TdHJtd2Q4OURHTXEtSjFGdk56WUw2cDBzQ1h1anp1ZmZHZ1RHeDh0SENORWhkcnJiSVdfVEdsMkFKVmtFeWtqc3hCRFhhN29MTGt0ekh2T3dsZFd2bjFOVE5GV0RoTjJ2ZG5FRkd6S3VtVjFVLTc2NGRV?oc=5",
+      "source": "Democracy Defenders Fund",
+      "date": "14/12",
       "region": "global",
       "sector_id": "marketing_ecom",
       "sector_name": "Marketing & TMĐT",
       "sentiment": "negative",
-      "score": -67.6,
+      "score": -64.7,
       "snippet": "",
       "pos_hits": [],
       "neg_hits": [
-        "lays off"
-      ]
-    },
-    {
-      "title": "Amazon lays off hundreds of workers in corporate, retail and HR roles",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNZTNscjBvQ2RsYzY2QnFZX3Q3TlJmUktaSUZpZ1hqMHh4YzljM2F0TS1BcmhvdjF0Nk92aHA1eGFfd1BJVHdBZHZ0SzB1TEtCZGJJd1d3YUdGaU1TYzJaM1MyMXgtSUgwMUUxU3YtS1RWWWNKRG13Y3dCbVBqTmlNdlBJTTRFX1R4Tzctc0IzWDJhbnI5T1Boc3lWTkhpWDdtUWhDZ2RWTGVEcElKbDNUMjVHWEI?oc=5",
-      "source": "The Seattle Times",
-      "date": "01/12",
-      "region": "global",
-      "sector_id": "marketing_ecom",
-      "sector_name": "Marketing & TMĐT",
-      "sentiment": "negative",
-      "score": -67.6,
-      "snippet": "",
-      "pos_hits": [],
-      "neg_hits": [
-        "lays off"
+        "layoffs"
       ]
     },
     {
@@ -3150,10 +3189,42 @@
       "neg_hits": []
     },
     {
+      "title": "Before you grant the next hiring authority: A federal hiring primer for congressional staff",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQTGxraTNKQ1o3VUxuUFZKdlhvSlBUZWdWTXhRak9hWUY2T3B0N3Fqem1udDVROHN1VE1QSWhOSXQ0UXhMRjhJSkFPWHNHdGI3QTROLTdyNlFKUlpkMjJ4TjMzU1c2OWhkMmNjYndvRi1MY1lRQURpZGtoUHhfMEpOTEdqRzdXWU55T0FISkNyWE1lamdpaVpPdExRaC15Tno0RVEw?oc=5",
+      "source": "Partnership for Public Service",
+      "date": "09/12",
+      "region": "global",
+      "sector_id": "marketing_ecom",
+      "sector_name": "Marketing & TMĐT",
+      "sentiment": "positive",
+      "score": 62.5,
+      "snippet": "",
+      "pos_hits": [
+        "hiring"
+      ],
+      "neg_hits": []
+    },
+    {
       "title": "10 Companies Hiring Marketing Analysts",
       "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5mLU83cnJ3R29FeFU5VG9JOEJiM2o4b1otWThuMHU1VjNhYWVkdkx0ZTJVc2F6cjBhUEhxaEtnZ1pjLWl4YlNERllnSlZYMEZqaTJNeVl0cTJlajVXZFh2WnJWTmktN3dpVl94eG9zRDB1Zw?oc=5",
       "source": "Built In",
       "date": "08/12",
+      "region": "global",
+      "sector_id": "marketing_ecom",
+      "sector_name": "Marketing & TMĐT",
+      "sentiment": "positive",
+      "score": 62.5,
+      "snippet": "",
+      "pos_hits": [
+        "hiring"
+      ],
+      "neg_hits": []
+    },
+    {
+      "title": "🛒 Multiple Germantown Retail Jobs, $14–$15.50/hr+ Hiring Now",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQZzFwQUk5NE9XTlluaERSYmJHZzVxTmJDR2JYWTQ0SmhzSWxGa0VXYUNjQlBKZXVFZktuNVpsZThKVEV0TWtMZV9GVGNSQlpxWFV5WmFIWW94ajVhQVlfTDMxTmVDVzYwZGRqR0JIU0Y2dlBRLWlVdWtwSndFZTVpSHdya1Y1RE5IR3pRSFhWWk1wY1YyTzZrTE00WEx1VmdKVkxqLUdkUTZKUHV5M1dySlFOemJMMk1BVTFGakY0Wm1DUW15SXNxampR?oc=5",
+      "source": "NewsBreak: Local News & Alerts",
+      "date": "06/12",
       "region": "global",
       "sector_id": "marketing_ecom",
       "sector_name": "Marketing & TMĐT",
@@ -3182,69 +3253,6 @@
       "neg_hits": []
     },
     {
-      "title": "Employees are staying at their jobs longer as hiring and quitting slow",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNbVdpY0locjJBVXlJWkZlSUpkZmljYUgxSmIwd2VuY0hmTTZGaldZa2JfSU5DVXZXMmFyQWNWR3Rjd1R1RXo5R1BDdTF6MDJLLXItZ29UTEdqRV9WSld1dGJwc0ZFTWVMYTRqQVdBSGdjZldPWUxDM1dLckN1R2phSlFYZTFIZ1FJcl9PVlJTYjVuWjJJbzhGN2R2bWdjN05jOWRRb25oMkl1Zw?oc=5",
-      "source": "HR Dive",
-      "date": "04/12",
-      "region": "global",
-      "sector_id": "marketing_ecom",
-      "sector_name": "Marketing & TMĐT",
-      "sentiment": "positive",
-      "score": 62.5,
-      "snippet": "",
-      "pos_hits": [
-        "hiring"
-      ],
-      "neg_hits": []
-    },
-    {
-      "title": "MAC lays off eight staffers due to federal funding losses",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9neW5HdUNBemEtVFhhUlF6WXMzakZ6Nm04eGZDcnM5VDJfYllDMTRIMXVyc2dMUW1oUnp3RXFYa3luTmlNN3RES1hYQVZjRExaLWJYR0M0eURSVFBkajNxUFI3Mnh2SVpRX29qRnozbnFQQ2pKZjk5TzBpWE1EUW8?oc=5",
-      "source": "Nashville Banner",
-      "date": "16/12",
-      "region": "global",
-      "sector_id": "marketing_ecom",
-      "sector_name": "Marketing & TMĐT",
-      "sentiment": "negative",
-      "score": -46.2,
-      "snippet": "",
-      "pos_hits": [
-        "funding"
-      ],
-      "neg_hits": [
-        "lays off",
-        "losses"
-      ]
-    },
-    {
-      "title": "Late Christmas shopping surge 'essential' says retail association",
-      "url": "https://www.bbc.co.uk/news/articles/cm879702nqwvo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Business",
-      "date": "19/12",
-      "region": "global",
-      "sector_id": "marketing_ecom",
-      "sector_name": "Marketing & TMĐT",
-      "sentiment": "neutral",
-      "score": -6.7,
-      "snippet": "It was a slight slowdown after a rise of 0.6% in October, which was revised down from a previous estimate of 0.7%.",
-      "pos_hits": [],
-      "neg_hits": []
-    },
-    {
-      "title": "Bernie Sanders plans to use FDA funding bill to push for drug price cuts, agency reforms",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOU3dyQ1J0Slc1MU90bGZUTHU0WV9XaWlOMkhta0w0MGZTNHF3d1Bla0NUTGM5bm1uSlBBSmlnUGxacF9kYUYzZTVUdDB6amxhUmlXRTRsMmRJVm8weFp5R3I4aTRmMWEzeUlvUVZDdHEtNUozclR3YnZTSUI3UU9Rd2xDcjdEZy04NUszY3EwbWthZDNOc05B?oc=5",
-      "source": "STAT",
-      "date": "15/12",
-      "region": "global",
-      "sector_id": "marketing_ecom",
-      "sector_name": "Marketing & TMĐT",
-      "sentiment": "neutral",
-      "score": 40.0,
-      "snippet": "",
-      "pos_hits": [],
-      "neg_hits": []
-    },
-    {
       "title": "Hơn 70% người nộp thuế phải xin xác nhận hải quan dù không xuất nhập khẩu",
       "url": "https://tuoitre.vn/hon-70-nguoi-nop-thue-phai-xin-xac-nhan-hai-quan-du-khong-xuat-nhap-khau-100261219113522069.htm",
       "source": "Tuổi Trẻ Kinh doanh",
@@ -3259,22 +3267,6 @@
       "neg_hits": [
         "giải thể"
       ]
-    },
-    {
-      "title": "Ba anh em ruột lập đường dây giả shipper, lừa hàng trăm tỷ đồng",
-      "url": "https://vnexpress.net/ba-anh-em-ruot-lap-duong-day-gia-shipper-lua-hang-tram-ty-dong-5157848.html",
-      "source": "VnExpress Mới nhất",
-      "date": "19/12",
-      "region": "vn",
-      "sector_id": "logistics",
-      "sector_name": "Logistics & Chuỗi cung ứng",
-      "sentiment": "positive",
-      "score": 40.0,
-      "snippet": "Để phục vụ lừa đảo, chúng tuyển dụng nhiều nhân viên để chuyên gọi điện cho người dân, giả danh nhân viên giao hàng.",
-      "pos_hits": [
-        "tuyển dụng"
-      ],
-      "neg_hits": []
     },
     {
       "title": "5 ngành học không lo thất nghiệp, đang rất \"khát” nhân lực trong vài năm tới, mức lương vô cùng hấp dẫn",
@@ -3309,24 +3301,6 @@
       ]
     },
     {
-      "title": "Thanh Hóa khởi công khu công nghiệp gần 2.000 tỉ đồng, dự kiến hút 29.000 lao động",
-      "url": "https://tuoitre.vn/thanh-hoa-khoi-cong-khu-cong-nghiep-gan-2000-ti-dong-du-kien-hut-29000-lao-dong-100261218142956705.htm",
-      "source": "Tuổi Trẻ Kinh doanh",
-      "date": "",
-      "region": "vn",
-      "sector_id": "logistics",
-      "sector_name": "Logistics & Chuỗi cung ứng",
-      "sentiment": "neutral",
-      "score": 25.0,
-      "snippet": "Khi đi vào hoạt động, khu công nghiệp dự kiến thu hút khoảng 29.000 lao động, góp phần tạo thêm nhiều cơ hội việc làm cho người dân địa phương.",
-      "pos_hits": [
-        "cơ hội việc làm"
-      ],
-      "neg_hits": [
-        "khó khăn"
-      ]
-    },
-    {
       "title": "Còn chưa đầy hai tuần để làm sạch dữ liệu tài khoản khai hải quan điện tử",
       "url": "https://tuoitre.vn/con-chua-day-hai-tuan-de-lam-sach-du-lieu-tai-khoan-khai-hai-quan-dien-tu-100261219143141315.htm",
       "source": "Tuổi Trẻ Kinh doanh",
@@ -3337,6 +3311,48 @@
       "sentiment": "neutral",
       "score": -16.7,
       "snippet": "Qua đó, cơ quan hải quan có thể nhanh chóng liên hệ hỗ trợ khi phát sinh vướng mắc, sai sót hoặc cảnh báo khi có nguy cơ lộ, lọt thông tin.",
+      "pos_hits": [],
+      "neg_hits": []
+    },
+    {
+      "title": "Hộ kinh doanh không xuất nhập khẩu vẫn phải đi xác nhận hải quan?",
+      "url": "https://thanhnien.vn/ho-kinh-doanh-khong-xuat-nhap-khau-van-phai-di-xac-nhan-hai-quan-185261220211117.htm",
+      "source": "Thanh Niên Kinh tế",
+      "date": "21/12",
+      "region": "vn",
+      "sector_id": "logistics",
+      "sector_name": "Logistics & Chuỗi cung ứng",
+      "sentiment": "neutral",
+      "score": 0.0,
+      "snippet": "Dù không phát sinh hoạt động xuất nhập khẩu, người nộp thuế vẫn phải đến cơ quan hải quan xin xác nhận hoàn thành nghĩa vụ thuế khi chấm dứt hiệu lực mã số thuế.",
+      "pos_hits": [],
+      "neg_hits": []
+    },
+    {
+      "title": "Doanh nghiệp làm thế nào để biết tài khoản khai báo hải quan sạch hay chưa?",
+      "url": "https://thanhnien.vn/doanh-nghiep-lam-the-nao-de-biet-tai-khoan-khai-bao-hai-quan-sach-hay-chua-185261220122800018.htm",
+      "source": "Thanh Niên Kinh tế",
+      "date": "20/12",
+      "region": "vn",
+      "sector_id": "logistics",
+      "sector_name": "Logistics & Chuỗi cung ứng",
+      "sentiment": "neutral",
+      "score": 0.0,
+      "snippet": "Cục Hải quan yêu cầu doanh nghiệp xuất nhập khẩu khẩn trương chuẩn hóa dữ liệu tài khoản khai hải quan điện tử trước ngày 31.12.2026.",
+      "pos_hits": [],
+      "neg_hits": []
+    },
+    {
+      "title": "Hàng trăm nghìn mã số thuế cần xác minh, hải quan đề nghị thuế đổi cách làm",
+      "url": "https://thanhnien.vn/hang-tram-nghin-ma-so-thue-can-xac-minh-hai-quan-de-nghi-thue-doi-cach-lam-18526122014443187.htm",
+      "source": "Thanh Niên Kinh tế",
+      "date": "20/12",
+      "region": "vn",
+      "sector_id": "logistics",
+      "sector_name": "Logistics & Chuỗi cung ứng",
+      "sentiment": "neutral",
+      "score": 0.0,
+      "snippet": "Qua thống kê hồ sơ xác nhận nợ thuế tại Chi cục Hải quan khu vực II, tỷ lệ người nộp thuế không phát sinh hoạt động xuất nhập khẩu hoặc có phát sinh hoạt động xuất nhập khẩu nhưng không còn nợ thuế, phí là 95%; 5% còn lạ…",
       "pos_hits": [],
       "neg_hits": []
     },
@@ -3364,6 +3380,20 @@
       "sector_name": "Logistics & Chuỗi cung ứng",
       "sentiment": "neutral",
       "score": 40.0,
+      "snippet": "",
+      "pos_hits": [],
+      "neg_hits": []
+    },
+    {
+      "title": "Xuất nhập khẩu bứt phá, mở rộng dư địa tăng trưởng",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQZFctOVRUMmhXU0lQY0hYak4zRGlCUFpnYUt3LUpqZnpaUURwcW8xelhIMUdaZ0k1NmhtNXVaMUNfZXdHemlMVVFvMFM5ckJjdmZKX0l3clFvWXVqOG92MEF5N2NFV2dRVE8tZ0RpMGhSek1RTDVmQWRBcWctcjB3OXoxczQ0cHlGWG9GTnRTZEY0dzJpOXU2WlhoWkI?oc=5",
+      "source": "Thuonghieucongluan.com.vn",
+      "date": "20/12",
+      "region": "vn",
+      "sector_id": "logistics",
+      "sector_name": "Logistics & Chuỗi cung ứng",
+      "sentiment": "neutral",
+      "score": 33.3,
       "snippet": "",
       "pos_hits": [],
       "neg_hits": []
@@ -3467,37 +3497,9 @@
       "neg_hits": []
     },
     {
-      "title": "Đầu tư mở rộng không gian mới phát triển logistics vùng, đẩy mạnh xuất, nhập khẩu",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNbDhvaHdCNkVVektXNUtIaVdhSEZoV3lSUk1CR29KWGZ6OERZdGNhc05TNzBPTlJFd2phTmtlTFNWc25OSFdTaG1MM2xJb3FEVHZldTlpMkFOYVNSdDk1eXJIVUtNQUk1QmRXc0Fub0U1blBGZmVrUU1yakVwTFNyR1k3b0lSZVU0dGRtcVp0d2wxRzRGenFReWFvbGJXcVVHUkhPNg?oc=5",
-      "source": "Vietnam.vn",
-      "date": "17/12",
-      "region": "vn",
-      "sector_id": "logistics",
-      "sector_name": "Logistics & Chuỗi cung ứng",
-      "sentiment": "neutral",
-      "score": 33.3,
-      "snippet": "",
-      "pos_hits": [],
-      "neg_hits": []
-    },
-    {
       "title": "Logistics vùng biên trước cơ hội mở rộng không gian kinh tế",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxONl9zMlJpYlg0OGxWNFRsWmNmVHc0TXhwelNFMHVIUG52VTJRSmtlU3Y2UVdhU2pXcUM2M1ktWWUyR25MTHlWQ2ViOExacGhJUnlEZDB4MC1RdmNfZ1BhLWl2dnlhNm1qVUhvMG5nX2Y5LVRIbUlCTjhDajBnRFZQOWFqQ3BwaEc4WU1ZSEgwSlpRZ09oN0pBN3RyUEhhcnl6amNxOERxSUg1NERLV2Qw?oc=5",
-      "source": "Giáo dục Thủ đô",
-      "date": "17/12",
-      "region": "vn",
-      "sector_id": "logistics",
-      "sector_name": "Logistics & Chuỗi cung ứng",
-      "sentiment": "neutral",
-      "score": 33.3,
-      "snippet": "",
-      "pos_hits": [],
-      "neg_hits": []
-    },
-    {
-      "title": "Lạng Sơn: Phối Hợp Tổ Chức Diễn Đàn Xúc Tiến Đầu Tư, Mở Rộng Không Gian Phát Triển Mới, Thúc Đẩy Logistics Vùng Biên",
-      "url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxQMEhMU1l4cHNSaW91WDF4T2xESGFqaEZndTBmY2tILXBlSTZBalBCUlNWLXRMRzg2Z1BQUWs3a1hDN3ZTSTlpVWVQTVlEdWlYWGl6Y1I3VzV4SElkczdUTnE0UTd1ZFlubU9mdXNaRjgxSjlLT0N3ZWZ4RUZleHdmckswN0NmSnp3ZjJhdVozUkRQTkZ5MjZLbDVRVFFSbUVZOFpobmJTaG1YdHUtbzNwYi1uN2Z6ajVQYkNFTXNBLWVOMEp1SWlFb3d5OFZTa3M3NFUxSUpUMTZxY3c4T29hc3QzX0cwUXFRY3pPZVUzRWJKZ0kzd2hzZnlvSW5lM0hSSlBVTkxLbTBfZjQ1SXc?oc=5",
-      "source": "DuLichTayBac.vn",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPNTNvWFE5MnpUZFFtY2xjV2h1ZmN3UzV5dkZkMXFUaXFvbXh3Qm1DWnk5SmR2MjU5ajBzT3JSTHJNa3ZpTTg0dHVicG5TbFJoaWhDYk5JVjliVkxvVXhPTDQyQjJIcTczc1BVRGVVOEFyazZjV3d2cWU2UWx5cTFzaDVqYmZnaDBGT0E?oc=5",
+      "source": "Vietnam.vn",
       "date": "17/12",
       "region": "vn",
       "sector_id": "logistics",
@@ -3543,22 +3545,6 @@
       "neg_hits": []
     },
     {
-      "title": "UPS to lay off 94 at California site as shipping giant's modernization plan continues - Atlanta Business Chronicle",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNVXR0TmtnNll2SWNDSTBOWGVPRUw4aGxmajZOWm1kbmdiQlR4ams1dDRTdXNaYm9fV082MUxVdktobzMtR2ZhZzQyMnByR1R4eGxhTlRNbkNNQnUtQzhIVTBMRGtINWppa1ZRMHJfS0Z0d3ZxNWxjcmF0NTlnajZLQ0JrYkduR0dkMTJ2YTc2d1kyYURjSlF5Zk0tcTY3Zw?oc=5",
-      "source": "The Business Journals",
-      "date": "17/12",
-      "region": "global",
-      "sector_id": "logistics",
-      "sector_name": "Logistics & Chuỗi cung ứng",
-      "sentiment": "negative",
-      "score": -67.6,
-      "snippet": "",
-      "pos_hits": [],
-      "neg_hits": [
-        "lay off"
-      ]
-    },
-    {
       "title": "8 trucking, logistics firms file for bankruptcy ahead of holidays",
       "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQYlhqZjQtSUNmT1cwNWRkYVNJQXRsM1Z6MTlWbWxabHN3LTZTMTBXeWI4cEQyQ2xvMjhTSVhQZ2pnNFlTS29LaTFJN2tTRXQxQkRPQTlDemlyNFUtaUxnejFNUlJXSU5VMzgxNnBfTmNkMDR0ZE1GOUp2THZuMzZac2NwbG93YmFUZG10Vlo3dHJYVGhsVlIyRTEzRVh4UGc?oc=5",
       "source": "FreightWaves",
@@ -3595,22 +3581,6 @@
       "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxNLTR6QjFkYk9CcTRZdlI0Ukdkb25tX3RJaVdBWmlMemRNcWxQWjdwQkdaTFpkT3l1QTR1RTc5ckk1blhmMzQ0V2VRaUpyTzh3ekl1SW81RHVGRjhXZVZsMmRGci1ORnJNd1NUZGhPMXNtNmRkWFpWVU9fZ2RsWTdxWlZYMmNjdmtJbFdQdXhsRVBBN0ZUaXNXZ21IdmQ2eG53bkNPSXJOLU96ckVLRjVGRWhNbkZ3RVcxbFNYOFFHTC00VXpycVc5MU9yeWJPOVNRMHlZeEkyeUd5ZHU2eldTNW9NQ2pkTjlDQVo0UUFPNU14RFFKbzZ0NG9R?oc=5",
       "source": "WJAR",
       "date": "17/12",
-      "region": "global",
-      "sector_id": "logistics",
-      "sector_name": "Logistics & Chuỗi cung ứng",
-      "sentiment": "negative",
-      "score": -64.7,
-      "snippet": "",
-      "pos_hits": [],
-      "neg_hits": [
-        "layoffs"
-      ]
-    },
-    {
-      "title": "Layoffs planned at Pierce County distribution center for outdoor apparel company",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFAxdlVEQmQyY0kwMGpfR21ObmdLM2pZNjV1elBSV0ZnVXNKMHB5aENPSldQa0F5aWZyMXEwTlVwZ0NwZEZzNTRPVVhHM3R4Y01qZWJ1d0hCUGJTMXhtYW9qR1VzSjFQekdJVjlCeGVXbmnSAXBBVV95cUxOalc1YlFJYlN6cXA3R3BySV9TMHRuS1ZzNkJobDdTdHM2S19aY010aC1seGlMR09XZ1FlU1hQQWE5M1dhaGVwbjZidU1tX1JoWkh6M0ZDdkVjd2JZYW9RbXozOTA4UFpwOThFTmZhRXhW?oc=5",
-      "source": "Tacoma News Tribune",
-      "date": "07/12",
       "region": "global",
       "sector_id": "logistics",
       "sector_name": "Logistics & Chuỗi cung ứng",
@@ -3739,6 +3709,20 @@
       "neg_hits": []
     },
     {
+      "title": "Port of Progreso Expansion: Tripling Capacity for Global Trade",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOSUhQTzlROW1BRVNVVTduMExtbmRRU18xYjBxMU1icjBSMW1YWlhCSVZjbGJ4a3l1cGNPbkNPVUJyWmI1cUV6QWFqOUFVTGttOVBZQk1taUNHc3phZkRZMTFQeFZrRmhlSkplSnBicnc1RS1hay1ERG5RZEw2bXRiUzdEMVBNQS1zMDQxcjQ4bVJxX2Z1WWpRM05ZVmU5UQ?oc=5",
+      "source": "Mexico Business News",
+      "date": "17/12",
+      "region": "global",
+      "sector_id": "logistics",
+      "sector_name": "Logistics & Chuỗi cung ứng",
+      "sentiment": "neutral",
+      "score": 40.0,
+      "snippet": "",
+      "pos_hits": [],
+      "neg_hits": []
+    },
+    {
       "title": "FRA Seeks Comments on Proposed Expansion of Autonomous Freight Rail Testing in Georgia",
       "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPNnhiMl9aV2ZzVFliVUtxZWZJTEo0Q3lCdTZYYThjQS1uVl9EN2tsTlpFVkFrbGl6QzNPSnRUTnVqWkQwWE9OajVnNlZkLXAwaERwdEJBMGJIMTZuUmE1U2MyQUhvb2FhbmVIZzBoUExxdnk2eUxOMTh0ZHlzTnFVblBiOGpNbjI5am9UZGxUSDVDMWFrVVZteWVheEZQMU5Cd3ZJSFl4YU5KUXJZUURvMXlDZUxXRzNkSVJYSkk1SWpRWHc?oc=5",
       "source": "Railway Age",
@@ -3767,9 +3751,23 @@
       "neg_hits": []
     },
     {
-      "title": "Strawberry market expansion calls for a different substrate supply chain",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNRm53MzQwTGFKbnhROHBrUE9pWkJmeFZiSnoxQi1ydktjLWJuR09MSzUzRFlSbDFjbWgxSmY0X1o2T1ZaeEdock1aeGFnY2tLbGltZjN4aTVqSTA0LVNGRG5QRnRiNEFZR3JhUUEwVmF6eGFRUHp6YU4tR2RPdVc5d09ybHJZMlAybkxFbEVPeWp1MTloOUluMXpKUFBibkZSUzVHZ2hzeEFLNG9oODBSX0dnUTdkTE0?oc=5",
-      "source": "Hortidaily",
+      "title": "Centrus Energy's Tennessee Expansion Drives U.S. Manufacturing Supply Chain",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNRFpJMlJCX3VidS1YWjFmbnNfTEd3TGdxOFhuSkZQZ1p3Mm9QWFg2dUI5UWhUQW5WT0E3Q2lXdjRCdjN0VFNsbDNwV3p4cEhlbXRxR25zT2FvMllSWXA1U3NiWHdfcjR1OWY1U3FSV3RFYmtPRjlMTEZVMmR0YWtCcEE5UjFoSWVtUU5xS2N5MnZCcFEyUGpoa3hsTFg2cV9iSW0wNE8wS3paeDRKY0tMX3NZZ2d3X2hBTTB1MVpUSHd0ZjBDbjZiZWRUemc0Zw?oc=5",
+      "source": "Morningstar",
+      "date": "15/12",
+      "region": "global",
+      "sector_id": "logistics",
+      "sector_name": "Logistics & Chuỗi cung ứng",
+      "sentiment": "neutral",
+      "score": 40.0,
+      "snippet": "",
+      "pos_hits": [],
+      "neg_hits": []
+    },
+    {
+      "title": "K-Bio Companies Eyes Global Expansion at J.P. Morgan Amid Supply Chain Shifts",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE4wc0RkRFVxSGpnTGlBRmZwVko3bmFCcnBXeThlRlJpR1VSMjVfdy1heWhMTW9XbFNYZXdXNzM0SEtUYjRwYm1WRFdOVnRBWHFwcmtYZWZMU2cyekZ1S3dfY054c05SVEJnUnRSdC1hWTh6Q01C?oc=5",
+      "source": "Businesskorea",
       "date": "15/12",
       "region": "global",
       "sector_id": "logistics",
@@ -3800,30 +3798,16 @@
       ]
     },
     {
-      "title": "Điện gió tại Việt Nam hút dòng vốn tỷ USD",
-      "url": "https://vnexpress.net/dien-gio-tai-viet-nam-hut-dong-von-ty-usd-5156260.html",
-      "source": "VnExpress Mới nhất",
-      "date": "19/12",
-      "region": "vn",
-      "sector_id": "green_energy",
-      "sector_name": "Năng lượng xanh & ESG",
-      "sentiment": "neutral",
-      "score": 37.5,
-      "snippet": "Theo nghiên cứu của Ngân hàng Thế giới (WB), hơn 39% diện tích Việt Nam có tốc độ gió trung bình năm trên 6 m/s ở độ cao 65 m, tương đương tiềm năng khoảng 512 GW.",
-      "pos_hits": [],
-      "neg_hits": []
-    },
-    {
-      "title": "Ông lớn liên doanh Việt Nam, Úc kể về chuỗi \"từ nông trại tới bàn ăn\"",
-      "url": "https://dantri.com.vn/kinh-doanh/ong-lon-lien-doanh-viet-nam-uc-ke-ve-chuoi-tu-nong-trai-toi-ban-an-20261217194834069.htm",
+      "title": "Dự án ở Philippines \"đẻ\" tín chỉ carbon, mở cơ hội xóa điện than sớm 10 năm",
+      "url": "https://dantri.com.vn/kinh-doanh/du-an-o-philippines-de-tin-chi-carbon-mo-co-hoi-xoa-dien-than-som-10-nam-20261220134008784.htm",
       "source": "Dân trí Trang chủ",
-      "date": "20/12",
+      "date": "21/12",
       "region": "vn",
       "sector_id": "green_energy",
       "sector_name": "Năng lượng xanh & ESG",
       "sentiment": "neutral",
-      "score": 0.0,
-      "snippet": "(Dân trí) - Mavin - doanh nghiệp liên doanh Việt Nam - Úc đẩy mạnh tích hợp ESG vào sản xuất, kinh doanh, từ năng lượng tái tạo, tái chế phụ phẩm đến số hóa quản trị, nhằm giảm phát thải, nâng cao cạnh tranh.",
+      "score": -33.3,
+      "snippet": "(Dân trí) - Nhờ chuẩn mới được công nhận, một dự án tại Philippines dự kiến tạo 20 triệu tín chỉ carbon để gom vốn đóng cửa điện than sớm 10 năm, mở hướng tài chính mới cho châu Á.",
       "pos_hits": [],
       "neg_hits": []
     },
@@ -3842,16 +3826,30 @@
       "neg_hits": []
     },
     {
-      "title": "GELEX và CADIVI là những doanh nghiệp ESG tiên phong",
-      "url": "https://thanhnien.vn/gelex-va-cadivi-la-nhung-doanh-nghiep-esg-tien-phong-185261218100415681.htm",
-      "source": "Thanh Niên Kinh tế",
+      "title": "Điện gió tại Việt Nam hút dòng vốn tỷ USD",
+      "url": "https://vnexpress.net/dien-gio-tai-viet-nam-hut-dong-von-ty-usd-5156260.html",
+      "source": "VnExpress Kinh doanh",
+      "date": "19/12",
+      "region": "vn",
+      "sector_id": "green_energy",
+      "sector_name": "Năng lượng xanh & ESG",
+      "sentiment": "neutral",
+      "score": 0.0,
+      "snippet": "Hàng loạt dự án điện gió với tổng vốn đầu tư hàng tỷ USD đang được các doanh nghiệp trong và ngoài nước xúc tiến, triển khai tại Việt Nam.",
+      "pos_hits": [],
+      "neg_hits": []
+    },
+    {
+      "title": "Long Châu nhận giải ESG toàn diện tại Vietnam ESG Awards",
+      "url": "https://vnexpress.net/long-chau-nhan-giai-esg-toan-dien-tai-vietnam-esg-awards-5157528.html",
+      "source": "VnExpress Kinh doanh",
       "date": "18/12",
       "region": "vn",
       "sector_id": "green_energy",
       "sector_name": "Năng lượng xanh & ESG",
       "sentiment": "neutral",
       "score": 0.0,
-      "snippet": "Đây là vinh danh của Vietnam ESG Awards 2026, ghi nhận những doanh nghiệp chủ động triển khai mô hình, sáng kiến ESG và chuyển hóa cam kết phát triển bền vững vào thực tiễn.",
+      "snippet": "Hệ thống Nhà thuốc và Tiêm chủng Long Châu là đại diện duy nhất của ngành bán lẻ dược phẩm nhận giải \"ESG Toàn diện\" tại Vietnam ESG Awards 2026.",
       "pos_hits": [],
       "neg_hits": []
     },
@@ -3884,10 +3882,10 @@
       "neg_hits": []
     },
     {
-      "title": "Việt Nam-Lào mở rộng hợp tác năng lượng tái tạo điện Mặt Trời",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOM05zcmlaV1Q2bXdJZnJfZzcxbE0wNWxzNmNScGcyU1NDbHBFd01wMHRMVkJIMTVNVk5SclFLMGRMa0hMemMyaXE2NXE1MkZrdklHOERaRExNUzhJS3lxVk9BZ0xrT0o2Nm9ERHZvaEt5SzdtckdQbGhId1lCQjVoUmpxQkRmcDUyT3hsWDFSSGtzcTdGc3RsajNobVZzNnBucVZaSjRfUVpkRXV6RGVFOWFCcFN3RTFSQUE?oc=5",
-      "source": "Thông tấn xã Việt Nam (TTXVN)",
-      "date": "18/12",
+      "title": "Việt Nam - Lào mở rộng hợp tác năng lượng tái tạo điện mặt trời",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNQTI2UTNmaENFTEdINHpMbWgtVW4zYVFuRk1XLXg3UFhDci0xYVpqVmVoRXB0YU5YMlBmMlZiTDFYcGZHQ1JKZF83MThUaUg2S3pxMk5Za1VpNUY4Ym84dTB6R0NKbU93NjBKbE5DRzVZdFI2cnppMzhTYU4zUlRIRms5d21ibVFRcnNsUXdYNjJ6bWRUZ2otVUI1RzNjYTlPeUlKYzRwOE11eTVxTkE?oc=5",
+      "source": "Trung tâm Nội dung số và Truyền thông",
+      "date": "19/12",
       "region": "vn",
       "sector_id": "green_energy",
       "sector_name": "Năng lượng xanh & ESG",
@@ -3940,6 +3938,76 @@
       "neg_hits": []
     },
     {
+      "title": "Khởi công dự án Nhà máy Điện gió SCI Hướng Việt (Quảng Trị)",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNeGZ2cEpwd0ZSa3EzcVpwWVRpVnYxYjNUOEFfTlV6XzF1UjdvQmZ6NUdEOThOMUV6ZWVaNkFwZzJIME1SWDROcEF2NkZOTXFEbjlXOExYUVZjaG5sVVotdXZIeUJUMGFnWFFubWVzbXlINTUwZHBvMVdWWVdFWUhUeXFVY3Z0STRzYW93S1JvQ0kzNndWQVlaNnNSbXk?oc=5",
+      "source": "Năng lượng Việt Nam Online",
+      "date": "21/12",
+      "region": "vn",
+      "sector_id": "green_energy",
+      "sector_name": "Năng lượng xanh & ESG",
+      "sentiment": "neutral",
+      "score": 0.0,
+      "snippet": "",
+      "pos_hits": [],
+      "neg_hits": []
+    },
+    {
+      "title": "Quảng Trị khởi công dự án điện gió 1.300 tỷ đồng, dự kiến vận hành năm 2027",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNUEJFSlFZZjROWF9yTS0zQzBCY0l3S2ZlMXh5RVB6el9HSXhlXy1qSjV1NEZRRlc3TzdoSXFaUlZxVEdsRWJBX09YNkJMQk9pMkJjM1Yyd1d0bEdWX2ZCdzZ1Wl9KOWRYM3ltSm1ab25MMDFId3RxX3pZVnVkREtubjRMSDRrTnZUOV9GelB4clpOZ0dkZ1JHY0F0UmhNY3c?oc=5",
+      "source": "VnEconomy",
+      "date": "20/12",
+      "region": "vn",
+      "sector_id": "green_energy",
+      "sector_name": "Năng lượng xanh & ESG",
+      "sentiment": "neutral",
+      "score": 0.0,
+      "snippet": "",
+      "pos_hits": [],
+      "neg_hits": []
+    },
+    {
+      "title": "Sungrow Power (Việt Nam) tham gia thực hiện dự án điện gió gần 1.500 tỷ tại Gia Lai",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPRm1HbHV0S0FtMFVmbEhucTVlbDM2S1owSWlzVDhILS1KbENOWXJDYmNoeF9wQ2VUSlVZZ2NJUUxoNm9obUlBeDNBZnF3VlVscTdoUHVOQ3FrNlBrc2Q2VlBZLVFxd3JhdFc1MG1VY3FQSWZIMzFsdEdyM011UVdtNERtd3dCUzFoaVZtTFl0cGdQalotaTRyeEtSVGpWM0o5dTJGLUJjLWIyTThNVmVaU21zMA?oc=5",
+      "source": "Baodautu.vn",
+      "date": "20/12",
+      "region": "vn",
+      "sector_id": "green_energy",
+      "sector_name": "Năng lượng xanh & ESG",
+      "sentiment": "neutral",
+      "score": 0.0,
+      "snippet": "",
+      "pos_hits": [],
+      "neg_hits": []
+    },
+    {
+      "title": "Chính thức khởi công nhà máy điện gió hơn 1.300 tỷ đồng, công suất 26 MW, dự kiến vận hành thương mại vào tháng 8/2027",
+      "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPSjV4b3ROZ1FMb1pFNWlNQmptUkgzN1JzLVVZN3Bycld3dW85ZFh3eVVadG5XM3dfOXVEZV85OFFDZGsxV2xCTHRmUFBmbkpfSmZDaFg1SzB0OVNkbG4wSXhjdTIxaDR5aV9uVFFHTzE2RVNjYi1uT2szVHM4VTR5Z2pzRVFJRG1XeG9ySHBuN25VUldwbnNGTy1XOFRhZFdlaHJmNzNXUVl5UE1PN0xNNzl0SGVHcDFaRUdGOTBIbTM0RHlXQmJKbXZmTjZUMVlwXzh5anVXNjUwV2hoSFpuak5ybTRNcWgwZmdJ?oc=5",
+      "source": "CafeF",
+      "date": "20/12",
+      "region": "vn",
+      "sector_id": "green_energy",
+      "sector_name": "Năng lượng xanh & ESG",
+      "sentiment": "neutral",
+      "score": 0.0,
+      "snippet": "",
+      "pos_hits": [],
+      "neg_hits": []
+    },
+    {
+      "title": "Quảng Trị khởi công cụm dự án điện gió Quảng Trị Win 1 & 2",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOZkk1djZxcFM1MFE1eUMwSzFZWG5DbTZkNFhBMThGT2JRem4yeEZPNGVpOXUwRXA4TVRCZ0x1OTR4VnRZMndJWmRMTFF5NmRiaXZRcVJEZmdtNjdZNUpDMlR1aHlPSzdtd2JNSEJUS2IzTThWdlAzbTE0R0NTOS0zbEdvRkRYTTZjNzRNNlQyT2kzc3hrVkZZbFBoZXQ?oc=5",
+      "source": "Báo Đại biểu Nhân dân",
+      "date": "20/12",
+      "region": "vn",
+      "sector_id": "green_energy",
+      "sector_name": "Năng lượng xanh & ESG",
+      "sentiment": "neutral",
+      "score": 0.0,
+      "snippet": "",
+      "pos_hits": [],
+      "neg_hits": []
+    },
+    {
       "title": "Quảng Trị: Khởi công dự án nhà máy điện gió gần 1.390 tỷ đồng",
       "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNUzZzT3FzN0JtTWd2REctTlQtV3ljX21zWWYxdzlMME02LVk4WHh1eEhwZlBNOFlnR1p5NGoxZy1pY191Q0dtUWJic0poSS1kUUoxaUFKS0xJQkFNdFZkd2NNa0RLdW0wV3hMMkJzMGFKQ01tWjJCZGhDMFdFbEZwbnp6TFRxWllEYlhZZFRUZHZSWmJENDNHWF9oeEVEbkMxbjBwcGdRaw?oc=5",
       "source": "Báo Xây dựng",
@@ -3957,76 +4025,6 @@
       "title": "Quảng Trị: Khởi công xây dựng Nhà máy điện gió SCI Hướng Việt",
       "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNWmEwbEJvS0hrQ21ub2dCVVFUVXgzVTRNcnpWWnJUSjB3Y055UkpXMG01ZDR2bzhTUkM5dkVDRkVIYldCUnBJQ3pNdVJrRDlnWm9ya2t4elBDT1lEclZJdDIxY3ptRHZoQ19DM3hNZmU2RUNUX003SEpQSVJvSjd2cUtfb3V0ODJZcUxrcFVfN3NDdkNINlZKaEx1eFM?oc=5",
       "source": "Báo Nhân Dân điện tử",
-      "date": "19/12",
-      "region": "vn",
-      "sector_id": "green_energy",
-      "sector_name": "Năng lượng xanh & ESG",
-      "sentiment": "neutral",
-      "score": 0.0,
-      "snippet": "",
-      "pos_hits": [],
-      "neg_hits": []
-    },
-    {
-      "title": "Quảng Trị: Khởi công xây dựng Nhà máy điện gió SCI Hướng Việt hơn 1.300 tỷ đồng",
-      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPYktJRXlJeHpFa1ZvZlJnc0h4S0xCZWlEa2o4c0k5RFFmX0pib0FfWWNaQ2ZDTTVUd0QzbXpFZC1YSzk0WVRkSjRUb2laNDFUY3IwT1NjQ19IaGplMHpiTXVrTkJoRlI1WS10d1pQaTAxRENmblRPa3FJVkNIaDg4cTRXLUx5aTRRU25VbENzczA4SXNZMlFFcjlYbW1hTlZWNU1CWnBNVnBETDlUVUl5VG9FZTZaZjFwUF94QXoxOWJyaUU?oc=5",
-      "source": "Thuonghieucongluan.com.vn",
-      "date": "19/12",
-      "region": "vn",
-      "sector_id": "green_energy",
-      "sector_name": "Năng lượng xanh & ESG",
-      "sentiment": "neutral",
-      "score": 0.0,
-      "snippet": "",
-      "pos_hits": [],
-      "neg_hits": []
-    },
-    {
-      "title": "Quảng Trị khởi công dự án điện gió SCI Hướng Việt hơn 1.300 tỷ đồng",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNMUFaVzN5SDI5NEpVRXZldEpSY1pWaXFURHpoeDhkc0JDS0lvVXR1SnNLRVhxOXBILXExWTczR1ZEOE5SUTJKbmx2eXlSOS1HSlB2czg5QmQycjJwMXlxTGxwRDVjWHFpMWdiUkxOb2lTelhEaTNCVGNRQ3R4Rl80MC1WLTBFeUNaYVpBZVVNRC1rcjY2N0dKOVhoQTZiTzdkTXR1NmlzYTR2aVk?oc=5",
-      "source": "Báo Đại biểu Nhân dân",
-      "date": "19/12",
-      "region": "vn",
-      "sector_id": "green_energy",
-      "sector_name": "Năng lượng xanh & ESG",
-      "sentiment": "neutral",
-      "score": 0.0,
-      "snippet": "",
-      "pos_hits": [],
-      "neg_hits": []
-    },
-    {
-      "title": "Quảng Trị khởi công nhà máy điện gió hơn 1.300 tỷ đồng",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQS3hMZGJSMDE2QmRlT296dkltYU5UaTRSMXNZUnBOXzJIYmluLW83eUtHY3hPY3NveDJwMTlJd1B4YlVaemxvakd0MFNBek5rYjRvcHNVTUNIZ093SEJjZUhmcHAtSFFFYjE2NDdVNjM2NHluX2pUcGNpMXMyZGx1NlFSakl0cS1PUFlfSXdfSXhjcFJCS0RVNVQtcEhuc3FhX0Q5MA?oc=5",
-      "source": "PetroTimes",
-      "date": "19/12",
-      "region": "vn",
-      "sector_id": "green_energy",
-      "sector_name": "Năng lượng xanh & ESG",
-      "sentiment": "neutral",
-      "score": 0.0,
-      "snippet": "",
-      "pos_hits": [],
-      "neg_hits": []
-    },
-    {
-      "title": "Khởi công dự án Nhà máy điện gió SCI Hướng Việt tại Quảng Trị",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNc2FxWlFTSFo4TTZJa2ZBeHJ2ZEx2bkZ1Y1pDcndHa0ozN0hic0hNYmM1eExFR1RBQmJvZVg1RWhtYkg2NF83U2R0ZkE2Y3VpRWhNSmtaTWRlOG41ZHR2SGgxVzktdFo4X0JXV1I5V0xvdC1mZlR4em9sbFZQNFlrRWF4dGdsVFRFeHFYYnhidEtzS0toUlNDRmQ5WEM2MWpHaUltMk9HQ1JqY2hsV1p1MFBmSnUxSWFPSEpF?oc=5",
-      "source": "Năng lượng sạch Việt Nam",
-      "date": "19/12",
-      "region": "vn",
-      "sector_id": "green_energy",
-      "sector_name": "Năng lượng xanh & ESG",
-      "sentiment": "neutral",
-      "score": 0.0,
-      "snippet": "",
-      "pos_hits": [],
-      "neg_hits": []
-    },
-    {
-      "title": "Khởi công dự án Nhà máy Điện gió SCI Hướng Việt",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOWGtMUGkzTWJ3Tm5JZjFVUDVGVnFRaTZMdmNtUG9ZUmJoTHhLOEo3ZTFaYmphZFIwb0wxaG80bVRYNzFBX0gyaDFiT2tZOW9id1JnMmtzbTBVTVpOb0FCNUluMExVWnVNV2N3eWtBd1QzY3p3d1VRMnBYWmJycnRrRldJcmR1dXZBUmNSYkhjSWFUb2V3clpRMlRn?oc=5",
-      "source": "Báo và phát thanh, truyền hình Quảng Trị",
       "date": "19/12",
       "region": "vn",
       "sector_id": "green_energy",
@@ -4087,6 +4085,20 @@
       "neg_hits": []
     },
     {
+      "title": "Hochul Vetoes Plug-In Solar Bill Over Safety Concerns",
+      "url": "https://www.nytimes.com/2026/12/20/business/hochul-ny-plug-in-solar-veto.html",
+      "source": "NYT Business",
+      "date": "20/12",
+      "region": "global",
+      "sector_id": "green_energy",
+      "sector_name": "Năng lượng xanh & ESG",
+      "sentiment": "neutral",
+      "score": 0.0,
+      "snippet": "Kathy Hochul of New York became the first governor to block a measure that has been enacted by 10 states and the District of Columbia.",
+      "pos_hits": [],
+      "neg_hits": []
+    },
+    {
       "title": "Global Trends in Green Jobs 2026",
       "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNNUpaQzBScG9MU0hwVHM3MkxnbGtheHNvcFBNMFpOWENFbHd3MkcwV1Y3anBVZnUxclZYbkEydUJzZ0k1SHhqUGhtS3B0Y0pzTm1pY1luVHFKb0hzdGZ1N1VhOTB2T21BRjhWWDBHNnZQMEU4c2duNWh4NUxmemFKcW1Pam9mcEZjbk9wT2Rn?oc=5",
       "source": "The London School of Economics and Political Science",
@@ -4097,6 +4109,34 @@
       "sentiment": "neutral",
       "score": 0.0,
       "snippet": "Global Trends in Green Jobs 2026 The London School of Economics and Political Science",
+      "pos_hits": [],
+      "neg_hits": []
+    },
+    {
+      "title": "Solar Atmospheres of Eastern PA announces major facility expansion",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOelV6dHZuQnR1TmNobVd0SVdnS1d2RzgwT0stSjlKVklpd0FRcnJGZVFiZmEzSlNJdzVKakJSZndSajV6WmRnSEVsZjhtMzE1dld0UHhNV2Y1OWFZczFHQWUyaFhKc3FCQWJ6azVReW1sOWkyMDZCdnYxc1NrdkR6bnQwNGlXRFdZRWc0dlVYdjBrbER6M3hPV1lRWW9uempGU3ZXbU9Hd0dMNVNXZUJFT05tMkR3QWdv?oc=5",
+      "source": "Aerospace Manufacturing and Design",
+      "date": "04/12",
+      "region": "global",
+      "sector_id": "green_energy",
+      "sector_name": "Năng lượng xanh & ESG",
+      "sentiment": "neutral",
+      "score": 40.0,
+      "snippet": "",
+      "pos_hits": [],
+      "neg_hits": []
+    },
+    {
+      "title": "National Investment Holding Company Announces Solar Panel Plant",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNUmh2NGJ1YlU1WlNNaDVRaVNUS0w0Ym1OT1ZNcEYzSWNEUExMOWI4MldYYy04ajhaaHFzNzdFdExLN2JIaTJvQTVhOVltMVNiakh2UF9Kc3FrRm1aUzhVTHllNnZTMmx6d2ZLd3pSMnJvVG51WnpoMXUyWTg1VjZRa25wRFZVUU5MU0V0SlFkS1k0T3dWN1JyWjhtTFFWUmlCam81b3NmdWRENEdjeU5tU3NYNGNBUFpQM01vanJBWQ?oc=5",
+      "source": "Libya Herald",
+      "date": "20/12",
+      "region": "global",
+      "sector_id": "green_energy",
+      "sector_name": "Năng lượng xanh & ESG",
+      "sentiment": "neutral",
+      "score": 36.8,
+      "snippet": "",
       "pos_hits": [],
       "neg_hits": []
     },
@@ -4213,34 +4253,6 @@
       "neg_hits": []
     },
     {
-      "title": "Investment partnership HRTG strikes deal to acquire EIG",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxObG42WGlNdkdsUjJoWVR4RnE0NW0yRW0xeUdWdE1xTU9SOFRobFRzbDk1X0d5YWhoUU95TXJ1b3ZGNmlReHNRRmhDMktpaWVQR1JOWmk4YUtUTXRlbjlnczNrLVA1MmstR0JuYS1jWHBERjdBanRjRkNvajdGYWZQczFYUTRUTmJVQmxXT1cwdjVRMDRDNlpxOFJJQQ?oc=5",
-      "source": "Renewables Now",
-      "date": "14/12",
-      "region": "global",
-      "sector_id": "green_energy",
-      "sector_name": "Năng lượng xanh & ESG",
-      "sentiment": "neutral",
-      "score": 36.8,
-      "snippet": "",
-      "pos_hits": [],
-      "neg_hits": []
-    },
-    {
-      "title": "Kyrgyzstan Electricity Shortages Persist Despite Solar Investment",
-      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE83RnNmejZzZ2xmUHBMaXdBNy1TR2pUZ2NsU3YzOVJZUXBWSUtjeVRDY21KRW93QXh0bm9wZW4wNTlFMUp4aThBM0hmdDZvSnQ2WDRIRDRSRks2N3U2bjFiUmdhb2UxZDE0Ync5RUVoVmVvOEk?oc=5",
-      "source": "The Times Of Central Asia",
-      "date": "14/12",
-      "region": "global",
-      "sector_id": "green_energy",
-      "sector_name": "Năng lượng xanh & ESG",
-      "sentiment": "neutral",
-      "score": 36.8,
-      "snippet": "",
-      "pos_hits": [],
-      "neg_hits": []
-    },
-    {
       "title": "FPL insists solar investment will keep electric costs down, but when?",
       "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOZWVKWFBBbDlsR2ZLWGhuZkt6aGxPaHp5ZnBZckFFUjZmcThPSFBpRmpETTM0Q2VZaVNwWk1oem92Mi02cmgzZE5ybDNMc05IWm56OHlRVUJOWVBveHhLQi04SVhyN2JsTHZSNVlJeGw2MzBSNWVucFh1ZnM3RDA0d0ZkUlVwclkzOS1xSjI2UzR5Tm5lNXJ5bktNd1kxY0ktZm1ONWswTzZMdzZYcDJOWWdIN3NiRV9aTmo0LWt3bk9OT00yaWJjRlpTcVM5Zw?oc=5",
       "source": "Daytona Beach News-Journal",
@@ -4283,51 +4295,34 @@
       "neg_hits": []
     },
     {
-      "title": "The Solar Dividend: What Do American Taxpayers Get for Their Investment, and Who Gets to Collect?",
-      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNQXpIckVkWVJld1E2d3Y2LVhsbEJVaGpTQktWNUlWQjNYTUR4TVhBdDY1b3F2ZHlKNjFMNW9xTVQ5R3NTRVRhczBaZG1UcF9Bd3I3OGlDaFVvU2d3SkRVQVdEMkFJME13eTFlY25VUFh0RkNMLTNoWmhnNFoxbkdyMGhBM0pjeVpLbG10UVZ2NXVORjZFT24tSzNEN00xNjFuRjRLTEhISXVfc0hyWkpzdDNsMmtJbFNtZDdyWFFHUXp5NFhFQnFkZ0NjczE4NWE0bFFFbg?oc=5",
-      "source": "EVWORLD.COM",
-      "date": "09/12",
-      "region": "global",
-      "sector_id": "green_energy",
-      "sector_name": "Năng lượng xanh & ESG",
-      "sentiment": "neutral",
-      "score": 36.8,
-      "snippet": "",
-      "pos_hits": [],
-      "neg_hits": []
-    },
-    {
-      "title": "Long Châu 3 năm liền vào nhóm 'Nơi làm việc tốt nhất Việt Nam' ngành chăm sóc sức khỏe",
-      "url": "https://tuoitre.vn/long-chau-3-nam-lien-vao-nhom-noi-lam-viec-tot-nhat-viet-nam-nganh-cham-soc-suc-khoe-10026121921585258.htm",
-      "source": "Tuổi Trẻ Mới nhất",
-      "date": "",
+      "title": "Long Châu và hành trình giữ chân hơn 22.000 dược sĩ, chuyên viên y tế",
+      "url": "https://dantri.com.vn/suc-khoe/long-chau-va-hanh-trinh-giu-chan-hon-22000-duoc-si-chuyen-vien-y-te-20261221100443702.htm",
+      "source": "Dân trí Trang chủ",
+      "date": "21/12",
       "region": "vn",
       "sector_id": "healthcare",
       "sector_name": "Y tế, Dược & Sinh học",
       "sentiment": "positive",
-      "score": 72.2,
-      "snippet": "Giải thưởng tôn vinh những doanh nghiệp, nhà tuyển dụng hàng đầu Việt Nam, nâng cao chất lượng thị trường lao động, góp phần chung vào sự phát triển bền vững của đất nước trong giai đoạn mới.",
+      "score": 50.0,
+      "snippet": "(Dân trí) - Ngày 17/12, Hệ thống Nhà thuốc và Tiêm chủng Long Châu được vinh danh trong “Top 10 Nơi làm việc tốt nhất Việt Nam” ngành dược - thiết bị y tế - chăm sóc sức khỏe, đánh dấu 3 năm liên tiếp có mặt trong danh s…",
       "pos_hits": [
-        "tuyển dụng",
-        "đào tạo",
-        "mở rộng"
+        "tuyển dụng"
       ],
       "neg_hits": []
     },
     {
-      "title": "Thông báo về việc tuyển dụng Bác sĩ hợp đồng lao động làm việc tại Trung tâm Phục hồi chức năng, Bệnh viện TWQĐ 108",
-      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQRlQtMW5wekNiLUJSeDdvZldCM0lvNWlZeXpmT3UwdXI3eFExbmRjLUpJaTRaNFdEVTZGTmtjdlhvbmdlcHFhNVA1MGFaQ3RUY0RvU0syUUU0enczQlRqYW5BbGF1d2RkcDdqMlpXV3pGLV9rQ0VPMi1pZWxsdXdpbWRNY3NDRUhkaHZnbjc3OHRRX1NteGJOd3lDeFBfMnBGQ3dnVUM4ZVQxcW8waldnUjV0Y0Z2cHp3RXg2b3NrWGtQdUxKeV9aX2JtNllpMW9CNnlyZUFKY0NLbVl4eUE?oc=5",
-      "source": "BenhVien108",
-      "date": "03/12",
+      "title": "Điều gì giữ chân hơn 22.000 dược sĩ, chuyên viên y tế gắn bó lâu dài cùng Long Châu?",
+      "url": "https://thanhnien.vn/dieu-gi-giu-chan-hon-22000-duoc-si-chuyen-vien-y-te-gan-bo-lau-dai-cung-long-chau-185261221103449903.htm",
+      "source": "Thanh Niên Trang chủ",
+      "date": "21/12",
       "region": "vn",
       "sector_id": "healthcare",
       "sector_name": "Y tế, Dược & Sinh học",
       "sentiment": "positive",
-      "score": 70.0,
-      "snippet": "",
+      "score": 50.0,
+      "snippet": "Ngày 17.12, Hệ thống Nhà thuốc và Tiêm chủng Long Châu được vinh danh trong 'Top 10 Nơi làm việc tốt nhất Việt Nam' ngành dược - thiết bị y tế - chăm sóc sức khỏe (Nhóm Phân phối dược và thiết bị y tế), đánh dấu 3 năm li…",
       "pos_hits": [
-        "tuyển dụng",
-        "phục hồi"
+        "tuyển dụng"
       ],
       "neg_hits": []
     },
@@ -4344,22 +4339,6 @@
       "snippet": "",
       "pos_hits": [
         "thiếu nhân lực"
-      ],
-      "neg_hits": []
-    },
-    {
-      "title": "Y tế cơ sở An Giang trước bài toán thiếu bác sĩ, thiết bị",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOTkd2b3M0b3pwRG5DbjlHQklTUjNybTRXc25RV0IybjNzWHN3ZEFJLTJZWFFWVzhHY19SNGxkMWE5OFJxMTFWQ0oxMVNuWk5uNUpTdVZYZ1owSXlrZUNZUGh0SUE0bUN5cTJMNkZFMFlaRVRlQ0M1ZjlhY01KdVphWTZSRThJUHVvcTB4VmFB?oc=5",
-      "source": "Bnews.vn",
-      "date": "18/12",
-      "region": "vn",
-      "sector_id": "healthcare",
-      "sector_name": "Y tế, Dược & Sinh học",
-      "sentiment": "positive",
-      "score": 67.6,
-      "snippet": "",
-      "pos_hits": [
-        "thiếu bác sĩ"
       ],
       "neg_hits": []
     },
@@ -4446,7 +4425,7 @@
     {
       "title": "Đạt 10,3 bác sĩ/vạn dân, Đồng Nai vẫn thiếu bác sĩ",
       "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQSURrbk5kcE5zbWZHMXhDM2IwMUJKZVhFUGdFU0E5blNiRlluOXpMQXdHQ3NtXzlXaXNmbTVkMEZFSzZ3SVR6Z1NPdlJHV3ZpQnh0RVdLVnAyRDFYek8tWF9JZVlmTEFSVnRrUHhwN3N5WWx4SjBIa3NLTFdLaHF0WFNqTi02MlJHREt1TEgtZHU?oc=5",
-      "source": "Đồng Nai Online",
+      "source": "Báo Đồng Nai",
       "date": "03/12",
       "region": "vn",
       "sector_id": "healthcare",
@@ -4508,22 +4487,6 @@
       "neg_hits": []
     },
     {
-      "title": "Trường Đại học Kỹ thuật y tế Hải Dương thông báo tuyển dụng",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOUFRJLW85cVQyalg4dGpDTEtDenNheGpSUWJ1YkNkNzlQVnRpOS01elpRMmRnMV9LNGRqZEdMUnVQOHh0OG01TkdIeWFhUEtscDg2bnl1ZzcyRy1hc2I4TzFFXzdBUGgtOUhFZkNyd05MelBOWUMtSlQzNTV0enBqSGpTdE9XbVJrbkdwUnh2Mm5RYXBtLS0yUlhn?oc=5",
-      "source": "Báo Hải Phòng",
-      "date": "03/12",
-      "region": "vn",
-      "sector_id": "healthcare",
-      "sector_name": "Y tế, Dược & Sinh học",
-      "sentiment": "positive",
-      "score": 62.5,
-      "snippet": "",
-      "pos_hits": [
-        "tuyển dụng"
-      ],
-      "neg_hits": []
-    },
-    {
       "title": "THÔNG BÁO VỀ VIỆC TUYỂN DỤNG LAO ĐỘNG HỢP ĐỒNG TẠI BỆNH VIỆN K NĂM 2026",
       "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNNTN5aGRTdGFLZzlQNldJZ2lOLUFZQ1I5TUc0Vk9PbTFLTXFoUjVUZTBvVW5zWG1pUHlxUmFzOE5vUEl4Q3R1Q2NfNUpnR0VmYW9Na0txZlU1UUhGTUZDUWJFdnRaUkt6NU9MeVFlQU43cXFvWkxseVhsOFduWG1scWdlcE9vQ21fWEpUS2ZHcGhkal94MWlsM2pkRE1heVRJR0hQcXZoR0U?oc=5",
       "source": "Bệnh viện K",
@@ -4554,22 +4517,22 @@
       "neg_hits": []
     },
     {
-      "title": "TP.HCM nắng nóng, bác sĩ khuyến cáo người dân uống đủ nước, che nắng kỹ",
-      "url": "https://tuoitre.vn/tphcm-nang-nong-bac-si-khuyen-cao-nguoi-dan-uong-du-nuoc-che-nang-ky-100261217104939158.htm",
+      "title": "Phát triển đa trung tâm chuyên sâu để hướng tới y tế du lịch bền vững",
+      "url": "https://tuoitre.vn/phat-trien-da-trung-tam-chuyen-sau-de-huong-toi-y-te-du-lich-ben-vung-100261221071715528.htm",
       "source": "Tuổi Trẻ Mới nhất",
       "date": "",
       "region": "vn",
       "sector_id": "healthcare",
       "sector_name": "Y tế, Dược & Sinh học",
       "sentiment": "neutral",
-      "score": -18.9,
-      "snippet": "Phản xạ này có thể khiến nhịp tim chậm lại thoáng qua, gây choáng váng hoặc đau đầu do lạnh.",
+      "score": 46.4,
+      "snippet": "Với Bệnh viện Hoàn Mỹ Đà Nẵng, đây cũng là dịp tăng cường kết nối chuyên môn, phục vụ công tác đào tạo liên tục, cập nhật thực hành cho đội ngũ, từ đó nâng cao năng lực chăm sóc và điều trị.",
       "pos_hits": [],
       "neg_hits": []
     },
     {
-      "title": "Showbiz Việt 2026: Trung Quân Idol hành hung bác sĩ, MCK bị mời làm việc, hết thời xin lỗi là xong",
-      "url": "https://tuoitre.vn/showbiz-viet-2026-trung-quan-idol-hanh-hung-bac-si-mck-bi-moi-lam-viec-het-thoi-xin-loi-la-xong-100261216175057329.htm",
+      "title": "Cô gái trẻ bụng to như mang thai 9 tháng, bác sĩ phẫu thuật được khối u buồng trứng khổng lồ",
+      "url": "https://tuoitre.vn/co-gai-tre-bung-to-nhu-mang-thai-9-thang-bac-si-phau-thuat-duoc-khoi-u-buong-trung-khong-lo-100261221090259093.htm",
       "source": "Tuổi Trẻ Mới nhất",
       "date": "",
       "region": "vn",
@@ -4577,7 +4540,35 @@
       "sector_name": "Y tế, Dược & Sinh học",
       "sentiment": "neutral",
       "score": 0.0,
-      "snippet": "Showbiz Việt 2026 bộc lộ nhiều mảng tối từ vụ hành hung, phát ngôn và sản phẩm âm nhạc phản cảm đến vi phạm bản quyền, lùm xùm tổ chức sự kiện...",
+      "snippet": "Mới đây, các bác sĩ Bệnh viện E vừa thực hiện thành công ca phẫu thuật cắt bỏ khối u buồng trứng kích thước khổng lồ cho một nữ bệnh nhân trẻ 23 tuổi.",
+      "pos_hits": [],
+      "neg_hits": []
+    },
+    {
+      "title": "TP.HCM xử phạt nặng phòng khám răng hàm mặt ở phường Vũng Tàu",
+      "url": "https://thanhnien.vn/tphcm-xu-phat-nang-phong-kham-rang-ham-mat-o-phuong-vung-tau-185261221095550345.htm",
+      "source": "Thanh Niên Trang chủ",
+      "date": "21/12",
+      "region": "vn",
+      "sector_id": "healthcare",
+      "sector_name": "Y tế, Dược & Sinh học",
+      "sentiment": "neutral",
+      "score": 0.0,
+      "snippet": "TP.HCM xử phạt Phòng khám răng hàm mặt Thanh Tuyền và 3 cá nhân, tổng cộng 121 triệu đồng, đồng thời tước quyền hành nghề có thời hạn.",
+      "pos_hits": [],
+      "neg_hits": []
+    },
+    {
+      "title": "Cuộc đua giành sự sống cho thú cưng: Có ca tốn tiền tỉ",
+      "url": "https://thanhnien.vn/cuoc-dua-gianh-su-song-cho-thu-cung-co-ca-ton-tien-ti-185261219155027305.htm",
+      "source": "Thanh Niên Trang chủ",
+      "date": "21/12",
+      "region": "vn",
+      "sector_id": "healthcare",
+      "sector_name": "Y tế, Dược & Sinh học",
+      "sentiment": "neutral",
+      "score": 0.0,
+      "snippet": "Từ phòng khám vùng quê đến bệnh viện thú y hiện đại, những cuộc chạy đua giành sự sống cho thú cưng đang cho thấy bước chuyển của ngành thú y Việt Nam.",
       "pos_hits": [],
       "neg_hits": []
     },
@@ -4677,22 +4668,6 @@
         "nursing shortage"
       ],
       "neg_hits": []
-    },
-    {
-      "title": "Aligos, Alumis lay off employees to refocus pipelines on most-prized assets",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOWVBxVVY1Q3ctY2plRVJXa2hZYTNnM3pqdW5pNWx1RnVsTTJ4Nkx4Z3JvT05YNHB5Qk9fNDZTMFEzQlFVa01CTjNaNVM5X1dhdFA3V2p1SjRfeHdjLU5hUWktcEQyNTNfMXBuTDlTYm1zeGtqQmExYjg3X0xFeG0ycmFPMXdTZy1GM29lN2I5ZlRBWGN2S2UzUGo2dlA1bHJ4eHpyZg?oc=5",
-      "source": "Fierce Biotech",
-      "date": "10/12",
-      "region": "global",
-      "sector_id": "healthcare",
-      "sector_name": "Y tế, Dược & Sinh học",
-      "sentiment": "negative",
-      "score": -67.6,
-      "snippet": "",
-      "pos_hits": [],
-      "neg_hits": [
-        "lay off"
-      ]
     },
     {
       "title": "Chilton ISD tackles nursing shortage by training the next generation of healthcare workers",
@@ -4871,6 +4846,40 @@
       ]
     },
     {
+      "title": "Biopharma layoffs are easing, but will it last?",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOVzdlX0lxVl9yQWRoZWNKbFFEVG5lQTN1UHhmNVJ3Y0Rta1VMUFI2ZDZqS0JOckJqMDVwRkE3aVNzeWJUTmFOODBiVDdSOGZ2b1o5TXpNNG80aV9pVkVPV2RlZnRJTFk3SDRzTzZBWjhBNl9UU2dYc3BIWThQN0ozWXJOdm9RbTNNZlow?oc=5",
+      "source": "BioPharma Dive",
+      "date": "01/12",
+      "region": "global",
+      "sector_id": "healthcare",
+      "sector_name": "Y tế, Dược & Sinh học",
+      "sentiment": "negative",
+      "score": -64.7,
+      "snippet": "",
+      "pos_hits": [],
+      "neg_hits": [
+        "layoffs"
+      ]
+    },
+    {
+      "title": "Đào tạo nhân lực trẻ ngành du lịch, khách sạn trước yêu cầu hội nhập",
+      "url": "https://thanhnien.vn/dao-tao-nhan-luc-tre-nganh-du-lich-khach-san-truoc-yeu-cau-hoi-nhap-185261221094325827.htm",
+      "source": "Thanh Niên Trang chủ",
+      "date": "21/12",
+      "region": "vn",
+      "sector_id": "tourism_hospitality",
+      "sector_name": "Du lịch, Khách sạn & F&B",
+      "sentiment": "positive",
+      "score": 67.0,
+      "snippet": "Sự phát triển của du lịch và dịch vụ lưu trú kéo theo những thay đổi trong yêu cầu tuyển dụng.",
+      "pos_hits": [
+        "tuyển dụng",
+        "đào tạo",
+        "mở rộng"
+      ],
+      "neg_hits": []
+    },
+    {
       "title": "Hãng bay của bầu Hiển đặt mục tiêu có 30 máy bay vào năm sau",
       "url": "https://tuoitre.vn/hang-bay-cua-bau-hien-dat-muc-tieu-co-30-may-bay-vao-nam-sau-100261219135611583.htm",
       "source": "Tuổi Trẻ Kinh doanh",
@@ -5018,64 +5027,6 @@
       "neg_hits": []
     },
     {
-      "title": "Tuyên Quang: Phát huy thế mạnh du lịch và thu hút đầu tư, tạo việc làm bền vững tại địa phương",
-      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQVC0zSmtkYXkza3JweFA3dFRqUjVxaWNrUEI1QkZ3eWVja0NHWW9iRFNGUWh4a1pmanpKdmVfUTJTV054akh1ZGpGWVRRRTBCVW9yWmtRWS1YLWI4ck9BTWZibkx5RXRWaWNjb0RGUnJFb0xRNUkxRnpUbjU0ck00MDdCYm9JNW5WdElyTmdqMklxdUtJZ3J3eVBYQlBKeTV1QlRjMHB3S0JETEJmb1pIYjBHeHhrSmZod3oxNkNWWUlIY04xVWlza04xS2VJRWZiZGVCYlhB?oc=5",
-      "source": "Thuonghieucongluan.com.vn",
-      "date": "21/11",
-      "region": "vn",
-      "sector_id": "tourism_hospitality",
-      "sector_name": "Du lịch, Khách sạn & F&B",
-      "sentiment": "positive",
-      "score": 62.5,
-      "snippet": "",
-      "pos_hits": [
-        "tạo việc làm"
-      ],
-      "neg_hits": []
-    },
-    {
-      "title": "TP.HCM dùng dữ liệu thị trường để xúc tiến du lịch, mở đường cho sáng kiến mới",
-      "url": "https://tuoitre.vn/tphcm-dung-du-lieu-thi-truong-de-xuc-tien-du-lich-mo-duong-cho-sang-kien-moi-10026121820180146.htm",
-      "source": "Tuổi Trẻ Kinh doanh",
-      "date": "",
-      "region": "vn",
-      "sector_id": "tourism_hospitality",
-      "sector_name": "Du lịch, Khách sạn & F&B",
-      "sentiment": "neutral",
-      "score": 23.1,
-      "snippet": "Sang năm thứ hai, hệ thống đã mở rộng theo dõi hơn 15 thị trường trọng điểm, cung cấp dữ liệu về nhu cầu du lịch, hành vi du khách và hình ảnh điểm đến cho cả cơ quan quản lý lẫn doanh nghiệp.",
-      "pos_hits": [],
-      "neg_hits": []
-    },
-    {
-      "title": "Nhà hàng kỷ lục Guinness ở Phú Quốc đón ban nhạc quốc tế",
-      "url": "https://vnexpress.net/nha-hang-ky-luc-guinness-o-phu-quoc-don-ban-nhac-quoc-te-5157896.html",
-      "source": "VnExpress Mới nhất",
-      "date": "19/12",
-      "region": "vn",
-      "sector_id": "tourism_hospitality",
-      "sector_name": "Du lịch, Khách sạn & F&B",
-      "sentiment": "neutral",
-      "score": 21.1,
-      "snippet": "Trưởng ban nhạc Max, người Đức, được đào tạo chuyên ngành sản xuất âm nhạc, phụ trách xây dựng các bản phối.",
-      "pos_hits": [],
-      "neg_hits": []
-    },
-    {
-      "title": "Saigontourist Group khẳng định không liên quan công ty vừa bị thu hồi giấy phép lữ hành",
-      "url": "https://tuoitre.vn/saigontourist-group-khang-dinh-khong-lien-quan-cong-ty-vua-bi-thu-hoi-giay-phep-lu-hanh-100261219233543905.htm",
-      "source": "Tuổi Trẻ Mới nhất",
-      "date": "",
-      "region": "vn",
-      "sector_id": "tourism_hospitality",
-      "sector_name": "Du lịch, Khách sạn & F&B",
-      "sentiment": "neutral",
-      "score": 21.1,
-      "snippet": "Hiện tập đoàn quản lý hệ thống hơn 100 đơn vị, hoạt động trong các lĩnh vực lưu trú, lữ hành, ẩm thực - giải trí, hội nghị - triển lãm - thương mại và đào tạo du lịch.",
-      "pos_hits": [],
-      "neg_hits": []
-    },
-    {
       "title": "Gia Lai xin thí điểm taxi bay không người lái chở khách du lịch",
       "url": "https://tuoitre.vn/gia-lai-xin-thi-diem-taxi-bay-khong-nguoi-lai-cho-khach-du-lich-100261219171242178.htm",
       "source": "Tuổi Trẻ Kinh doanh",
@@ -5086,6 +5037,20 @@
       "sentiment": "neutral",
       "score": 16.7,
       "snippet": "Theo UBND tỉnh Gia Lai, taxi bay là loại hình vận tải hàng không tầm thấp mới, có tiềm năng kết nối các trung tâm du lịch, kinh tế từ Tây Nguyên đến duyên hải, đặc biệt giữa Pleiku, An Khê và Quy Nhơn.",
+      "pos_hits": [],
+      "neg_hits": []
+    },
+    {
+      "title": "TP.HCM mời du khách loạt sự kiện, ưu đãi dịp Giáng sinh, Tết dương lịch",
+      "url": "https://tuoitre.vn/tphcm-moi-du-khach-loat-su-kien-uu-dai-dip-giang-sinh-tet-duong-lich-100261220213509556.htm",
+      "source": "Tuổi Trẻ Kinh doanh",
+      "date": "",
+      "region": "vn",
+      "sector_id": "tourism_hospitality",
+      "sector_name": "Du lịch, Khách sạn & F&B",
+      "sentiment": "neutral",
+      "score": 0.0,
+      "snippet": "Từ khu du lịch, công viên nước đến nhà hàng, khách sạn, du thuyền...",
       "pos_hits": [],
       "neg_hits": []
     },
@@ -5118,30 +5083,58 @@
       "neg_hits": []
     },
     {
-      "title": "Khách check-in sớm, rời đi trễ bị đòi phí, khách sạn giao phòng muộn thì mời ly nước?",
-      "url": "https://tuoitre.vn/khach-check-in-som-roi-di-tre-bi-doi-phi-khach-san-giao-phong-muon-thi-moi-ly-nuoc-100261218164515244.htm",
-      "source": "Tuổi Trẻ Kinh doanh",
-      "date": "",
+      "title": "Hãng bay Việt: Tập đoàn lớn đứng sau, lợi thế ra sao?",
+      "url": "https://dantri.com.vn/kinh-doanh/hang-bay-viet-tap-doan-lon-dung-sau-loi-the-ra-sao-20261219223611760.htm",
+      "source": "Dân trí Trang chủ",
+      "date": "21/12",
       "region": "vn",
       "sector_id": "tourism_hospitality",
       "sector_name": "Du lịch, Khách sạn & F&B",
       "sentiment": "neutral",
       "score": 0.0,
-      "snippet": "Đoàn khách hàng trăm người phải trả thêm phí nếu muốn nhận phòng sớm hay trả phòng trễ.",
+      "snippet": "(Dân trí) - Không chỉ hỗ trợ hãng bay thu hút hành khách, hệ sinh thái của các tập đoàn còn có thể tạo lợi thế từ đầu tư sân bay, dịch vụ mặt đất, logistics và công nghiệp hàng không.",
       "pos_hits": [],
       "neg_hits": []
     },
     {
-      "title": "Nhận Huân chương Lao động hạng Nhì, TSTtourist hướng tới top lữ hành hàng đầu châu Á",
-      "url": "https://thanhnien.vn/nhan-huan-chuong-lao-dong-hang-nhi-tsttourist-huong-toi-top-lu-hanh-hang-dau-chau-a-185261220095320924.htm",
-      "source": "Thanh Niên Trang chủ",
+      "title": "Quán cà phê chi 100 triệu đồng, dựng cây thông Noel cao 9m ở Hà Nội",
+      "url": "https://dantri.com.vn/doi-song/quan-ca-phe-chi-100-trieu-dong-dung-cay-thong-noel-cao-9m-o-ha-noi-20261220215018343.htm",
+      "source": "Dân trí Trang chủ",
       "date": "20/12",
       "region": "vn",
       "sector_id": "tourism_hospitality",
       "sector_name": "Du lịch, Khách sạn & F&B",
       "sentiment": "neutral",
       "score": 0.0,
-      "snippet": "Sau hơn ba thập kỷ đồng hành cùng ngành du lịch Việt Nam, TSTtourist cùng ông Lại Minh Duy - Chủ tịch HĐQT kiêm Tổng giám đốc doanh nghiệp - vừa vinh dự đón nhận Huân chương Lao động hạng Nhì vì những thành tích nổi bật …",
+      "snippet": "(Dân trí) - Đầu tư hơn 100 triệu đồng trang trí nhân dịp Giáng sinh, quán cà phê ở Hà Nội đông nghịt khách đến check-in bên cây thông cao 9m, trải nghiệm hiệu ứng tuyết rơi nhân tạo.",
+      "pos_hits": [],
+      "neg_hits": []
+    },
+    {
+      "title": "Bên trong nhà hàng đẹp nhất thế giới, phục vụ món cơm sinh vật phù du",
+      "url": "https://dantri.com.vn/du-lich/ben-trong-nha-hang-dep-nhat-the-gioi-phuc-vu-mon-com-sinh-vat-phu-du-20261218094649824.htm",
+      "source": "Dân trí Trang chủ",
+      "date": "20/12",
+      "region": "vn",
+      "sector_id": "tourism_hospitality",
+      "sector_name": "Du lịch, Khách sạn & F&B",
+      "sentiment": "neutral",
+      "score": 0.0,
+      "snippet": "(Dân trí) - Nằm trong khách sạn Mount Nelson ở Cape Town, Amura by Ángel León chinh phục giải thưởng kiến trúc quốc tế Prix Versailles 2026 nhờ không gian đậm cảm hứng biển cả.",
+      "pos_hits": [],
+      "neg_hits": []
+    },
+    {
+      "title": "Hãng bay thuê thêm tàu, bổ sung 90.000 ghế cao điểm tết",
+      "url": "https://thanhnien.vn/hang-bay-thue-them-tau-bo-sung-90000-ghe-cao-diem-tet-185261218154033923.htm",
+      "source": "Thanh Niên Kinh tế",
+      "date": "18/12",
+      "region": "vn",
+      "sector_id": "tourism_hospitality",
+      "sector_name": "Du lịch, Khách sạn & F&B",
+      "sentiment": "neutral",
+      "score": 0.0,
+      "snippet": "Gần 450 chuyến bay nội địa sẽ được bổ sung trong cao điểm Tết Nguyên đán 2027.",
       "pos_hits": [],
       "neg_hits": []
     },
@@ -5163,20 +5156,36 @@
       ]
     },
     {
-      "title": "New Jersey loses 2,700 jobs in November as unemployment rate falls to 4.1%",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOQjREbTdkekEzU0JCWW5KTWRkQ05mOFJOdmNzWDI5ZnNQaWNFQWtOWGNfMkZyMHJOazJCSFRuVDRVM3ZuTDVoMUpiQWloN294YmhZekRSUVVJYXEwVWhMcUUyOHJxamdRN3k3VFZjTVlLcWxSc2tyUzZQbUhSdkFUZ3NPVVAzbWQyNXV2S2UxaWZlVFRlalMwNXZwdw?oc=5",
-      "source": "WRNJ Radio",
-      "date": "18/12",
+      "title": "🍽️ Germantown TN Food & Hospitality Jobs – Multiple Roles Hiring Now",
+      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQcWhxeHhNd3pQUTlnVEdsRnpvVmJJQ2JVY3dXWXVLM3prMzJ3dmlSY3ZLUkRFV2NsSXd5NHpmNEswbXRiV2JpY1RPdlJ0emh5NnNCZ2JhR3FxUkhVSUdHWm9zREJPcWFtdUduOVlNUkFWQlNGVGc0VEkxQmU1aFNoSG82WjVYeE81bjF3T1Aza3ZYa1NlLUtObVc1V0p6RFM3bGFQb093bDVRa0lkVjJSa3lvWkNqams4MXZMTE1pUTFjYzdVaWVzaFhYdjUwWTFQdUI0?oc=5",
+      "source": "NewsBreak: Local News & Alerts",
+      "date": "20/12",
       "region": "global",
       "sector_id": "tourism_hospitality",
       "sector_name": "Du lịch, Khách sạn & F&B",
-      "sentiment": "negative",
-      "score": -62.5,
+      "sentiment": "positive",
+      "score": 62.5,
       "snippet": "",
-      "pos_hits": [],
-      "neg_hits": [
-        "unemployment"
-      ]
+      "pos_hits": [
+        "hiring"
+      ],
+      "neg_hits": []
+    },
+    {
+      "title": "🍽️ Multiple Lakeland Food & Hospitality Jobs Now Hiring",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQLXdHWnNtNXBQVWpzbzBOZEw0NGRUVFZ1ODFKa2wtUEhuMDI0UlB6TjdEY3o0MjBZekZLaW5kekR1Q19ZRnpoeUZZXzZXekNXWFpqVDFqaG5BUlQ5MnpZOVc2ZURKR1ZERk5EbDJ1Qk9DbUcwazNpamdzVkdYWnhjYnAtS0tqSnh0VjN6dHUzT25XeTQtNEJwYjVuTUNsN1hxQlplbHFTU013UHNYVThNX2xuNEUtZ2ViUDMzbkZlOGFmZw?oc=5",
+      "source": "NewsBreak: Local News & Alerts",
+      "date": "19/12",
+      "region": "global",
+      "sector_id": "tourism_hospitality",
+      "sector_name": "Du lịch, Khách sạn & F&B",
+      "sentiment": "positive",
+      "score": 62.5,
+      "snippet": "",
+      "pos_hits": [
+        "hiring"
+      ],
+      "neg_hits": []
     },
     {
       "title": "Hospitality hiring platform Withe picks up $1.5m in pre-seed round",
@@ -5199,22 +5208,6 @@
       "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOSlExVnl4V1N6R1dzVkFuUldfN2NKc1VCM1AtV1lMWTF1MlhJOHl3V0NUenNmUGF0SUwzVzFOaF9uRmwtakxTTDBhWlZiWm8zS0VIUEZyZXVqWXhDTm5wV0NvRlNfT0F2XzVLeFpETTVva1hpbkZwUzFHZUc4UnJtMkw5b2p1ZGt1WE1mNWFMd3hSVVlPbHZjbkZ1WQ?oc=5",
       "source": "Monaco Life",
       "date": "16/12",
-      "region": "global",
-      "sector_id": "tourism_hospitality",
-      "sector_name": "Du lịch, Khách sạn & F&B",
-      "sentiment": "positive",
-      "score": 62.5,
-      "snippet": "",
-      "pos_hits": [
-        "hiring"
-      ],
-      "neg_hits": []
-    },
-    {
-      "title": "Milford Is Hiring: 40+ Open Jobs At City Hall, Restaurants And Local Businesses",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOZXh4Q3dOTEZTaUUxSUxCZTNHQTZSMDBSanFFWVdtOVRBZGFZS3ZfYlgtMVdnblJLTmRscmZLYmc4V0I3eGhTejR3Z1NyOERiVE1Xa25UOHBJNW5pQkk2NF94dUVKaFhoc2VMSV9LZUxfbjk5VDVOak8ycFZ0VThERkI0aWpNTFFuU2kzUklIS2p0T0laX0xvVDAtZWVyaV9NbGk2R3NsNNIBxgFBVV95cUxNYVlyS3hGT1UwUlZwOUdTeWdDNkRnVS1SVGliNUNaRFptRTh1Vm9OX1FCbU9BYnlod25XVmVkVjNfMllyUDA5S3ROZVczRU1DODhsdGs2emFBN0xiM0lISEc2TnJfQkVZNnNpX2dpWjllZ1hGZVlQeC0wLW9RTHlJdGptc29kcndtdDQwcWkyY2R1RHo3ckNaOWhpb3IyT19IVG11VWxGTlptMk56ZTZ2STgtVDdZOHdWVWRlRmRTdHc1bmk2Y0E?oc=5",
-      "source": "Patch",
-      "date": "15/12",
       "region": "global",
       "sector_id": "tourism_hospitality",
       "sector_name": "Du lịch, Khách sạn & F&B",
@@ -5291,6 +5284,22 @@
       "neg_hits": []
     },
     {
+      "title": "🍽️ Multiple Fishers Restaurant Jobs, $40K–$75K+ Hiring Now",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNclNFR2djWUN1cUFVRm5LYmFLQ2NpdERaaFhtcWhzeFRQbzNDZUhFQWpuUW85N3dWNEpLdWV2aS0tcjdfcTc1R21PY01MdXZQbV9MQS0wOUNJY1NxVlI2V3R1WlY5c2xtQ2VXRDB1YU51MXA5VVI5dmNiZWdzNWNrUFhBZHRReHlMLVhRX1NkT2VnZmRUODBiQVF4aWNrd2dhMVdMeU9oS2tZRnhENTliYWUtalNiSDcyTnNRNFVhWGIxUQ?oc=5",
+      "source": "NewsBreak: Local News & Alerts",
+      "date": "24/11",
+      "region": "global",
+      "sector_id": "tourism_hospitality",
+      "sector_name": "Du lịch, Khách sạn & F&B",
+      "sentiment": "positive",
+      "score": 62.5,
+      "snippet": "",
+      "pos_hits": [
+        "hiring"
+      ],
+      "neg_hits": []
+    },
+    {
       "title": "Henry County restaurant to hire 200 staff ahead of February opening",
       "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQdFlHSFRRT2ZaeTNBRzFBa0g1bFB4clZwTmZscmczTmxWdDV4dEVhVTBKLTBBbDhxR0RiTWhZMWhHTU1pOHpQSFNWa19BYllDQnh6WGRIWGJUN01lTnJKS3BDS3NERy1WR0M0RFAtQmpFLUR0YmdJUHlxUHIyQU54bkV3WmlDY2U4M1c3b0JBTUdzOVZBTnlDd3BrS05rUHk4UDVsZ3F1THo5TGxNUWk5Z2dzcFF2QzFzMUNQUl9STUxxWE5jUWttNUZ4Z1dydlRZ0gHkAUFVX3lxTE1BYnBNVFlmV1VhdGxUSkxNTEhBTUxVMEdDamlnS1ExaThpenpDZVBjMUtYUmx6WEhmXzRZTzQwcmY1b2FiMFExZXVtNVlLd29sdTYtNEpoUjBWN1FWeFNDaDVCbjJwbVZOSGd0UUIzbnJJeEJjUllYVFdIUTk0SXotczJ6bGZjN1lPZ28yaGRPUXdRckVyaTR6U0pQVGhFRUxVNUVVUmpYRGNZN3dzZl81czU3VEhpVG96RXUwSWtQVjF6cU91d0FZZi12eXBwelRvb1l5Z2RLYkszRElFamlEdkU4Mg?oc=5",
       "source": "WSB-TV",
@@ -5310,7 +5319,7 @@
       "title": "Airlines bet on the rich like never before to fuel profits for years to come",
       "url": "https://www.cnbc.com/2026/12/18/airlines-premium-seats-coach-cabins.html",
       "source": "CNBC Top News",
-      "date": "18/12",
+      "date": "20/12",
       "region": "global",
       "sector_id": "tourism_hospitality",
       "sector_name": "Du lịch, Khách sạn & F&B",
@@ -5335,10 +5344,10 @@
       "neg_hits": []
     },
     {
-      "title": "Streetsboro site is latest to close for shrinking Ruby Tuesday chain",
-      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9WNTNMU2U4Z19OQm9OU0I0VlF5cmVMbmsyMGVFWnVDMTRzcU12WHJqSkdxUjhQNy1YNGRCZUQxMzhVVXFkZThEVkRXUi1DWmYzQ0lwOGNQZURDbXBrbTd3YVIyczJYeHVCSDB2X2NxUDVZRFNLS3NyZjEzOHViQQ?oc=5",
-      "source": "Lexington Herald Leader",
-      "date": "16/12",
+      "title": "US Leisure Jobs Set for First Non-Recession Drop Since 1940s",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOMkpaR0JsWEk5RU9BeUNYTnpJRGp5aURVN0djeXVTSm8yMlZxTXUzbzdxZ2hMVFJ4azNZZHJZV05hNE1PZ0p6ZS1ONzVKNXd4ZEhkSEEwemVUaXFmNXFQR0w4OWpUQ0R5V1JTRGlsNjhfbkdUeDFHYlFxaThyRURkWU1wTFRZTGJZbHhFQXI1NWtNcV9JUkRrbk1ucE1DZmNmRXlOR3NUZUMwVmVqY1pBRg?oc=5",
+      "source": "Bloomberg",
+      "date": "04/12",
       "region": "global",
       "sector_id": "tourism_hospitality",
       "sector_name": "Du lịch, Khách sạn & F&B",
@@ -5363,60 +5372,63 @@
       "neg_hits": []
     },
     {
-      "title": "🍽️ Multiple Philly Food & Hospitality Jobs With Hourly Pay",
-      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPTmUwOExwREFLaTVNUVJMd3Njb29vTjVnSE15d0dmWnNqU1E0OXlUdncybU56X3pWVW4tWFNBaVBrYkttTWFiWkV3c21vbDJWM1ZjeE0wb0lDX3ByZVktb1FtLVdCYXBLUldhdkxsNjlYeGYwVlJCVUpROVZVSFZTSjlsLWx0cXVseEMxWHhuUU1OWFN2YjE5LUVoVGdIVy1mcHdDTVdjbkxmWUtPaVY3NWNmZnZaZ2dnSGxiTURLd244TE1PdEZwZm1nYw?oc=5",
+      "title": "This $2 billion luxury resort promises 17,000 jobs in Puerto Rico's southwest. Why are residents divided?",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNd1NZd0N0aEhDbU8zZkdiWVZ5N1o5cVFkd3ZwQVhWOV9EQTEtUk5DbEVfZWlRV0lYV1BNcHBsdDV0Umx4Z3FsdEdYZ2lOamZnbzJ4aHluMzlRd1VtRVpCdXoyTWhCOXAxWEh0ZEV3ODlsRDBZd3czcVRvMVJEUWZYdW9sZkhmc0M2MDdJNHhDMzl2Z3BRX0phR3RwMzdaTUI0cm9Helk1N0V0bFZUbk9RUmdPLV91MjFncjQyR29kZHhLQ09R?oc=5",
+      "source": "CNN",
+      "date": "21/12",
+      "region": "global",
+      "sector_id": "tourism_hospitality",
+      "sector_name": "Du lịch, Khách sạn & F&B",
+      "sentiment": "neutral",
+      "score": 0.0,
+      "snippet": "",
+      "pos_hits": [],
+      "neg_hits": []
+    },
+    {
+      "title": "Panticosa to provide 36 homes for tourism workers",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBwbG9ZU19nbHhmNmtuLVJPVzA0Rmw1enBMQUg3blV3eTR1WnZVQVRGNTc4a1d1YXZ2aEhDNkw2Y19CYXprMHBxN0pJbzVlSjNqNkVnVDVNM0dlQXdlOXlqUVJTX2ZYWmJCeXFn?oc=5",
+      "source": "International Business Times",
+      "date": "20/12",
+      "region": "global",
+      "sector_id": "tourism_hospitality",
+      "sector_name": "Du lịch, Khách sạn & F&B",
+      "sentiment": "neutral",
+      "score": 0.0,
+      "snippet": "",
+      "pos_hits": [],
+      "neg_hits": []
+    },
+    {
+      "title": "🍽️ Miami hospitality jobs with multiple roles paying up to $100K",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOMDQ1cjFHczYwRkVDUFBoZDJzVzNqOEQwWkRKbE90cjBrVHZwX25ZOWNPVjJOeThoeHJtSVM5MmhyN3JNTWgxb2dLT2Q5Ml80MXpSbVRjUk9veExlMnZmbC1IOVZsWmdGMFNuVS05NXRyc1BCaEd1Vy1uM1BrYWdVYUtJeFNxSGc3LVRibFNfS0FROHdrTVRkTnloQVRsbnBRenRkZlA5UF9NVUxabzNvcmpybTFqdER3TWdGaHgySWhkUFpoRXFya18zYw?oc=5",
       "source": "NewsBreak: Local News & Alerts",
+      "date": "20/12",
+      "region": "global",
+      "sector_id": "tourism_hospitality",
+      "sector_name": "Du lịch, Khách sạn & F&B",
+      "sentiment": "neutral",
+      "score": 0.0,
+      "snippet": "",
+      "pos_hits": [],
+      "neg_hits": []
+    },
+    {
+      "title": "Môi giới bất động sản nghỉ tết sớm",
+      "url": "https://thanhnien.vn/moi-gioi-bat-dong-san-nghi-tet-som-185261218182009054.htm",
+      "source": "Thanh Niên Kinh tế",
       "date": "19/12",
-      "region": "global",
-      "sector_id": "tourism_hospitality",
-      "sector_name": "Du lịch, Khách sạn & F&B",
-      "sentiment": "neutral",
-      "score": 0.0,
-      "snippet": "",
+      "region": "vn",
+      "sector_id": "real_estate_construction",
+      "sector_name": "Bất động sản & Xây dựng",
+      "sentiment": "negative",
+      "score": -65.5,
+      "snippet": "Nhiều doanh nghiệp môi giới từ giữa năm đã cắt giảm nhân sự, ít thì 7 - 10%, những doanh nghiệp cắt giảm đến 70%, thậm chí cắt giảm hết nhân viên sale.",
       "pos_hits": [],
-      "neg_hits": []
-    },
-    {
-      "title": "Smash Masters Tavern & Grill | 7 charged after investigation into activity at Zebulon restaurant",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPZHE1aF9TMVhaZGtVOERMSGpyX1RFUUdicTBhdVNtWWRxei1weXFoZkFSSHZic0x4NG1ZdHVuZmFGWkZIOS1jTFVNNlhubU5kSFVBOG4tTEpYbWZXMVVQN2hkU0dhZmdNTnpsMkFqZkEtQnFLR1FUb01TckgwOERJdFpycjNuTlAwQ2lsNmJEWTNRT2VTSUZTMFZrdDVDV2w3bzhYTnh2aEl0MFZPQkQzTtIBtgFBVV95cUxPRlg2UG9RRmZWUTkwQTlmYU10MHJyd3g3dHlUTl9JRnQ2V1Z0R2h0VnNTTm9lczVqYjFuSFBCVjhTOHA1SV9iTXBoZlhNTWwtaEJjUlUxb1FyM0l0bk9vVDNhZVZFY0Q4VnFQbURpWjhwQmVJamFJd05Ral9lMFVWc2N3My1YeExxOEh2bUxZc3hrczA4SmhCNHBfMWVqTWFmNDZYaDRPZWQ4UDBRbjdER1NuQno0UQ?oc=5",
-      "source": "ABC11 News",
-      "date": "19/12",
-      "region": "global",
-      "sector_id": "tourism_hospitality",
-      "sector_name": "Du lịch, Khách sạn & F&B",
-      "sentiment": "neutral",
-      "score": 0.0,
-      "snippet": "",
-      "pos_hits": [],
-      "neg_hits": []
-    },
-    {
-      "title": "The Venetian meets 2026 goals, triggers $1,300 appreciation payments for eligible staff",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNUE82aGNfQk00V29qNFhGNm5QbEY0aUxkbUFJNTM0dnpfRXNWNnZxaXFWX0JTNHU4UnVzcGw0dDR3U0NVSjRZeUpkbUVlRWlpYVZVV1Q1blZISHhLMEZlZmczd0pYWW9EN09kV2hhZnFJWUF1YmtVeE5aQWwwUGZ4bmxXMUMtMks3YktPVEg5ZzdLd2dHei1xbUNlWFViVzBBRUUwQi03bDJSWlVvbG9ORHVFUUJvUQ?oc=5",
-      "source": "KSNV",
-      "date": "18/12",
-      "region": "global",
-      "sector_id": "tourism_hospitality",
-      "sector_name": "Du lịch, Khách sạn & F&B",
-      "sentiment": "neutral",
-      "score": 0.0,
-      "snippet": "",
-      "pos_hits": [],
-      "neg_hits": []
-    },
-    {
-      "title": "The Big Give Brings Holiday Cheer to Restaurant Workers",
-      "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPM0liZUZfTV9Gd2lON2lEaTlCbUVFUXJINXhIeUdvY1ZONXdTZ2k3Y3ZSYko2ekpJbDlHRjF5MDB5eXBab0JQMzFqVy1QSFNRUXFoLXZRLWo5Y014QUxwcUlFaW5lR25HNkdralQwLVhZU0hDV2ttc2w2NTY4Y0hPYUh0Z2VwZFRILVU0SmUtRlZ4TDFPWG5aTTM5cDZLb0pDR3lob0J6bHo4QmlZeXZUQXpCdnFqUXpNaDlELUtqdnRWZzBLeVM1dFV3bGNOT01ReFBIeUNaa1puTlkyR2Vodzl0b1I?oc=5",
-      "source": "Florida Weekly",
-      "date": "18/12",
-      "region": "global",
-      "sector_id": "tourism_hospitality",
-      "sector_name": "Du lịch, Khách sạn & F&B",
-      "sentiment": "neutral",
-      "score": 0.0,
-      "snippet": "",
-      "pos_hits": [],
-      "neg_hits": []
+      "neg_hits": [
+        "cắt giảm nhân sự",
+        "cắt giảm"
+      ]
     },
     {
       "title": "Hiến kế phát triển TP.HCM: Xây dựng bộ chỉ báo giá trị tăng trưởng, cụ thể hóa tư duy đo lường hiệu quả",
@@ -5465,6 +5477,22 @@
       "pos_hits": [
         "cơ hội việc làm",
         "mở rộng"
+      ],
+      "neg_hits": []
+    },
+    {
+      "title": "Nhu cầu tuyển dụng ngành Xây dựng tăng gần 88%, lương khởi điểm cao",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPR0V2UVkzcHpOR01FTl9sOTlXdFJMWkpXUS1Pc3padXQwT3B4aWFTRTZKU3BBTG1JZXdCb3lyVTlPYTNuZWwxdDBRNnJmdVJmdTRHd3ZyUXk0d1BIR1E5MENNaVM2NlpWRlNDX2E4MndqLXU0ZnpHSGFBSjlnYnlzY0JpZURwVnVfd0ctZXM4clBsYU9OTWw0blFRVHpEeWlKNUhLNDIteVd3bGVDN0N3ZUt1cUtjeklxLWFTemROR1Rkbl9NcEE?oc=5",
+      "source": "Báo Dân trí",
+      "date": "21/12",
+      "region": "vn",
+      "sector_id": "real_estate_construction",
+      "sector_name": "Bất động sản & Xây dựng",
+      "sentiment": "positive",
+      "score": 67.6,
+      "snippet": "",
+      "pos_hits": [
+        "nhu cầu tuyển dụng"
       ],
       "neg_hits": []
     },
@@ -5534,8 +5562,8 @@
     },
     {
       "title": "Xây dựng vị trí việc làm: Nhu cầu nhân lực tính toán đang cao hơn số người hiện có",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQVHFrY3REcHZRemg2YTNRSVppcG5LQmQwTXRoZVN1ZGV4N3JsaGE1X2pERUxrUU9oampSSDJPNkNWbUhqOWgtOUFvSEVtT1d0ZXdaVl9CUWFDczZ5dC04RFB5bXUwdWtoN2M1ME50akowTEZ2d25QQl9WSEVHQnNFRjRYek1jMlY3UEdkWGlVT1ppUUhTb1lob1l2aWJoV3FJTE9nRFRIM2ZHbERoU3JmN3VtR3dvMTU4?oc=5",
-      "source": "Cổng thông tin đài tiếng nói Việt Nam",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQU3ZNUFlkek84S0tvN3h6Y3J2SlUwN0xLaENHSHdTTEtCeDIybWNGZU9hc0ZSSnFoNlMyRFdhaDlEMUw4b3FaWE5aNWdrdTc3dFhodFp6ZXQtYmRra0cxbjRPeTlWM0U0X3cyYWxBeU9zT0NHU1ZTR0E2YlBhWUU0NE5Jb0d2ekFvdXMyRHg0cWZUaHNQSDVJd1c3NC1UQ29TVzc3NlI1amh4amtkQkpsb2JfSzNxUFV0cURmWm40cw?oc=5",
+      "source": "VOV.VN",
       "date": "12/12",
       "region": "vn",
       "sector_id": "real_estate_construction",
@@ -5680,34 +5708,6 @@
       ]
     },
     {
-      "title": "'Ông chủ' Zara chi 280 triệu euro mua bất động sản cao cấp tại Đức",
-      "url": "https://tuoitre.vn/ong-chu-zara-chi-280-trieu-euro-mua-bat-dong-san-cao-cap-tai-duc-100261219190316113.htm",
-      "source": "Tuổi Trẻ Kinh doanh",
-      "date": "",
-      "region": "vn",
-      "sector_id": "real_estate_construction",
-      "sector_name": "Bất động sản & Xây dựng",
-      "sentiment": "neutral",
-      "score": 20.8,
-      "snippet": "Không chỉ tỉ phú Amancio Ortega, con gái của ông - Sandra Ortega Mera, người được coi là phụ nữ giàu nhất Tây Ban Nha, cũng đang mở rộng hoạt động đầu tư bất động sản tại Đức.",
-      "pos_hits": [],
-      "neg_hits": []
-    },
-    {
-      "title": "Sếp BĐS Nhật Nam: 'Bị cáo mà nhẫn tâm lừa cả mẹ thì không phải con người'",
-      "url": "https://vnexpress.net/sep-bds-nhat-nam-bi-cao-ma-nhan-tam-lua-ca-me-thi-khong-phai-con-nguoi-5157563.html",
-      "source": "VnExpress Mới nhất",
-      "date": "19/12",
-      "region": "vn",
-      "sector_id": "real_estate_construction",
-      "sector_name": "Bất động sản & Xây dựng",
-      "sentiment": "neutral",
-      "score": 0.0,
-      "snippet": "Để dẫn chứng không hề có ý lừa đảo, phó tổng giám đốc công ty Nhật Nam tại phiên tòa nói mẹ mình cũng đầu tư 10 tỷ đồng, \"nếu nhẫn tâm lừa cả mẹ thì bị cáo không phải con người\".",
-      "pos_hits": [],
-      "neg_hits": []
-    },
-    {
       "title": "News | Columbus unemployment falls to 3% as construction hiring surges",
       "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQRTVqc1otZ1N1WmpDRjBYRXV1akxZMUwtRnUxdldrTXRzVFF6Nm13VzhZdTNoT0pKVkFjbDJWZlRvMExYTF9qWENMeXZQWmx3ZTJ1VUhPUHRTSzE1cVdaVEUwTjJxTVFFZ3U0Sl9RSExvcmRFb3kwTWxHUkVZUU5Kaks2SUFDS05WdHMzYnBBcmlZTDBBci1DbW9fLVpHajVCTFNPcmVB?oc=5",
       "source": "CoStar",
@@ -5741,26 +5741,10 @@
       "neg_hits": []
     },
     {
-      "title": "Fabricators Supply expanding in West Point, creating 18 new jobs",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQS0RaSFhJdDJEdWVlSU10enpGQ3pFNW9GV1VXNC1rWUU3RzNCTnJiWTE3S0JtMllDR3IyYk1BUkdEOEZOTzJwcjZYbkRBelZOSmI1QzlSZ2tCdkNPaFdUYnpZcDJtbk1RZjVnSEVVLUFkRlVvZ2tvaUJfcU5rY3hHdXZpSE16Tm0zMjdoZVJ1UVFqcHRJb2gyelBaUzFHZTNQdWZaQjdn?oc=5",
-      "source": "Magnolia Tribune",
-      "date": "18/12",
-      "region": "global",
-      "sector_id": "real_estate_construction",
-      "sector_name": "Bất động sản & Xây dựng",
-      "sentiment": "positive",
-      "score": 62.5,
-      "snippet": "",
-      "pos_hits": [
-        "new jobs"
-      ],
-      "neg_hits": []
-    },
-    {
-      "title": "🚧 Columbia, SC construction hiring now for several skilled roles",
-      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNWnlkQUNlMEIxSnh0RnBJT3hDc2ROSE9CLW5IM2RVX01FWkFVWUVNUzhRZEh6WmZZNTIyQTg5QXBxa0h0VVJZZmNQSXNEbjRZSnp3SkxmdDhUSGVFeGVaSVFNTW9hd2JTLVV6VDVZdW5qbkhjTUdZdWttLVpnWW9tekc3WFhLWmtmSEZIbWVjVzF6S0oxTlY0U25XbHNmdVU0VGs0Ri1BOTNoX2JIM0hXZHl5LW44UjdrbnpsT05nSW95S1hJZmVlZ0REWnA1Z293?oc=5",
-      "source": "NewsBreak: Local News & Alerts",
-      "date": "18/12",
+      "title": "Hiring goals should've been in place before Lancaster city data center construction began [editorial]",
+      "url": "https://news.google.com/rss/articles/CBMioAJBVV95cUxQRjkzZS0zT1Zra2ZWbEFfMDdvbXNDdFZ5ek5FbTR4MTAyVlFmZWNGbXI0X2phaUg5aVFKcmVvaE9rYlZmVU5kVVdlZjFmSWM1a1gxdkh1RjJHUk81OUxyY0RqaDhnN1pwSDhKT3VoTy1GZjZKT2hMWUdFT2l3S0FpcXEyS2hXSGQzRW1nRWdtNmZuNlRkXzNOdjhicjdvT1JKQnRReWZfcGVhbFVzVTRkblpEN3MwaFgwZ3lmemNxQ3I3YkdPdUZVOVh4UzFMaUltdENYR3BMY0NycnhGS0dnUG96MWlMNkJ4cmd2MUoweGxTQXRkVzR1YjBLU21WUW83VkZmVnl4NlNsc0liZXlmU0dYRDRKRHB1SUdkbFpxUTk?oc=5",
+      "source": "LancasterOnline",
+      "date": "19/12",
       "region": "global",
       "sector_id": "real_estate_construction",
       "sector_name": "Bất động sản & Xây dựng",
@@ -5897,6 +5881,48 @@
       "neg_hits": []
     },
     {
+      "title": "Waterbury Scaffolding Collapse Leaves 5 Construction Workers Hospitalized, 1 Critical: Cops",
+      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOVng0aEJtQVJ6b3NaVE9JeUE1VFh0dnQ1Vi1fS1Q2MEZrUTdBRUJ2V2puYTJWU2VFUVZOZUVobzBLeFlfQmhKdGcxUEZ4ek10M3ZFNkRteUVvcDgzYjdYb0U2Q3V3TWJpdHpZME93TDRTX2hHSDZrTUZ5SUc3WjA5Q00ybFhvdm9hbjlaRGR5RllKM0ZwMURyMVVoUERqdWtvc0h0NU9qdkdqTnFVbEdyMDVDRzhmWkNaMnVrWWl0SGlGSk9ZM3djdDVnY1h5Mk1kaEpQX0JrNlpyQWdRaWtVRXp3?oc=5",
+      "source": "NewsBreak: Local News & Alerts",
+      "date": "21/12",
+      "region": "global",
+      "sector_id": "real_estate_construction",
+      "sector_name": "Bất động sản & Xây dựng",
+      "sentiment": "neutral",
+      "score": 0.0,
+      "snippet": "",
+      "pos_hits": [],
+      "neg_hits": []
+    },
+    {
+      "title": "6 construction workers injured after scaffolding collapse in Waterbury",
+      "url": "https://news.google.com/rss/articles/CBMijwJBVV95cUxNN2FuMEZ6SHM3SDUzdTVFM1NQaEwwTWI0WUZlWThvaEJiSEN0N0Z1RnBETndCNGdRbjd4S0hTSjNXeUI3V2kyYjNzMkVGcWFyckZDSlJsV1BLTDRoOWUwTldUa1BYN2NBdE9paGQ4S3dBNXBHbFpKRGQzLUVnWWRBLWU2dk9NR3ZNRVZvTk5rVlE4NHU3bW1ySlI5UGx0M2hQMF9CRjRGWGh5ZjJnUnZGN2cyTUV6dkcycnd4M01PN1Y1bDVqMGVEOENNTHA1dlJ5eW9zRDV3cm54VHFXYlkwOFN3SnBqalRIMFBTUEdZVWVkLVVzQXlON0ZtWmpGMHkzQWROT3dXNjA4VWhOblJz?oc=5",
+      "source": "fox61.com",
+      "date": "20/12",
+      "region": "global",
+      "sector_id": "real_estate_construction",
+      "sector_name": "Bất động sản & Xây dựng",
+      "sentiment": "neutral",
+      "score": 0.0,
+      "snippet": "",
+      "pos_hits": [],
+      "neg_hits": []
+    },
+    {
+      "title": "Construction workers injured after collapse at site in Waterbury",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQZ1plVnVwc0NKTGl6RUZPeGhlRXJYMDNhSjRhREMydi1nVmFadldOS2owbm8wWENBclM5ZnVMSndoS3gxQV9UUHFMOE82LWZNVkhOd0x4Wk5mNndJQzRTWlBBTHR1dGs1Y3dTQTVfcE9veUJUN3M2RDF6MEI2Q1pmNGVGblM3VHROMmNYTjdFa2FxdncyenZpRE1Oa29OOUF2VC1TRGx2djJ1cGR6ZTdWZEpDY9IBuAFBVV95cUxPU1pDWVFmajdINWFsNS0xR1lpZnFMeVJ0c0ZUX1FEUmxyRGdEcjZYT1YzU2ZqNXl3LUFIYWJ0YVo5MXRMSWJnYUpVM1BLWS1KV2xvTHV1RTB2enF0ZjNaM2RFNGdJbldHQ2FjS29OamZ5el8zRE1mQk91OFBtT3AyVVp4dWEtckVjQkNDY3ZMY3pacGo5LUYzQzVzUjNXR3N6aGhPUkhLNktIZk12OU5oVXNqamxpcUxS?oc=5",
+      "source": "WTNH.com",
+      "date": "20/12",
+      "region": "global",
+      "sector_id": "real_estate_construction",
+      "sector_name": "Bất động sản & Xây dựng",
+      "sentiment": "neutral",
+      "score": 0.0,
+      "snippet": "",
+      "pos_hits": [],
+      "neg_hits": []
+    },
+    {
       "title": "Make Macy Do It: Structural Fitter Jobs at Cogbill Construction in Southeast Texas",
       "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOeGc2TzMtSlQ0eThkaG5sYnVEVndXSEJ0MFhPTEpLbC04QnZmTGxaUTNrdkZRbmVNaTFGNThlVkc0MUFYRnA2azBWbEVvUXg4V2dMOXB2YkdKRnNveVhyWjhiVEQ2WkJwMFBRcEczalhDZl9VZDNDbjh3cHJzT21CNVFRT3lPakxua3dXempGY0E4ZkVCcnVRR2V4TzQ5YWdKMmVBY2UzeGRtSDBySVBJaGU4QVhUdllrcXdSbjAyWlI?oc=5",
       "source": "KFDM",
@@ -5914,20 +5940,6 @@
       "title": "U.S. farms rely on complex machines, but there aren’t enough workers who know how to fix them",
       "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNd1hLZGNvUWlRMmxrUlp5eXd6WFdBWUE4Tjc3Sjd0WHlzV2NZZUN3U2ZDbEYtMmFTTlZwcHlOZTFubTh0Q2lDSnFWUmxsLTJPRGpEWFVSOGRYQzVmcEhiMm9NN1kzTE8tdWZ1VmV5OW45em8ycjVpa0JhemVXMEZXVDVOZkcxNWNzZlpaYXI3YXV1QWtOY2JYNXA4Vkp2UEk2dDZMSjl2Z25WUQ?oc=5",
       "source": "Marketplace.org",
-      "date": "18/12",
-      "region": "global",
-      "sector_id": "real_estate_construction",
-      "sector_name": "Bất động sản & Xây dựng",
-      "sentiment": "neutral",
-      "score": 0.0,
-      "snippet": "",
-      "pos_hits": [],
-      "neg_hits": []
-    },
-    {
-      "title": "Multifamily starts ticked up YOY in November",
-      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQeUVyaEF4dlVEVzRPcFBZS2hIOGU3dVl6YkhrMDVkelFib0lwOVkwdzExdlFRZ2l2RmtlR2lGNXhrVjdQZlY1NXNaZk5BVHhWWGdMRnpIbkhwQzFzQUJpRkhaV0d3WDU1dnV2aDNsUVFOeVdsVVVweHNEMXhQZXNqSGkyWmRyUXlBNmo4?oc=5",
-      "source": "Multifamily Dive",
       "date": "18/12",
       "region": "global",
       "sector_id": "real_estate_construction",
@@ -5967,20 +5979,6 @@
       "neg_hits": []
     },
     {
-      "title": "Homes for Iowa develops skilled workers plus provides affordable homes",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNVlg3X2c2STBZaUd1bWZMQVNZeTdzWVFReVVYZnNFdVRXdnFLdG1wQ2xFVXFvZ29xYUduRE9XUHE0SnFaTl9sLXY1YmlZcEVJcTVadENsektIWFJrek9fVDFLT0pkY3hFeFlESnM5dDBHc3k5QWhBRzNCMHlOakN3a213aXNpSUh1S20wd0gwOGdPcFVyVmdVVTY5SngwR3F5QlpBXw?oc=5",
-      "source": "Business Record",
-      "date": "18/12",
-      "region": "global",
-      "sector_id": "real_estate_construction",
-      "sector_name": "Bất động sản & Xây dựng",
-      "sentiment": "neutral",
-      "score": 0.0,
-      "snippet": "",
-      "pos_hits": [],
-      "neg_hits": []
-    },
-    {
       "title": "Đại học Quốc gia TP.HCM chuyển đổi cách tuyển sinh và tổ chức đào tạo đại học",
       "url": "https://tuoitre.vn/dai-hoc-quoc-gia-tphcm-chuyen-doi-cach-tuyen-sinh-va-to-chuc-dao-tao-dai-hoc-100261218102808408.htm",
       "source": "Tuổi Trẻ Giáo dục",
@@ -6002,6 +6000,24 @@
       ]
     },
     {
+      "title": "Đại học và doanh nghiệp cần hợp tác thực chất để đào tạo nhân lực",
+      "url": "https://tuoitre.vn/dai-hoc-va-doanh-nghiep-can-hop-tac-thuc-chat-de-dao-tao-nhan-luc-100261218175747645.htm",
+      "source": "Tuổi Trẻ Giáo dục",
+      "date": "",
+      "region": "vn",
+      "sector_id": "education_training",
+      "sector_name": "Giáo dục & Đào tạo",
+      "sentiment": "positive",
+      "score": 70.6,
+      "snippet": "Nếu chỉ thông báo tuyển dụng, nhận hồ sơ rồi phỏng vấn vài câu thì rất khó tìm được những ứng viên thực sự phù hợp”, ông Trí chia sẻ.",
+      "pos_hits": [
+        "tuyển dụng",
+        "đào tạo",
+        "tuyển"
+      ],
+      "neg_hits": []
+    },
+    {
       "title": "100% chương trình đại học ngành kỹ thuật, công nghệ phải có thực hành tại doanh nghiệp",
       "url": "https://tuoitre.vn/100-chuong-trinh-dai-hoc-nganh-ky-thuat-cong-nghe-phai-co-thuc-hanh-tai-doanh-nghiep-100261218180636363.htm",
       "source": "Tuổi Trẻ Giáo dục",
@@ -6019,27 +6035,6 @@
         "tuyển"
       ],
       "neg_hits": []
-    },
-    {
-      "title": "'Né' đặt hàng đào tạo sinh viên sư phạm vì ngại cam kết việc làm",
-      "url": "https://vnexpress.net/nhieu-tinh-thanh-ne-dat-hang-dao-tao-su-pham-vi-khong-cam-ket-duoc-viec-lam-5157847.html",
-      "source": "VnExpress Giáo dục",
-      "date": "19/12",
-      "region": "vn",
-      "sector_id": "education_training",
-      "sector_name": "Giáo dục & Đào tạo",
-      "sentiment": "positive",
-      "score": 58.1,
-      "snippet": "Bộ cho biết phương thức giao nhiệm vụ, đặt hàng là cơ chế cốt lõi để gắn đào tạo với nhu cầu tuyển dụng.",
-      "pos_hits": [
-        "nhu cầu tuyển dụng",
-        "thiếu giáo viên",
-        "tuyển dụng",
-        "đào tạo"
-      ],
-      "neg_hits": [
-        "tinh giản biên chế"
-      ]
     },
     {
       "title": "1.808 sinh viên sư phạm phải bồi hoàn hơn 80 tỉ đồng, chỉ mới thu hồi được 34%",
@@ -6064,31 +6059,29 @@
       ]
     },
     {
-      "title": "Ông Dương Anh Đức: Các trường đại học, cao đẳng cần chăm lo Tết chu đáo cho giảng viên, sinh viên",
-      "url": "https://tuoitre.vn/ong-duong-anh-duc-cac-truong-dai-hoc-cao-dang-can-cham-lo-tet-chu-dao-cho-giang-vien-sinh-vien-10026121618024648.htm",
-      "source": "Tuổi Trẻ Giáo dục",
+      "title": "Loạt đại học liên tục cảnh báo bị giả mạo văn bản, con dấu, chữ ký lãnh đạo",
+      "url": "https://tuoitre.vn/loat-dai-hoc-lien-tuc-canh-bao-bi-gia-mao-van-ban-con-dau-chu-ky-lanh-dao-100261221081729374.htm",
+      "source": "Tuổi Trẻ Mới nhất",
       "date": "",
       "region": "vn",
       "sector_id": "education_training",
       "sector_name": "Giáo dục & Đào tạo",
       "sentiment": "positive",
-      "score": 47.5,
-      "snippet": "Bí thư Đảng ủy các trường đại học, cao đẳng TP.HCM Dương Anh Đức lưu ý các trường đại học, cao đẳng TP.HCM cần quan tâm điều kiện làm việc của giảng viên, người lao động, chăm lo để sinh viên yên tâm học tập và đón Tết n…",
+      "score": 28.9,
+      "snippet": "Nhiều đại học liên tục cảnh báo tình trạng giả mạo văn bản, con dấu, chữ ký lãnh đạo để thông báo học bổng, tuyển dụng, dụ sinh viên và người tìm việc cung cấp thông tin cá nhân hoặc chuyển tiền.",
       "pos_hits": [
-        "nhân lực chất lượng cao",
-        "tiềm năng",
-        "đào tạo",
-        "mở rộng"
+        "tuyển dụng",
+        "tuyển"
       ],
       "neg_hits": [
-        "khó khăn"
+        "cảnh báo"
       ]
     },
     {
       "title": "Đào tạo nghề mở rộng cơ hội việc làm cho đồng bào dân tộc thiểu số",
       "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOSVJuQXVBMnNESWV1VHRlVzBRNWVjeVJiNWlBZl9VTXVFOER1S1BNbzcyV0dCZTNfcTZkcE45eVFydm9iYjlpM0NvN0U3TC1WWUNqVV9SR0tMeTNVV3BaRldmMHNydlQ0Wk5Vb0Jld3FPNlpISmItMm9NZk1vdjNlbm0wOElWSlJWalZvYUotX05uX1FUY0h6Z3h5eV9XWWtUanNEQzZ4cmdzQVU0X2c?oc=5",
       "source": "Vietnam+ (VietnamPlus)",
-      "date": "18/12",
+      "date": "08/12",
       "region": "vn",
       "sector_id": "education_training",
       "sector_name": "Giáo dục & Đào tạo",
@@ -6138,6 +6131,23 @@
       "neg_hits": []
     },
     {
+      "title": "Đề xuất ưu tiên kế hoạch tuyển dụng giáo viên ở môn học, địa bàn khó tuyển",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPWEo2cW80NWp5NE5WbTlnc0FlNWRtczluazNQT3dMOG81cGxIT09FNjBKa3hnWVpReGVqOE12WWRwc05RWUptM0h0eW8wSmQ3bTZRa3lSTkFESW1HSzJtR0tFTGVzYW1fbnNteDZKV0hJdllqcjFlNEpfOUszSUxHazBFQUpuSTFOanZFN0hlSkloNU91NERUcVZZU2FtRklTQ0huQWVnSFpWcVVzLS1XeGJjdw?oc=5",
+      "source": "Laodong.vn",
+      "date": "20/12",
+      "region": "vn",
+      "sector_id": "education_training",
+      "sector_name": "Giáo dục & Đào tạo",
+      "sentiment": "positive",
+      "score": 70.0,
+      "snippet": "",
+      "pos_hits": [
+        "tuyển dụng",
+        "tuyển"
+      ],
+      "neg_hits": []
+    },
+    {
       "title": "Bộ GD&ĐT đề xuất thay đổi cách đào tạo và tuyển dụng giáo viên",
       "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNdUQwQXZrOUZJZkpqUFUwS0VabmFhRXlSMDdlZFJXTHNueVV3LVp5RlBOWm1HT1QyNF9LcUhzOWw3SmRZMmdiRTRrYmtLTXpkdjBXRzhpZUJURkdURjJLWF9wMFRIUk1qN0MtWVZPR1F0YVhCQmlzbTJmWWFha2FSZVQwSHIzSjFFMGtiODJaeDUyZGxlTUNoVGl6WjJjZlY3Snc?oc=5",
       "source": "Tạp chí điện tử Nhân lực Nhân tài Việt",
@@ -6155,9 +6165,9 @@
       "neg_hits": []
     },
     {
-      "title": "HaUI ký kết hợp tác với Đại học Sư phạm Nghề nghiệp Quảng Tây (Trung Quốc): Gắn đào tạo với nhu cầu nhân lực xuyên biên giới",
-      "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPa21QdnExTzF3WXd1VWs1dTZXcXN3R1JaMXFOcjRjaEE3Z0V2ZUszYkRmZ0ZrM1JubzVpdW1veVVXYkc4YXpFa3MtclhEMXR0NHI2UV9Wc1V3OS1tSUJIbVBDSk01aU5KSGExV1FJdDdVV2EzUUtzWTBidzlfUFg4Tzd6YjlBdkh2alJtX21ZbzNaNUc0Q2RGTDgtelFVU1RJRGpidUlkZ3V4SjYyWFIwTGt1Q1Y3UjhXQVFCTjlUcFNIdzVURy1QaUZSMnVWVmNORHFMM0tqR2FGS3JGZVVxRk1NSQ?oc=5",
-      "source": "Đại học Công nghiệp Hà Nội",
+      "title": "Lào Cai tăng cường đào tạo nghề, tạo việc làm cho lao động nông thôn",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOcXpQX3FHc1FrODJMRGEyTEd4bGFoejlXUE1HVHNGckNDWERCbG1ldEZiVEgzX3FUWS1kVjhBeDUtRUhIU0lGRjB0YWJqLXZIbGk2WVlqYnJURGZqWVlNTU10STRyWnlTOUozYS1GUnNCdEh2OHRhVEpZUzZaSnBWSHNubG1MUk1TcXZhZXZqN2dsYUZhcXptZFc0WlNTQjY0WWZkOGtHU3E?oc=5",
+      "source": "Báo Tin tức và Dân tộc - TTXVN",
       "date": "17/12",
       "region": "vn",
       "sector_id": "education_training",
@@ -6166,7 +6176,7 @@
       "score": 70.0,
       "snippet": "",
       "pos_hits": [
-        "nhu cầu nhân lực",
+        "tạo việc làm",
         "đào tạo"
       ],
       "neg_hits": []
@@ -6185,6 +6195,22 @@
       "pos_hits": [
         "cơ hội việc làm",
         "mở rộng"
+      ],
+      "neg_hits": []
+    },
+    {
+      "title": "Giải bài toán thiếu giáo viên, nâng cao chất lượng đội ngũ nhà giáo",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNdlRMNXA3QTJwdHR3VU1ieWJ2LUFOTzE0eEx5NFg1VWlDZkpWT0o1SU5CcWtRUkNVRzVtRzJsNW45Wkc1NGZicm5RSV8xam9YREhCb0Q4TTJtRHhFOHlrZVRTWmtjbE1fVE9Vd0FRX3E3cHMxWk1tS2pmRDlBeURmY3QzQVFQT1k0RFNVbENUbHZIZ3MwcjZyams2OXRqZTJybkEtSQ?oc=5",
+      "source": "Báo Nhân Dân điện tử",
+      "date": "20/12",
+      "region": "vn",
+      "sector_id": "education_training",
+      "sector_name": "Giáo dục & Đào tạo",
+      "sentiment": "positive",
+      "score": 67.6,
+      "snippet": "",
+      "pos_hits": [
+        "thiếu giáo viên"
       ],
       "neg_hits": []
     },
@@ -6269,58 +6295,10 @@
       "neg_hits": []
     },
     {
-      "title": "Giải quyết dứt điểm tình trạng thiếu giáo viên mầm non, phổ thông trong năm 2026 - 2027",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQd3RnV3hjc2ZlaGJCanFFdEJ2cjZzLUg5VEVVNXVMZWJrYXpkeFRBSmRZVU5fcTBtSXVaNXFibTc4TTRMX0FDNGxfLXBWUDgxWGZmNlBFdjRhc2MtYUZLT3J2TTJSMDFDd0NBTWdEczZZTzlfVUVqdEJRRHA3ZTFpSWM5TEhzNUdvZHJocTFETDU3cFh0WEhNUWFBSHpRNEQxV0JmTUtCaTROdG12OFNlMnRLNA?oc=5",
-      "source": "Tạp chí Điện tử Luật sư Việt Nam",
-      "date": "15/12",
-      "region": "vn",
-      "sector_id": "education_training",
-      "sector_name": "Giáo dục & Đào tạo",
-      "sentiment": "positive",
-      "score": 67.6,
-      "snippet": "",
-      "pos_hits": [
-        "thiếu giáo viên"
-      ],
-      "neg_hits": []
-    },
-    {
-      "title": "Chủ động giải quyết bài toán thiếu giáo viên",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQeVZIZUNtOHlpVmxNWGxJUFRnYm9fT1pCdkRGRnhBT3BiX2praHhodEkzRkxhQUl4dDcxNXRBTEtZR1I1TnFsLXplNzdmaXQzeTlab3lpak5PN1cwSzZUMWpfTExsaW5VcERqUjlGRzNESzBJcFFwWV81RTRXUGZUNV9yTDQ0bnVXc2llS0JLdTY1ay0wUUYxNFdyNThCQ21LZ1E?oc=5",
-      "source": "dangcongsan.vn",
-      "date": "11/12",
-      "region": "vn",
-      "sector_id": "education_training",
-      "sector_name": "Giáo dục & Đào tạo",
-      "sentiment": "positive",
-      "score": 67.6,
-      "snippet": "",
-      "pos_hits": [
-        "thiếu giáo viên"
-      ],
-      "neg_hits": []
-    },
-    {
       "title": "New York Teacher Shortage: RISE Coalition Seeks $2B Plan",
       "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPanJGSFdaeXV6Yjg2VjYyWXNnZUNoaGE4TkxaSDJQMVdJcTZ0ZThSUmhPNTNXZVBMRVNReHU4UDE5S2FONkpid3h3ZDNnUEZYN3RkT0lRMFpCZ3lmWkplNFFNeFRDejJCQlM3Q3U1XzJaTkRtOXFaa1p1cDExa29jaDNGeEZPb1QzS2NXYzZZdlpZeFk3R2ZGbkZaTXFIaWtnY1JJOXcwNFh1ZWNObzl3VEtNLXRZUQ?oc=5",
       "source": "Hoodline",
       "date": "19/12",
-      "region": "global",
-      "sector_id": "education_training",
-      "sector_name": "Giáo dục & Đào tạo",
-      "sentiment": "positive",
-      "score": 67.6,
-      "snippet": "",
-      "pos_hits": [
-        "teacher shortage"
-      ],
-      "neg_hits": []
-    },
-    {
-      "title": "Local colleges address critical teacher shortage",
-      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOanZUbEZIaVByTDFJSFR3V0dfWmJCTTV0SXQxcU5SVjNDRjhXM05PVXJNcXV1OUZfd192SXdDQnRPS2FLeHg2andRLTlaSkgybGxNTklqWnpaM1VueUl4dldxX2NjSUJZU1NUQkZrVXhZaVlpc0ZZYjRWWmJHRlNOV2liTWFfZ9IBiwFBVV95cUxNX25ScHZCMnYtOUxMQzlHejh4c3ZoeGRyODRIMU9vSnpOcVhpdDdLY0NBZkQ5bkdMazN5TkxLRXZGWkhiOW1pbmtoN1lqMXpTa2FEZVR1YlYyekcza3ZDclQ4ZGNxMVNpaVFDYjFDQUpYQ1FqWllwZ2YzQ0V6b0JXRk9pTzVjTHItcjdN?oc=5",
-      "source": "28/22 News",
-      "date": "18/12",
       "region": "global",
       "sector_id": "education_training",
       "sector_name": "Giáo dục & Đào tạo",
@@ -6589,21 +6567,20 @@
       ]
     },
     {
-      "title": "\"Miếng bánh\" thị trường cà phê hòa tan hấp dẫn, doanh nghiệp đua rót vốn",
-      "url": "https://dantri.com.vn/kinh-doanh/mieng-banh-thi-truong-ca-phe-hoa-tan-hap-dan-doanh-nghiep-dua-rot-von-20261219213416302.htm",
-      "source": "Dân trí Trang chủ",
-      "date": "19/12",
-      "region": "vn",
-      "sector_id": "textile_agri",
-      "sector_name": "Dệt may, Da giày & Nông nghiệp",
-      "sentiment": "positive",
-      "score": 64.7,
-      "snippet": "(Dân trí) - Lần đầu vượt Brazil về lượng xuất khẩu cà phê hòa tan trong năm 2026, ngành cà phê Việt Nam đang thu hút làn sóng đầu tư khi doanh nghiệp mạnh tay xây nhà máy ngàn tỷ đồng.",
-      "pos_hits": [
-        "xây nhà máy",
-        "rót vốn"
-      ],
-      "neg_hits": []
+      "title": "Comstock Public Schools board approves teacher layoffs as parents question classroom changes",
+      "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQLWMzdl9td2pBRnJiZzJEcmhvSUEzRnNTRWU3SXJxZC1abUtjU19UNUZSaDdldkVjVnlPSGlKa1RLNVZMWVNKNk9Cd0w1dTZfZ251N084bS1qMk9sVzliYk9BcXJFZFNYR3IxR1I1Snc5cElkVmFTa0tRLVYzRHNJdERFa1pGWWdYYlFJTFlHYXNUSjhTdFBrbzBJX2M5dDZWbUd2VGdlOHhhWHdRNWJmT3hVMTBxakQ5c09yRTlJTVZnS2JRV2ZYVExwQ2daOTc4Zjlpd1dPRW5LcktHdVl2NU9fTGRMN2tEUFE?oc=5",
+      "source": "FOX 17 West Michigan News",
+      "date": "08/12",
+      "region": "global",
+      "sector_id": "education_training",
+      "sector_name": "Giáo dục & Đào tạo",
+      "sentiment": "negative",
+      "score": -64.7,
+      "snippet": "",
+      "pos_hits": [],
+      "neg_hits": [
+        "layoffs"
+      ]
     },
     {
       "title": "Bắc Ninh: Mở rộng cơ hội việc làm cho lao động dân tộc thiểu số tại Yên Thế",
@@ -6623,10 +6600,26 @@
       "neg_hits": []
     },
     {
+      "title": "Thiếu lao động nông nghiệp và yêu cầu đổi mới phương thức sản xuất",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxObG0wVVBjUTNaNzRKWU5OWnZrQlZ6UmJ1dlBXTU5qOW1BRlg5QnB0VThjSGE1c1BhSmJHUVRHZVQ4cklCamhDcEhJYjFlV2N1dE9xUWM3eC1SckpacWYtUDB1WEdkMDNFOFphcVYtY3NKa0RPd0lpeTY3M2JMUG9WUG1XOUFzV0kzanFYVzI5S0dwaFU?oc=5",
+      "source": "Vietnam.vn",
+      "date": "20/12",
+      "region": "vn",
+      "sector_id": "textile_agri",
+      "sector_name": "Dệt may, Da giày & Nông nghiệp",
+      "sentiment": "positive",
+      "score": 67.6,
+      "snippet": "",
+      "pos_hits": [
+        "thiếu lao động"
+      ],
+      "neg_hits": []
+    },
+    {
       "title": "Cà Mau: Ngành chế biến thủy sản có nhu cầu tuyển dụng hàng nghìn lao động",
       "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxObEJZOVlxUjd6LVpGWVp6NW5FVnRxamEzQ09pYnB3UVJMcXRlbVFrOGZTWlRiSkI0dnJKWGJDRXc5aWdyaHFwcGplN2YzMi15OUdpZWZYaG5CcFVXN2hkTlBHNkV3ajhtWFFaTGo4c3d1Y01hMTRLZGo1VUN6eWk3aGkzUm5sNVhseUk1NkRScTEyNWhlRnVjcFg0bExncnJvSUVVdGJMbjhoT3FxWXRQMVVfeTN1X25jVzRyWWpOcUlqci15Zk04MFd6VEEyZ0FqTUJiQVlyTlMzcWg5TUHSAawBQVVfeXFMT3NvLUlIemRQYVVtbHlzQ3lxTXA2R0I2bmF3eVJ5QTdSVTVKUEU2UnFNejVvTlBqRmhsZjg4TDIya0lKQW9MWnplWmVvd2dmTHdqN3MyMmpwYWhUb0lWQWlacklLZHRvazlBU0V3OEdZQ2RsTDlXRWpOVHlKYVd1bndFeDdndnE4RVpxa3dHaVdORXR6eHc3ay1BdTFveXR2dVl5UVEwME5tNXVURg?oc=5",
       "source": "Vasep",
-      "date": "06/12",
+      "date": "07/12",
       "region": "vn",
       "sector_id": "textile_agri",
       "sector_name": "Dệt may, Da giày & Nông nghiệp",
@@ -6671,6 +6664,22 @@
       "neg_hits": []
     },
     {
+      "title": "Thủy sản Nam Hà Tĩnh \"lột xác\", mở ra cơ hội việc làm mới cho nhiều lao động",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPd0t2eVNMZDVyOElsQkNHOGswaExEcmhNMm1jUmRFWXZZWldwdjRIM2ozcENPMlFjMGFGZWdZZVhGeFpRTVlXZEZKbVhiMGlVYkZ5b2VjOWxTQlhpUm1sQXRxUlZnRlk4YVJSa2VRbWQxNDBsS1VZR2wyemZJSExjUk1IbllxOEhQTGFiVGtVZkk0bVpWZmdIMDduMnZqRS1TTWlqZjhXcklfUQ?oc=5",
+      "source": "Cổng thông tin điện tử tỉnh Hà Tĩnh",
+      "date": "18/12",
+      "region": "vn",
+      "sector_id": "textile_agri",
+      "sector_name": "Dệt may, Da giày & Nông nghiệp",
+      "sentiment": "positive",
+      "score": 62.5,
+      "snippet": "",
+      "pos_hits": [
+        "cơ hội việc làm"
+      ],
+      "neg_hits": []
+    },
+    {
       "title": "Mù Cang Chải giải quyết việc làm mới cho 600 lao động",
       "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOb3o2czlNTnRYU1M3QVlVWW9mcGQyczdTWmNPOGRQb3UzR0JWLUdJN0NoSEwxVnhUVVh5WEplMElOaU8yRzF0a1lRMEhmUXhMbEl4aTdveVJVLUtDZHRkaTdBXzVTc0p6N2t6S1BNYVlRUW9NbWFXN0ZZMlRFTWZld0tR?oc=5",
       "source": "Vietnam.vn",
@@ -6699,22 +6708,6 @@
       "snippet": "",
       "pos_hits": [
         "tạo việc làm"
-      ],
-      "neg_hits": []
-    },
-    {
-      "title": "Tháo gỡ “nút thắt” nhân lực chất lượng cao để nông nghiệp bứt phá",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPRVViZk9YRDBQT25RYVVrS25hUHNvb0RjX3lGSkk2bFZ2WTZGUXJwR2JWUk5aWFVEM1UxRmVBcnBuMENQaXI0QWFYM3RnYUFFU0xEY2ROcGZNN3dyMkVNLTktSTdnSGs3dm9qZjJPQ0FJdmpSajhBMERBSS1WSzhrZmNrQVl2UXBSa0h4bU55U0hJSm5NRjRDc2hTSUV5TG9yTjQxZXJsS1lFc0NwbTN6M2NtdjFPRHNaaUxRZQ?oc=5",
-      "source": "Báo Thanh tra",
-      "date": "20/11",
-      "region": "vn",
-      "sector_id": "textile_agri",
-      "sector_name": "Dệt may, Da giày & Nông nghiệp",
-      "sentiment": "positive",
-      "score": 62.5,
-      "snippet": "",
-      "pos_hits": [
-        "nhân lực chất lượng cao"
       ],
       "neg_hits": []
     },
@@ -6769,16 +6762,16 @@
       ]
     },
     {
-      "title": "Ngành trồng trọt sẽ lập tổ công tác truy xuất nguồn gốc để triển khai Nghị định 372/2026",
-      "url": "https://tuoitre.vn/nganh-trong-trot-se-lap-to-cong-tac-truy-xuat-nguon-goc-de-trien-khai-nghi-dinh-372-2026-100261218122934568.htm",
-      "source": "Tuổi Trẻ Kinh doanh",
-      "date": "",
+      "title": "Nâng tầm đào tạo nguồn nhân lực thủy lợi khu vực phía nam",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNazNrYjlJazZtd2w2UTk4bS1rb2lKSERaOXBRa2hUVFdHaDZqX0Z0RGdGTkt5Z2Z6Um5mQ0ZNNlNfU1BjMHY4XzVRdld4NjBsRzI0T0NUVHRsRWJ0M0FCRl9lUTVsemFlVlNRcEVPTms4VEpOMU1VYXpiZVRLYlVOdk9mSkdUSU1KYUdiZDQ4MmZ3aVdTbFE3VXZ5N09DX3ZESVJGRW5aT0plc0dTVWVHOFVR?oc=5",
+      "source": "dangcongsan.vn",
+      "date": "19/12",
       "region": "vn",
       "sector_id": "textile_agri",
       "sector_name": "Dệt may, Da giày & Nông nghiệp",
       "sentiment": "neutral",
-      "score": 0.0,
-      "snippet": "Để chuẩn bị triển khai Nghị định 372/2026 của Chính phủ (có hiệu lực từ 1-1-2027), Cục Trồng trọt và Bảo vệ thực vật sẽ lập tổ công để triển khai truy xuất nguồn gốc các sản phẩm thuộc lĩnh vực trồng trọt và bảo vệ thực …",
+      "score": 40.0,
+      "snippet": "",
       "pos_hits": [],
       "neg_hits": []
     },
@@ -6811,10 +6804,10 @@
       "neg_hits": []
     },
     {
-      "title": "Đồng Tháp: Tuyển chọn lao động đi làm việc thời vụ tại Hàn Quốc",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQVGVqSVVEbi1lb1pKWUxZTWxHXzZGUE5xZ1JYTHlud3RiSjNBbVFpVDZlclVBaHBnaVpUaTBRa2d5M1E3WGUxbWs1bDBkaEJ3VXhhMDZvR2RpWUFYQlFLbTVFSDZwS240U0d0cVRxcHdpZzVTV3dEQmVzMFJVSm1qMnhkTDZDUUFBUUNpM0xUQzFGZUcwQ2FmenpzYW9LWl80N2UzVGhuNURzb2lIbFZnRXhNOWlZVGpQ?oc=5",
-      "source": "dangcongsan.vn",
-      "date": "04/12",
+      "title": "Phú Thọ: Doanh nghiệp chế biến gỗ tuyển lao động, mức thu nhập khá",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNZWNYOERZV3M1Yzk3ZU05VzhpTjlURm9PYk9Cd3NrQXQ1aXREMUVfOHpIU0x1b3hVcDFSczFwWElzRXd4QjA1WGFUUWZlMklMWGZqTXhxU3BrY3dMY3hnLUo4NUZtTS1JZG9ES3pOMTg5X05HcUpWSThnaUdQRF9IRHRwX0ZJTjc0YTcwdURLTWdSMVJJWW5XZW9xTjdaa2RtUnVtRg?oc=5",
+      "source": "Báo Tin tức và Dân tộc - TTXVN",
+      "date": "03/12",
       "region": "vn",
       "sector_id": "textile_agri",
       "sector_name": "Dệt may, Da giày & Nông nghiệp",
@@ -6825,9 +6818,9 @@
       "neg_hits": []
     },
     {
-      "title": "Phú Thọ: Doanh nghiệp chế biến gỗ tuyển lao động, mức thu nhập khá",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNZWNYOERZV3M1Yzk3ZU05VzhpTjlURm9PYk9Cd3NrQXQ1aXREMUVfOHpIU0x1b3hVcDFSczFwWElzRXd4QjA1WGFUUWZlMklMWGZqTXhxU3BrY3dMY3hnLUo4NUZtTS1JZG9ES3pOMTg5X05HcUpWSThnaUdQRF9IRHRwX0ZJTjc0YTcwdURLTWdSMVJJWW5XZW9xTjdaa2RtUnVtRg?oc=5",
-      "source": "Báo Tin tức và Dân tộc - TTXVN",
+      "title": "Đồng Tháp: Tuyển chọn lao động đi làm việc thời vụ tại Hàn Quốc",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQVGVqSVVEbi1lb1pKWUxZTWxHXzZGUE5xZ1JYTHlud3RiSjNBbVFpVDZlclVBaHBnaVpUaTBRa2d5M1E3WGUxbWs1bDBkaEJ3VXhhMDZvR2RpWUFYQlFLbTVFSDZwS240U0d0cVRxcHdpZzVTV3dEQmVzMFJVSm1qMnhkTDZDUUFBUUNpM0xUQzFGZUcwQ2FmenpzYW9LWl80N2UzVGhuNURzb2lIbFZnRXhNOWlZVGpQ?oc=5",
+      "source": "dangcongsan.vn",
       "date": "03/12",
       "region": "vn",
       "sector_id": "textile_agri",
@@ -6932,6 +6925,22 @@
       ]
     },
     {
+      "title": "Yangon Garment Workers ‘Forced to Sign Wage Freeze’ at LC Waikiki Supplier",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPWW9jVUpzSW5pNkYxajdMblppZ0ZFYkdLMVJIckhyb25zWDFpT1pJRnRZMHNsY1prYm5FN3JYQWJYSE9Vb2hGcEc4RXI1TWdCM1VlNngxSl9QcG04c2hYN2VPRWk1a1R6MG5MSWZ5MXpfWWdKYzN5QXVER055RDlkd1NLbU1OdkVPcXY0Wk5JZ0JiR1hYVEgwNm1jOXMzd3F3ODVCRTU1R1p1VVFoa1ZYaDRFQTg?oc=5",
+      "source": "The Irrawaddy",
+      "date": "09/12",
+      "region": "global",
+      "sector_id": "textile_agri",
+      "sector_name": "Dệt may, Da giày & Nông nghiệp",
+      "sentiment": "negative",
+      "score": -67.6,
+      "snippet": "",
+      "pos_hits": [],
+      "neg_hits": [
+        "wage freeze"
+      ]
+    },
+    {
       "title": "Bangladeshi textile workers return to work as protests ease",
       "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPRUd6ajd0bm9XX0k4cmI2TnF4ckc3Qm1rbzNubmVieEFObHhBaTdoN3FfNWpsM2djc3M5c2lXSk9iR01vamZNZ0FubzFsbnNONHAwSjNWb0UzSW9acExoOGdITUxpSHFFQy1HNENhcWRTbnNoRnFzYXNyc25tVkQ3QXlSUi1VTHJZeFNYSTJ4SEpiTDJ2Q25QU05MSTZtM3FQRFBKTVUwbnlncFE?oc=5",
       "source": "FashionNetwork - The World's Fashion Business News",
@@ -6988,6 +6997,20 @@
       "neg_hits": []
     },
     {
+      "title": "Bangladesh garment workers win wage rise after weeks of protests",
+      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1ESzRYVUFiTFluU2s2LTQwMVFBalh3bEhjZEVzcV9XaFQzcFU5YWgwZFVwRnFhR3lqejBVcmszcUh4eUtOdzNIek14Yw?oc=5",
+      "source": "AFP.com",
+      "date": "20/12",
+      "region": "global",
+      "sector_id": "textile_agri",
+      "sector_name": "Dệt may, Da giày & Nông nghiệp",
+      "sentiment": "neutral",
+      "score": 0.0,
+      "snippet": "",
+      "pos_hits": [],
+      "neg_hits": []
+    },
+    {
       "title": "The Bangladesh Garment Workers’ Strikes",
       "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNTmlRVkVPMk4wRFR1eHk1Q1Jwb0w4VzBCNDN3Z0h1NlNYelhuU3QxRUEwRnlSTTNYZUV0M3VZcDNwTzJoMFVMVWJ2NnJRUEZ5TjlJVkhiV0tCME9iazNOUTNNeVdwN2NZbmlqb0RUX1JHM0gtTzVKdGpCNHE1elAtQw?oc=5",
       "source": "https://labourhub.org.uk/",
@@ -7016,20 +7039,6 @@
       "neg_hits": []
     },
     {
-      "title": "Farming Accidents and Workers' Comp: What Injured Farmworkers Should Know",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPUWZ2RzBxSkN2V2NUdUFkdm5PaWJrNlNoQVVheTF0QmRuaWVjektBVlRjTklwVUE0dThOUEZZQVQ2cExETTlJNzJRdTFubDV4cG5UcGR3UmRYZVJGTjJCOUZBRGIzQTBTRVpKaVlOU1ZUbUlYTjFQS2U5ekVnNGFydU1pcEVmU3ctR1VNODlva2xOSkEtcHFlc0hnTmh6aGJoc1ViNEV3?oc=5",
-      "source": "Morning Ag Clips",
-      "date": "18/12",
-      "region": "global",
-      "sector_id": "textile_agri",
-      "sector_name": "Dệt may, Da giày & Nông nghiệp",
-      "sentiment": "neutral",
-      "score": 0.0,
-      "snippet": "",
-      "pos_hits": [],
-      "neg_hits": []
-    },
-    {
       "title": "On the Line: Three Factory Fires in Five Days Leave Four Garment Workers Dead in India",
       "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQN2x6RGhydWdIZG8wNDV5TWhtTy1WeXdJbDRUOGhWMjQtYUNETGc5VkxjNlFFaTA5bnF0UXh6OTl1M3p1QnBxOGFYcE1rczBXUFd4MTZwdUl3bkFJd2p5dVBZSHIwczVuNnQ0S1ZqcGdzOTQxdmNxQ0lRQTIxVEdUTlNRSFFYU2NMeU5YdFJFMnZFbzNIb1lSQkowanZ6M2pObnRJLVM3RHBpQ2xjb2RNOWJ1Zw?oc=5",
       "source": "WWD",
@@ -7045,8 +7054,8 @@
     },
     {
       "title": "Chesapeake workers strike at Vestis, the laundry and apparel services company",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNZ3MtNE5hRDE2aVlQaVNUMy1jdmdUZjJwRnZXdy1ZSWp0WkV6NzJRaFpnMmlBTEZoLUxOb2VoZ0dOY3ZwVVRvX1FMQ1dXLXdTNzVad21BaDRnbkFkaDF0MVRuOHczNEMwOVdsXzJ6b0xRcUhRUy1rejgxOVdBZlNMdVBaWjk0NG1Jd1poLVI2WEhLeWpGa2Ytbi13?oc=5",
-      "source": "Yahoo",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBXQlExdDZMNGY2cmNEa2VFODgwNFIxUmREckhTRXNjU0loeUxPWmRLeWxDT2l4SGRLQzA3d1NyZmd4d3Vkd2pNSDRVbjZYM2tLZktSSVRKNHM1Z3ItOEc2b1I5MHg2YzRpTnVJNGpYcDgtbGZDbHFPWGJJcDA?oc=5",
+      "source": "The Virginian-Pilot",
       "date": "18/12",
       "region": "global",
       "sector_id": "textile_agri",
@@ -7100,23 +7109,9 @@
       "neg_hits": []
     },
     {
-      "title": "Agriculture veterinarian shortage felt across the country, including Pa.",
-      "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQNkZ0Wl9Md0xYenhXT1ljcjRRV2dNQTUyNHhWSjRsWk1maUVIQXNVOUZBNkZEUnNwaWdTZmE4TWs5aFg5am1yMVF3U2ExMndRZXpHbUZCcXpBWDhOeWVBM2V6aExWcFBXU2J2WTZpS1VQbWJ3LUMxVlZLNWJjWUY4dW1CTmlnMzFWR1NfTXlVRTVMb1NmMXFVUENOLXVlWjF0bDJtSlpieXV0VDR1ZEFiemxOTkJxRElCUjVzYmtaVTdsY0Z4VENJcE9wejNmYkdNczJSb19GQWtUMTNEa2tBbzFSaGw3MGtRenc?oc=5",
-      "source": "FOX43",
-      "date": "18/12",
-      "region": "global",
-      "sector_id": "textile_agri",
-      "sector_name": "Dệt may, Da giày & Nông nghiệp",
-      "sentiment": "neutral",
-      "score": 0.0,
-      "snippet": "",
-      "pos_hits": [],
-      "neg_hits": []
-    },
-    {
-      "title": "Agriculture veterinarian shortage felt across the country, including Pennsylvania",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOU3oxaFNieXFuYUxRdkpFay05NjNFZmJpeDFuaW1PWkRBR0labC1RNHRtN19vSVdPRU9qSmJjR2JrMEp2RnNtMjNzWFR2bXVNbTZKRnRnWEVtRlRFNHA1TUVkSHRZbzdIZWQtSWkxSkdZVkJaODRaNGdlZlljczNGcjc0QTROc09NOHI1YTd2SEo1YjY4Z3VhWnFrb2k0LURp?oc=5",
-      "source": "Yahoo",
+      "title": "Opinion | Nice Sweater. Horrifying Backstory.",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxORlhkdXFBYVdTRldUM0hzaV9NS240ZjlGRUJKeHBZbmxoSWkwbERYQ2tqeWJ5bktBYmRmLVF0UUpKQU02N3p1QjFXdDVHaDJKeFc1M3RzUGNDdTVDS1dQcFIzeTBzLWtHOVVSSERmSUtNRjJHWE9ORWJDT2tqOFVxdV9vRVlTTUlaZ0xVekpTVUZ2aENpQTRnVQ?oc=5",
+      "source": "The New York Times",
       "date": "18/12",
       "region": "global",
       "sector_id": "textile_agri",
